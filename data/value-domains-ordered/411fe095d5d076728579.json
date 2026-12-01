@@ -769,8 +769,8 @@
       "id": "8ed6aa2160e1e6a4b6d5dc029ccf57c6284cf9bfb8f1c4ad92fa87e1c7c883b0",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:37:28+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T21:42:56+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -783,10 +783,10 @@
       ],
       "order_years_unknown": false,
       "documentation": {
-        "id": "dbf6ebde5cb40ea03a13659d2599e0cfbc84096ddd542cbe44bb0ffa9e863308",
-        "path": "data/variable-documentation/dbf6ebde5cb40ea03a13659d2599e0cfbc84096ddd542cbe44bb0ffa9e863308.json"
+        "id": "3b952aa025a153cbd67343aaa7cdf6284cac935bdd1a102ebcaca4042ba69478",
+        "path": "data/variable-documentation/3b952aa025a153cbd67343aaa7cdf6284cac935bdd1a102ebcaca4042ba69478.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:37:28+00:00"
+      "documentation_retrieved_at": "2026-12-01T21:42:56+00:00"
     },
     {
       "register": "Befolkningsregistret (RTB)",
@@ -1552,8 +1552,8 @@
       "id": "fcb7a7fd45db183424e7df1b69172f474e40df2bbad6de2274a63e7f38b2ffc5",
       "domain_id": "775fa851edb875d57fa4b3a8ea7d6cfa754d5a2a93150037fe6b5dcb691faa8d",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:37:28+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T21:42:56+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -1566,10 +1566,10 @@
       ],
       "order_years_unknown": false,
       "documentation": {
-        "id": "e8d6e3ed1e2a1fe5fb7d3383624571ad211342e3e4d4d19b7caf982360d0cb80",
-        "path": "data/variable-documentation/e8d6e3ed1e2a1fe5fb7d3383624571ad211342e3e4d4d19b7caf982360d0cb80.json"
+        "id": "c31d4052782e56438a744ad65e138ae559742442078b5898da42f2a2acff9b5a",
+        "path": "data/variable-documentation/c31d4052782e56438a744ad65e138ae559742442078b5898da42f2a2acff9b5a.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:37:28+00:00"
+      "documentation_retrieved_at": "2026-12-01T21:42:56+00:00"
     },
     {
       "register": "Befolkningsregistret (RTB)",
@@ -2335,8 +2335,8 @@
       "id": "51578e28c2120626afff71c4388f05b071467524a8028f51433073b5954e4cf1",
       "domain_id": "4f2991b33d9bd8a585be9bc323e680f3de62dc67cd87f54f54078979cff26a4f",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:37:28+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T21:42:56+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -2349,10 +2349,10 @@
       ],
       "order_years_unknown": false,
       "documentation": {
-        "id": "016ed142de250541e3b16ad0b4fc01b25e1defa3372b066246c002b49a279cd0",
-        "path": "data/variable-documentation/016ed142de250541e3b16ad0b4fc01b25e1defa3372b066246c002b49a279cd0.json"
+        "id": "6b7c2385382cd3c1766b605ea4a9bc78d257d29c48e39fd269c91061bf5298bc",
+        "path": "data/variable-documentation/6b7c2385382cd3c1766b605ea4a9bc78d257d29c48e39fd269c91061bf5298bc.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:37:28+00:00"
+      "documentation_retrieved_at": "2026-12-01T21:42:56+00:00"
     }
   ],
   "domains": [
@@ -2400,15 +2400,15 @@
   "coverage": {
     "complete": true,
     "collector_sha256": "18619d1609f3158080146fa6989e28fcf125d53038a5084f1debaefbb5891f27",
-    "passes": 3,
+    "passes": 4,
     "metadata_sha256": "f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be",
     "task_sha256": "e56927823c7db5ccb7a44461291f056c9bd12aab79c70ef9d50373c33ee2ff25",
-    "source_updated": "2026-11-15",
-    "retrieved_at": "2026-11-21T11:13:13+00:00",
+    "source_updated": "2026-11-29",
+    "retrieved_at": "2026-12-01T21:42:56+00:00",
     "task_count": 3,
     "expected_bindings": 81,
     "documented_bindings": 81,
     "errors": [],
-    "stalled_passes": 1
+    "stalled_passes": 2
   }
 }
