@@ -39,6 +39,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "Agkat",
       "variable": "Ägarkontroll",
+      "register_version": "2020",
+      "source_task_id": "c1a2c85d695cd15f25c77abc1a6594594621abba96a871c1e484987806590623",
+      "id": "0f3a5e96919106f8e6dbbf4922773552bd3d2c4eea5301e34522d5927bdb8f72",
+      "domain_id": "c30361a925a41b83109e31d91c6312fc4f6a18fbffb86511e9c4cb99085cea7e",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "Agkat",
+          "ar_raw": "202001-202412",
+          "kallrad": 131,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "8741eadc48ea94de3e6fe6ec07aa56d33beed538e5dbd84b48ea06011b0c341b",
+        "path": "data/variable-documentation/8741eadc48ea94de3e6fe6ec07aa56d33beed538e5dbd84b48ea06011b0c341b.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "Agkat",
+      "variable": "Ägarkontroll",
       "register_version": "2021",
       "source_task_id": "405f8f3da15c49ec8b80f10e99965a69a793601c0b6765f6a96b721bafb0837f",
       "id": "e51f8d9b2ad3c9259028cad4634b5a67863d26c8880f2c643b597c4e151ef9e9",
@@ -294,6 +323,35 @@
         "path": "data/variable-documentation/2b83c406c80acb8f7e744fec16612defe308cf5a016b0377a0988054b3106cb0.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "AndelInkKalla1",
+      "variable": "Andel av inkomsten som är föranledd av arbete",
+      "register_version": "2020",
+      "source_task_id": "8353b6aa295adc73ba46799b72a40a45c4d555a2b73ea6a15a59c18298efd835",
+      "id": "c3bb2c1e338348854f39e39f6f112598b437330d0242c7db9921f861d19bd32b",
+      "domain_id": "412a426562d09e2054f33ee5461fed33605cdae58dde189ce1e6ff67afe75575",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "AndelInkKalla1",
+          "ar_raw": "202001-202412",
+          "kallrad": 132,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "6f8a1ee8fcad7bf361b00f16bb0277dfac049c33586a75e671e88ba4d5d81962",
+        "path": "data/variable-documentation/6f8a1ee8fcad7bf361b00f16bb0277dfac049c33586a75e671e88ba4d5d81962.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -561,6 +619,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "AndelInkKalla2",
       "variable": "Andel av inkomsten som är föranledd av arbetslöshet",
+      "register_version": "2020",
+      "source_task_id": "54c57d214ea89de96cec7278e5f6e7d69b2e3b2491f9cdc96a50c25dad1f0708",
+      "id": "395cc2c3de81f69ab0a7b482abb9fd224fd35619c06fe1cfe3f1322333653e72",
+      "domain_id": "412a426562d09e2054f33ee5461fed33605cdae58dde189ce1e6ff67afe75575",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "AndelInkKalla2",
+          "ar_raw": "202001-202412",
+          "kallrad": 133,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "4aa9605cab1e22bf0f0cf7e10483894e4e53ff16411d06be02b33444cce20a97",
+        "path": "data/variable-documentation/4aa9605cab1e22bf0f0cf7e10483894e4e53ff16411d06be02b33444cce20a97.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "AndelInkKalla2",
+      "variable": "Andel av inkomsten som är föranledd av arbetslöshet",
       "register_version": "2021",
       "source_task_id": "4af8d2da9148b598f5ed6aa0e7b896dca006d1bbb0c34914b5998044abcef071",
       "id": "d890c275e53d822d0ca03b7bdded86bbd6fe0af8525383aecd631d8be8c4faaf",
@@ -816,6 +903,35 @@
         "path": "data/variable-documentation/683356157bb7a3fbc45e5172e9dc4a0fc5539d4acf59c20822f8d89cb422b999.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "AndelInkKalla3",
+      "variable": "Andel av inkomsten som är föranledd av studier",
+      "register_version": "2020",
+      "source_task_id": "74a8369d782c4a8b16379ac33e2cbe4e35dec65c8ba3896debac74676bb908fd",
+      "id": "2637b953f0206716196acc83c9278d7f18b6dcbf928cf92dd048b60ad9d76993",
+      "domain_id": "412a426562d09e2054f33ee5461fed33605cdae58dde189ce1e6ff67afe75575",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "AndelInkKalla3",
+          "ar_raw": "202001-202412",
+          "kallrad": 134,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "f14948ac62392c5026c591e48421150c16c94a1bfee3ecc18e32859cfa23136d",
+        "path": "data/variable-documentation/f14948ac62392c5026c591e48421150c16c94a1bfee3ecc18e32859cfa23136d.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -1083,6 +1199,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "AndelInkKalla4",
       "variable": "Andel av inkomsten som är föranledd av pension",
+      "register_version": "2020",
+      "source_task_id": "1785cecfa088ef0cd634dedf8293e863ca77545c466d38b5fcd6867ba97f516d",
+      "id": "bca783004ff8854efb3cd6a0ce57e79e4504928250280ad087ed6345ab3238e0",
+      "domain_id": "412a426562d09e2054f33ee5461fed33605cdae58dde189ce1e6ff67afe75575",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "AndelInkKalla4",
+          "ar_raw": "202001-202412",
+          "kallrad": 135,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "873ba1a97d710ae57dd271eaea35bbac20951add1e66279f4c2ccc078a4ecae2",
+        "path": "data/variable-documentation/873ba1a97d710ae57dd271eaea35bbac20951add1e66279f4c2ccc078a4ecae2.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "AndelInkKalla4",
+      "variable": "Andel av inkomsten som är föranledd av pension",
       "register_version": "2021",
       "source_task_id": "2001a1bbfca0ef7716c72aad3b867022a4592ac1ca12e8c66a2055a9a961b75b",
       "id": "fd10c4209a958d97d75c027c7f4ab355ae6265006ac02b3275efa60e39142225",
@@ -1338,6 +1483,35 @@
         "path": "data/variable-documentation/f2cec46cfff9887e024be7eee0f785f1eb5686db073ce2e40eb862084c1b0c64.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "AndelInkKalla5",
+      "variable": "Andel av inkomsten som är föranledd av långvarigt nedsatt arbetsförmåga",
+      "register_version": "2020",
+      "source_task_id": "780d77278b77daca60db08a585496dbe21aee40fe83ea0895fc5842ec13087ca",
+      "id": "f65391c9b869599cb9a448f0957f67628afb744ae0b0e0af9350c71739de7116",
+      "domain_id": "412a426562d09e2054f33ee5461fed33605cdae58dde189ce1e6ff67afe75575",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "AndelInkKalla5",
+          "ar_raw": "202001-202412",
+          "kallrad": 136,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "c95ea3e8fc2ff9994f18b040b62990b586c227ce4980645b8e0a066e786f2b06",
+        "path": "data/variable-documentation/c95ea3e8fc2ff9994f18b040b62990b586c227ce4980645b8e0a066e786f2b06.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -1605,6 +1779,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "AndelInkKalla6",
       "variable": "Andel av inkomsten som är föranledd av sjukdom",
+      "register_version": "2020",
+      "source_task_id": "58f26fd879818f99836de360d365e23081a20ef56700cbd8127f4e888419e3f0",
+      "id": "23e438fa86191a94a354971d8117ddd4c18ed889c192ae71741916cb66c6e47b",
+      "domain_id": "412a426562d09e2054f33ee5461fed33605cdae58dde189ce1e6ff67afe75575",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "AndelInkKalla6",
+          "ar_raw": "202001-202412",
+          "kallrad": 137,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "007b632c3bb9e2488b241c855654807df57e8f903cd70eaa513ebb5aa62e8c46",
+        "path": "data/variable-documentation/007b632c3bb9e2488b241c855654807df57e8f903cd70eaa513ebb5aa62e8c46.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "AndelInkKalla6",
+      "variable": "Andel av inkomsten som är föranledd av sjukdom",
       "register_version": "2021",
       "source_task_id": "eba26676bf1e0a09aead313ac563af9371164dd6739576940b1ec8e09a717276",
       "id": "d527ecd75e323038ce860f5a76f4f0c3890795e672b996ee6b7617f677fe8553",
@@ -1860,6 +2063,35 @@
         "path": "data/variable-documentation/e4a85362a2deadba029dd03e2a8b16c4f2140ee8f9ac037bc3313d4d2da1fa83.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "AndelInkKalla7",
+      "variable": "Andel av inkomsten som är föranledd av föräldraledighet eller omvårdnad av närstående",
+      "register_version": "2020",
+      "source_task_id": "6b75a5618835f3f0097c9a5b8e2e0272d9426046b5531b08b13fa7449a171d50",
+      "id": "315537407871d51131d68fe91b9ae1ee8009ed9b6fa67f5212a3bc287db6abf1",
+      "domain_id": "412a426562d09e2054f33ee5461fed33605cdae58dde189ce1e6ff67afe75575",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "AndelInkKalla7",
+          "ar_raw": "202001-202412",
+          "kallrad": 138,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "095139864877ec5e3cfd2edc19adc6f20cd9b4b4b5969f5297f0f962f4a54a9d",
+        "path": "data/variable-documentation/095139864877ec5e3cfd2edc19adc6f20cd9b4b4b5969f5297f0f962f4a54a9d.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -2127,6 +2359,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "AndelInkKalla8",
       "variable": "Andel av inkomsten som är föranledd av ekonomiskt stöd",
+      "register_version": "2020",
+      "source_task_id": "50da5cc524f12ba04f63b098c40b219e1fc095f030d87da82f79403303ccd598",
+      "id": "d22fd59a39ddc2578941b95c2080f9ed6883cafca9b8b070d56690532321c845",
+      "domain_id": "412a426562d09e2054f33ee5461fed33605cdae58dde189ce1e6ff67afe75575",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "AndelInkKalla8",
+          "ar_raw": "202001-202412",
+          "kallrad": 139,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "6db43d1c10a4e292fee1e41f0e9c4dbd8ffdc8cc39a66ab0dca18c8181d2356c",
+        "path": "data/variable-documentation/6db43d1c10a4e292fee1e41f0e9c4dbd8ffdc8cc39a66ab0dca18c8181d2356c.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "AndelInkKalla8",
+      "variable": "Andel av inkomsten som är föranledd av ekonomiskt stöd",
       "register_version": "2021",
       "source_task_id": "282fdf09f47e965ee6e6aa706fbdddce14a83464751d718a77f320e29736b507",
       "id": "499191bf470e84f1266256aa29a2ae92ca286bbe3f55888602a63bf303fdae0b",
@@ -2382,6 +2643,35 @@
         "path": "data/variable-documentation/3c2f92d09e93dede5828b834c6a6a1693cb2b01803568fb796841c2a96833c67.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "ArbInk12M",
+      "variable": "Arbetsrelaterad inkomst",
+      "register_version": "2020",
+      "source_task_id": "1db778d4b766df69957b1dd93b399f1ba3c16515338e75c9fafb5e49f4e7f60e",
+      "id": "c2a6d5150d0d99b88aed50e7329340dbe6a36ec1f2b645fdee90047e0881c5e2",
+      "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "ArbInk12M",
+          "ar_raw": "202001-202412",
+          "kallrad": 140,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "ca77ccbff5ed43dd5de1c9ba6cb9fa327ad0144bbe788d019cb98a4de4cf28fe",
+        "path": "data/variable-documentation/ca77ccbff5ed43dd5de1c9ba6cb9fa327ad0144bbe788d019cb98a4de4cf28fe.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -2649,6 +2939,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "ArbInk1M",
       "variable": "Arbetsrelaterad inkomst",
+      "register_version": "2020",
+      "source_task_id": "6057d59bc454ffe20e27bfb0913cf2ddf2d27ae2f57dca44ce04bda3e06da4e1",
+      "id": "bda7417e31683384799d424634aef464aa2b4f7e21e8320ca8278853d3835519",
+      "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "ArbInk1M",
+          "ar_raw": "202001-202412",
+          "kallrad": 141,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "2fc50d5880a1a3df7eb5965341cc9bf0771ee1ad304ef488e486fef4465b4ea0",
+        "path": "data/variable-documentation/2fc50d5880a1a3df7eb5965341cc9bf0771ee1ad304ef488e486fef4465b4ea0.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "ArbInk1M",
+      "variable": "Arbetsrelaterad inkomst",
       "register_version": "2021",
       "source_task_id": "b2845e2c504a51e329d8943f99f7b64782265ae0e3830568293d4b9f154242ab",
       "id": "342446c3fb7bd83e7c40b7bf42d5cd3ea19ce40ff1934c3ba2169ef9511f0d66",
@@ -2904,6 +3223,35 @@
         "path": "data/variable-documentation/41aa22e0653c61638c00873e7d5174034d28ee4abbfa3f8a0d2353eb58f2bf24.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "ArbInkNiva12M",
+      "variable": "Arbetsrelaterad inkomstnivå",
+      "register_version": "2020",
+      "source_task_id": "eab65248e43535e7160046a44ec69d5ecf6174a5b56808249efa03569b70a52a",
+      "id": "5951cbbfd2d20d644a1bdc955cb98bde0a2b74e041bc23ab56854169fb53f7df",
+      "domain_id": "ff0e4c93b25b3a922623d48d6784dcaac4b8d4a830ea0816f33244c9c1f305c6",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "ArbInkNiva12M",
+          "ar_raw": "202001-202412",
+          "kallrad": 142,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "c99a879e2b16b3cf9a4ccb54781129934a585f65da601b409bf2ba948528e96b",
+        "path": "data/variable-documentation/c99a879e2b16b3cf9a4ccb54781129934a585f65da601b409bf2ba948528e96b.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -3171,6 +3519,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "ArbInkNiva1M",
       "variable": "Arbetsrelaterad inkomstnivå",
+      "register_version": "2020",
+      "source_task_id": "30730fd409f5e5f9f21dcb151f8c8e41bf8532dfd20ace5394e05a8ec104914d",
+      "id": "1f483575615d2885715f07020de8ceedea7875ee7214156a953e6408773e967f",
+      "domain_id": "dd14969c0874f90fb43f9a3434324cf9f23202e2a369c77555c3f9ff2dc98d66",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "ArbInkNiva1M",
+          "ar_raw": "202001-202412",
+          "kallrad": 143,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "cfa4d44884a5a6bb7f150444c03461df4a4d5bd5cc182b8e636f84b7d79d52a7",
+        "path": "data/variable-documentation/cfa4d44884a5a6bb7f150444c03461df4a4d5bd5cc182b8e636f84b7d79d52a7.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "ArbInkNiva1M",
+      "variable": "Arbetsrelaterad inkomstnivå",
       "register_version": "2021",
       "source_task_id": "056fbf65cd46456577d125ff1c79b34f1a4d9795da945ce2d64eed184561cc35",
       "id": "b3d51110e4e5b226abd530137285d0a9be3bdc49841d4e36a6a3f9c1210b5796",
@@ -3426,6 +3803,35 @@
         "path": "data/variable-documentation/29eaf6c291c31964f91dd7f6854b9bca9eb30732054f7a578cfa9ae653fe9aa7.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "AstKommun",
+      "variable": "Kommun för arbetsställe",
+      "register_version": "2020",
+      "source_task_id": "1884818b22382d1292ee228c6adc4062479ff884dfe8258daf4b30b16af96f87",
+      "id": "c36b00961186f7ec592f3415986a3f84036a172962a2ef9bd855a93cb765a09e",
+      "domain_id": "428a00cd2937292e1c5d9fa6e6820841d2032795e839163d199dcd253d115456",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "AstKommun",
+          "ar_raw": "202001-202412",
+          "kallrad": 144,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "1402bb1ea5134f4d5301c1fbe155436aec100716a77ed4eb07af5f11c48f2b48",
+        "path": "data/variable-documentation/1402bb1ea5134f4d5301c1fbe155436aec100716a77ed4eb07af5f11c48f2b48.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -3693,6 +4099,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "AstNgS07",
       "variable": "Näringsgren för arbetsställe",
+      "register_version": "2020",
+      "source_task_id": "03339d811b689eaaf8017bf79e5e1bc1e24b93cd78c296fcc61cf9540f47c904",
+      "id": "fe255814fbc1c48347e6c64347bb555b9ed49c0c5a6310ce8cac982c068e7849",
+      "domain_id": "224cdcb46e7c4814f753730e04f17a4825408bb76b6d6ff48a1d6caca5042c81",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "AstNgS07",
+          "ar_raw": "202001-202412",
+          "kallrad": 145,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "8b0f9c02431292a253009c7eecec280c040a52f0e807d40cb8d79606b67873f9",
+        "path": "data/variable-documentation/8b0f9c02431292a253009c7eecec280c040a52f0e807d40cb8d79606b67873f9.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "AstNgS07",
+      "variable": "Näringsgren för arbetsställe",
       "register_version": "2021",
       "source_task_id": "2ce4418e39d8d49b3654c9d66f2e7481d324d2b80bac6a9467dd7adf7f1cc0de",
       "id": "f28adc6c9ebe8901ddab4a1b3c8d67be78385634a0c5fe253e76b907db72af84",
@@ -3948,6 +4383,35 @@
         "path": "data/variable-documentation/16e9239f1c8bdf6af43ccb6a5f81b5cdd44abe3620aebb33cf5f831a5f899fce.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "AstNr",
+      "variable": "Arbetsställenummer",
+      "register_version": "2020",
+      "source_task_id": "af95ee5b00558a755eb046e188d7528d5c1d1bf45dbd16cba8175c768d0ecf67",
+      "id": "4ffc574020fc0b7d9695259d13448e8913d4c874315bb2a00e43da45d6ef5de4",
+      "domain_id": "5584bace38306878fd02ca6bf76ee43699e53cdae79a8b3a2338ad248b801e30",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "AstNr",
+          "ar_raw": "202001-202412",
+          "kallrad": 146,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "70b02ac5afa5722ad97096c234ec1e9fb8a0a18d132003da59a180352fdea9ea",
+        "path": "data/variable-documentation/70b02ac5afa5722ad97096c234ec1e9fb8a0a18d132003da59a180352fdea9ea.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -4215,6 +4679,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "BAS",
       "variable": "Arbetsmarknadsstatus",
+      "register_version": "2020",
+      "source_task_id": "64366d8e0519f2f26e88b36bc212d3d890348a0fad6c580d3a18938a4f691196",
+      "id": "3279cb24d3a18e7dc6f35623522de633f1f76c9efc3aa89eec628cf211dbeb16",
+      "domain_id": "6991380be1f1758e5a0b7be5b81bc466e7dd21d1a0c430c1e1f854d206f0a935",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "BAS",
+          "ar_raw": "202001-202412",
+          "kallrad": 147,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "3540682ae0c554bbada70a87057d6c98eafb0c0fc3846f22c491ee5a88432075",
+        "path": "data/variable-documentation/3540682ae0c554bbada70a87057d6c98eafb0c0fc3846f22c491ee5a88432075.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "BAS",
+      "variable": "Arbetsmarknadsstatus",
       "register_version": "2021",
       "source_task_id": "293684eb925a65397898cc04aaf2ab392a1da011933436a836ee264b530bad83",
       "id": "7b0e948f91de8112f6e12da178ceac0797632d6bdc286e21b1f321746414101f",
@@ -4476,6 +4969,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "BASAlt",
       "variable": "Arbetsmarknadsstatus",
+      "register_version": "2020",
+      "source_task_id": "aba1d494a12d126b8c053fdbd09594faade2abdffa776059fe1dff5880ceffdd",
+      "id": "0d46e44b8626635699b59e68c0d9589860db7cc19bce8ba0a3743d178dddcd43",
+      "domain_id": "e57811e7bc52cf8bb1ac76bcaa19993cb019e1e48b828fb8ac020f2c81febe23",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "BASAlt",
+          "ar_raw": "202001-202412",
+          "kallrad": 148,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "10a94ea1ae64fe07b0160402ba927a49a40afdf3bbdce255dd4beacc864307f9",
+        "path": "data/variable-documentation/10a94ea1ae64fe07b0160402ba927a49a40afdf3bbdce255dd4beacc864307f9.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "BASAlt",
+      "variable": "Arbetsmarknadsstatus",
       "register_version": "2021",
       "source_task_id": "6c3ed558fb1419a65dd1f08c7b867f4c7981949f46b6afbaff5e9682f1cd9d7a",
       "id": "b96d21d44edb45ee53b95ab98f9fb9bbbdb5c65df5648cd65c4eb26680f50372",
@@ -4731,6 +5253,35 @@
         "path": "data/variable-documentation/ddbc6640c1ca06d9c5809c4bfc4fc9e964d6733f7d9cdba2c9f6f1cb828478f2.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "BAlosStat",
+      "variable": "Klassificerad som arbetslös",
+      "register_version": "2020",
+      "source_task_id": "a7874e2672885970f43175289236afab238935a3cefca165855cb92bf3951027",
+      "id": "ca2c766f44ab98f228d6b198104498325cd02e99ad2fc8642db82897edf128da",
+      "domain_id": "21709fc17098ce55312586782c992e9cdd04af326e250fbf7cf950def9190e6c",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "BAlosStat",
+          "ar_raw": "202001-202412",
+          "kallrad": 149,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "123919660eaa201525a10f51dae7f37cea31e04fa717378b7f56e8a417f01c86",
+        "path": "data/variable-documentation/123919660eaa201525a10f51dae7f37cea31e04fa717378b7f56e8a417f01c86.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -5085,6 +5636,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "BLonGar",
       "variable": "Markering av erhållen lönegaranti",
+      "register_version": "2020",
+      "source_task_id": "08b70429bbf0a2ddf2f9927db09128b63efe1cee3b00fdc7c75b20d47c7a684f",
+      "id": "4781358985528a09c1c8ee6e27d160f27109c0e8f89289e643627954b4b4d62d",
+      "domain_id": "21709fc17098ce55312586782c992e9cdd04af326e250fbf7cf950def9190e6c",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "BLonGar",
+          "ar_raw": "202001-202412",
+          "kallrad": 151,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "eb76e6fca127dfff9dafcc91a487d8a0641ae8bfb8d44860f34cead998a913ad",
+        "path": "data/variable-documentation/eb76e6fca127dfff9dafcc91a487d8a0641ae8bfb8d44860f34cead998a913ad.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "BLonGar",
+      "variable": "Markering av erhållen lönegaranti",
       "register_version": "2021",
       "source_task_id": "74152efb29fa58b94c2b36ff3c6b00a4deed1b0dd1a2fcc51496f02eb4b8b50a",
       "id": "013baf3b45931e23f5e3f41b9f8c1ecfc99ab66a0e8b613bce977b3ba4ba61d6",
@@ -5340,6 +5920,35 @@
         "path": "data/variable-documentation/faaec98a757c7aa26b974c6981c81707fb64517c8d5163b18d616fbc5d56b96b.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "BNordInk",
+      "variable": "Sysselsatt utifrån inkomst från annat nordiskt land",
+      "register_version": "2020",
+      "source_task_id": "898bcb90b214abc9054c207c9f9117a7d494ea8136b4494facecba23b4aae35c",
+      "id": "a795f25373c0f7df9d957fa9c6aeab651c56b56fca74554d386591a07e8b2c3a",
+      "domain_id": "21709fc17098ce55312586782c992e9cdd04af326e250fbf7cf950def9190e6c",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "BNordInk",
+          "ar_raw": "202001-202412",
+          "kallrad": 152,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "9db9365ee24d9f04b76c728e736624a0e790d0fa5a4ea418daff1a9db5274076",
+        "path": "data/variable-documentation/9db9365ee24d9f04b76c728e736624a0e790d0fa5a4ea418daff1a9db5274076.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -5607,6 +6216,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "BPensStat",
       "variable": "Klassificerad som pensionär",
+      "register_version": "2020",
+      "source_task_id": "634967ead0ffe12159d11e4b6f118ead07765652e5d9c07dceaf33b9d4f27204",
+      "id": "b403c94bb10dab6e932ce56eb8571d9a6cad139f6d5beda0d89135feef3352ea",
+      "domain_id": "21709fc17098ce55312586782c992e9cdd04af326e250fbf7cf950def9190e6c",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "BPensStat",
+          "ar_raw": "202001-202412",
+          "kallrad": 153,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "c913baf345f724541561fb838e320bff39a13572d923aeda84123e731ab81a0f",
+        "path": "data/variable-documentation/c913baf345f724541561fb838e320bff39a13572d923aeda84123e731ab81a0f.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "BPensStat",
+      "variable": "Klassificerad som pensionär",
       "register_version": "2021",
       "source_task_id": "e9e41f4cbd9b320e9df54ef273fa5dc7b9cbb4e36d2f7385f8f2289fac44fb9f",
       "id": "30b3f08d923852a05e521be5919e872830a3462c4cd3c496e59f112d557b5551",
@@ -5862,6 +6500,35 @@
         "path": "data/variable-documentation/a6c56581bd466d76f0c8ecde8472be60371af921fbf103344342d38c5a7a64c1.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "BSjukStat",
+      "variable": "Klassificerad som sjuk",
+      "register_version": "2020",
+      "source_task_id": "30e76756ec817389f3f338375c1b661ce957ee6b055d56fe558a76386a6ab893",
+      "id": "58713f1225f012eb19fb28b9a9ffbb70296c931d2e863137946f27bbd0d443b5",
+      "domain_id": "21709fc17098ce55312586782c992e9cdd04af326e250fbf7cf950def9190e6c",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "BSjukStat",
+          "ar_raw": "202001-202412",
+          "kallrad": 154,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "1cd3b638121d85dad948f135787d687c6f9f813b90ff8050e8a7f6b7ea0a41ea",
+        "path": "data/variable-documentation/1cd3b638121d85dad948f135787d687c6f9f813b90ff8050e8a7f6b7ea0a41ea.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -6129,6 +6796,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "BStudStat",
       "variable": "Klassificerad som studerande",
+      "register_version": "2020",
+      "source_task_id": "bfec73065ad5fb19b409ed3981961284613edb3cee74abd0d1a767367ca48e6a",
+      "id": "7af4ddfd1bb1c26e5b0dc8b950096dd3e72a0974c93f355de9539e3d59943a89",
+      "domain_id": "21709fc17098ce55312586782c992e9cdd04af326e250fbf7cf950def9190e6c",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "BStudStat",
+          "ar_raw": "202001-202412",
+          "kallrad": 155,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "8dfc5506b831fdd23e26941a0106cfa2cf57202e24529809b74d7217c2b02505",
+        "path": "data/variable-documentation/8dfc5506b831fdd23e26941a0106cfa2cf57202e24529809b74d7217c2b02505.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "BStudStat",
+      "variable": "Klassificerad som studerande",
       "register_version": "2021",
       "source_task_id": "41aa0262c37adc38514e43bc622022e11a5c5a28953c88277c19032c25f50b93",
       "id": "9963cb7e0190e9d327460bc3a7af38ae54f476e7d4b897beca31f49a916078be",
@@ -6384,6 +7080,35 @@
         "path": "data/variable-documentation/600e75811c20b90e71659f95c166c268e95a6e90efb6c7057030530e825a7393.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "BSyssStat",
+      "variable": "Klassificerad som sysselsatt",
+      "register_version": "2020",
+      "source_task_id": "d41af049810cd01cc8f18940f5fd440f91f4fa35d86568ffd0c35e9835590a59",
+      "id": "ee8906aecf24015f670c7220bba94b4f5d6ecabf3187cc34006ff412e5803da8",
+      "domain_id": "21709fc17098ce55312586782c992e9cdd04af326e250fbf7cf950def9190e6c",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "BSyssStat",
+          "ar_raw": "202001-202412",
+          "kallrad": 156,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "7588f0b082e2ed31c9a7ec0e05bf7ce3d570f225f3201e0a8a24f9bcbd472a69",
+        "path": "data/variable-documentation/7588f0b082e2ed31c9a7ec0e05bf7ce3d570f225f3201e0a8a24f9bcbd472a69.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -6651,6 +7376,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "BTFranv",
       "variable": "Tillfälligt frånvarande",
+      "register_version": "2020",
+      "source_task_id": "c15651fc861ac1b8283b0293ab02871a1dd0196f90a7e34182c977fc1ba70f21",
+      "id": "b50b692b4b6675274bd537f5dd33b7c8d6c6a76d798c3273d40c1d299df3fbe1",
+      "domain_id": "21709fc17098ce55312586782c992e9cdd04af326e250fbf7cf950def9190e6c",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "BTFranv",
+          "ar_raw": "202001-202412",
+          "kallrad": 157,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "c5996d0d0a8e37304487ef7635e32e736fb4d5ae4d68afe31cb55146d40e0874",
+        "path": "data/variable-documentation/c5996d0d0a8e37304487ef7635e32e736fb4d5ae4d68afe31cb55146d40e0874.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "BTFranv",
+      "variable": "Tillfälligt frånvarande",
       "register_version": "2021",
       "source_task_id": "867ce87bb444d14a638e85c517a47dbf8a4a1ff3cc28c2cc20cae0bd872961d0",
       "id": "6b1e7b1730a40a37007dc05a3580fa0bdc7a5c0b1a8a2bc182aca18dc80e69cd",
@@ -6906,6 +7660,35 @@
         "path": "data/variable-documentation/f275dbf2c05f6c3378a8056aa5611a20d844502167c3b190cced22f69aabb34d.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "BYrkstalln",
+      "variable": "Yrkesställning",
+      "register_version": "2020",
+      "source_task_id": "7e358d3b20776b800a01b65a6e09d58dbb0b76af0c95513434de197cc0611ca8",
+      "id": "3ef53520a7e60186cc2828e8324b482d9e4a34d88a1df5ea72d9bfbde07d8ccf",
+      "domain_id": "383c23fe3ee5b2ad143b409165d7c58bd701530427db3e1ff87e3c541fe82bde",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "BYrkstalln",
+          "ar_raw": "202001-202412",
+          "kallrad": 158,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "14618083bd7504a397d39a80655275b6a9ddbd09c6d8d36863875ed02c478c3a",
+        "path": "data/variable-documentation/14618083bd7504a397d39a80655275b6a9ddbd09c6d8d36863875ed02c478c3a.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -7202,6 +7985,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "HuvInkKalla12M",
       "variable": "Huvudsaklig inkomstkälla",
+      "register_version": "2020",
+      "source_task_id": "32acdac569131bbc86d3c380d7f9d7b6d4d6c373f22fe0b7c843cbc29430f10e",
+      "id": "72ca429b6d72e51054b6d98e48ec59a09e7eb78cf8135c9aab34f94d51a4a323",
+      "domain_id": "f13f7d016daad08954c261fe9986d9085a45055e03b922b150e1f83c406f7ebf",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "HuvInkKalla12M",
+          "ar_raw": "202001-202412",
+          "kallrad": 160,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "cb419ade4aa4f9fe585248e188dae4568ceec97d274df1a0c6e94f18fc551913",
+        "path": "data/variable-documentation/cb419ade4aa4f9fe585248e188dae4568ceec97d274df1a0c6e94f18fc551913.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "HuvInkKalla12M",
+      "variable": "Huvudsaklig inkomstkälla",
       "register_version": "2021",
       "source_task_id": "dccf0317fb5e4bd73c82b29ac86fe8bb50a0362bc942879007dee293caf4b215",
       "id": "44302f075dfeeb44620eae84f9862acfd392ecf8c27e0dada2267b863de83141",
@@ -7457,6 +8269,35 @@
         "path": "data/variable-documentation/1636a154ce80e2953eae9ae7da3cc5f79e3e7af09fc9adbcde8cab7e0bec5e00.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "HuvInkKalla1M",
+      "variable": "Huvudsaklig inkomstkälla",
+      "register_version": "2020",
+      "source_task_id": "ed1eda637b12e237d623bc141ff06188702a8f3647ae4a96fecb1b1fc940fbd5",
+      "id": "32264ac4cd90e0ba81c90a8996d6c5aed14f92aa58a4643f95ca61af0d49aa7b",
+      "domain_id": "f13f7d016daad08954c261fe9986d9085a45055e03b922b150e1f83c406f7ebf",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "HuvInkKalla1M",
+          "ar_raw": "202001-202412",
+          "kallrad": 161,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "072d034cc83742f7358ca6bce35cd8d2814d6d0418df424b0be04e0453a86921",
+        "path": "data/variable-documentation/072d034cc83742f7358ca6bce35cd8d2814d6d0418df424b0be04e0453a86921.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -7724,6 +8565,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "IALDFp",
       "variable": "Äldreförsörjningsstöd",
+      "register_version": "2020",
+      "source_task_id": "374d0a20f20138221aab64489b030c127ef1891155d53fff32d91f752219e849",
+      "id": "d2be25b370a88ed15732faac45369830d1ffb1af95f01705535eec60be2cfa7a",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "IALDFp",
+          "ar_raw": "202001-202412",
+          "kallrad": 162,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "a42d70b460e35100a324b05b0c59a0d6026818c60d8822d68002704cd936b47a",
+        "path": "data/variable-documentation/a42d70b460e35100a324b05b0c59a0d6026818c60d8822d68002704cd936b47a.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "IALDFp",
+      "variable": "Äldreförsörjningsstöd",
       "register_version": "2021",
       "source_task_id": "7319d348ed929d369e9387d2a177fd5ab20114658848cd41cc5f414bbdf5d183",
       "id": "aa360c97637c05fa4df62a8a020b6703fa54e5439fd08c7735166f698cddac3c",
@@ -7979,6 +8849,35 @@
         "path": "data/variable-documentation/65a6d4657a26f7f9a2618974411ccddf0d95b4b41c26bf05d190ed419f992938.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "IBB",
+      "variable": "Viktat inkomstbasbelopp",
+      "register_version": "2020",
+      "source_task_id": "cea64e5c5fff5b228a43e85ec1d2438eedd1e2fb20a60230aca2eb2d260ec18b",
+      "id": "4cc77f0a70c47f5d606859c8bdd8bf5c7e776750a7d83f117a360f8a433164b5",
+      "domain_id": "412a426562d09e2054f33ee5461fed33605cdae58dde189ce1e6ff67afe75575",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "IBB",
+          "ar_raw": "202001-202412",
+          "kallrad": 163,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "387983a265de2a7dd77bbffd9a1e0c51e3944cab4f11f5aa7710cf6fd3bacf09",
+        "path": "data/variable-documentation/387983a265de2a7dd77bbffd9a1e0c51e3944cab4f11f5aa7710cf6fd3bacf09.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -8246,6 +9145,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "IBOSTBUp",
       "variable": "Bostadsbidrag för barnfamiljer samt makar och ensamstående yngre än 29 år",
+      "register_version": "2020",
+      "source_task_id": "ec4b1211a5a068e3c885e74bb22c7f1f3679e6416b1dedea04490555b3794036",
+      "id": "a820f43cc0749b3804578fac55b25c7963a66fb0c319fdf8623f55ead100a807",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "IBOSTBUp",
+          "ar_raw": "202001-202412",
+          "kallrad": 164,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "3bf8fd1a0e6f7cacb89cb22e42a8ac4bd45efc3be5bd31e8ac942094d99a3250",
+        "path": "data/variable-documentation/3bf8fd1a0e6f7cacb89cb22e42a8ac4bd45efc3be5bd31e8ac942094d99a3250.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "IBOSTBUp",
+      "variable": "Bostadsbidrag för barnfamiljer samt makar och ensamstående yngre än 29 år",
       "register_version": "2021",
       "source_task_id": "8eaba71cb0ec5fbe1b66b1496dbc3165afa505350a4d774b53e306361bc66f2f",
       "id": "22f42066d24358d78a7aafe2c2c6de35ac57ed0e47888c9845a9a212a8cfc126",
@@ -8501,6 +9429,35 @@
         "path": "data/variable-documentation/a58c3283cbb76cda4bde8c36c55430e9281e9dc5615770a23a9d7f911618beb2.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "IBTPAPp",
+      "variable": "Bostadstillägg till pensionärer",
+      "register_version": "2020",
+      "source_task_id": "ece524c4d4c991fda1bcd0ff916ea8e446f7a2ffe1a01d73a66d3fe1ddf8e87d",
+      "id": "3cf338067d1143aff8bc21bbaaf94e9442050c43451c5a78ae7f66f27c8165b3",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "IBTPAPp",
+          "ar_raw": "202001-202412",
+          "kallrad": 165,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "e22cc36c7cb71ab69cc93d0fe4322b1e73af5b494863e796cba2f2b7a23a3ec8",
+        "path": "data/variable-documentation/e22cc36c7cb71ab69cc93d0fe4322b1e73af5b494863e796cba2f2b7a23a3ec8.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -8768,6 +9725,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "IBTPSAPp",
       "variable": "Särskilt bostadstillägg för pensionärer",
+      "register_version": "2020",
+      "source_task_id": "bb0ba5abee947787093fa5d7eb70cff40e9a5462018329de21bf04d1f1d5f65a",
+      "id": "2619212494ebb05ca4964980887926ea6606f2d36ce99d381eac9dc7c9f7706c",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "IBTPSAPp",
+          "ar_raw": "202001-202412",
+          "kallrad": 166,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "80db88f4577e1919744c832a513f36926ddbcacd6d90d60a965ef972bcdab05a",
+        "path": "data/variable-documentation/80db88f4577e1919744c832a513f36926ddbcacd6d90d60a965ef972bcdab05a.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "IBTPSAPp",
+      "variable": "Särskilt bostadstillägg för pensionärer",
       "register_version": "2021",
       "source_task_id": "dc3da14712922c74d5b9bf4bb1000db7f88e315edce187790f1f18e0f5dba0f2",
       "id": "ded593d29dbeb182b4626b4ee504b2db5c21098f82054855856e1b3fe1c768aa",
@@ -8791,6 +9777,35 @@
         "path": "data/variable-documentation/5b70e554c154249531bf2fa0ca9956788edcad6fdab101d1c8b678cd55b4703a.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "IBTPSAPp",
+      "variable": "Särskilt bostadstillägg för pensionärer",
+      "register_version": "2021",
+      "source_task_id": "bb0ba5abee947787093fa5d7eb70cff40e9a5462018329de21bf04d1f1d5f65a",
+      "id": "879ddae2ecf047779093d3a9ed0ada5b0c8f8c754b49dfe101a88e1fe4d53001",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "IBTPSAPp",
+          "ar_raw": "202001-202412",
+          "kallrad": 166,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "0c69a138a1822a8fc7001202c24435773e697a30bf5fcb0753741d198d8472ac",
+        "path": "data/variable-documentation/0c69a138a1822a8fc7001202c24435773e697a30bf5fcb0753741d198d8472ac.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -9000,6 +10015,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "IBTPSAp",
       "variable": "Bostadstillägg för personer med sjuk- och aktivitetsersättning",
+      "register_version": "2020",
+      "source_task_id": "1453c464b2a8d4b9d4c2019e2a75fd78c6a424cf978ac3086b45cba9bcc23f3c",
+      "id": "d527cd0b48aaaa0dace3acca8d1872444b2f033faf8fdcc1ba1e2bf555b0b5bc",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "IBTPSAp",
+          "ar_raw": "202001-202412",
+          "kallrad": 167,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "d50bf594f6f8135ba899feeb73f38be0b9332f157d30f16cd09fdcb08500ad71",
+        "path": "data/variable-documentation/d50bf594f6f8135ba899feeb73f38be0b9332f157d30f16cd09fdcb08500ad71.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "IBTPSAp",
+      "variable": "Bostadstillägg för personer med sjuk- och aktivitetsersättning",
       "register_version": "2021",
       "source_task_id": "f8d1066a7b004b0bc3704bd48efde29d285db26265f1847c8d92e5d49705bf10",
       "id": "d150e252a9cd8415c56e260eb9763e42f0a7468e858fb05a671da371b2354612",
@@ -9023,6 +10067,35 @@
         "path": "data/variable-documentation/ac381ba812ef95fe0cab5f1fb93dd05e43ffcdb478a9fc8d3365c6300a8cd231.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "IBTPSAp",
+      "variable": "Bostadstillägg för personer med sjuk- och aktivitetsersättning",
+      "register_version": "2021",
+      "source_task_id": "1453c464b2a8d4b9d4c2019e2a75fd78c6a424cf978ac3086b45cba9bcc23f3c",
+      "id": "f975dfb107c38d05657fc8d6b4d0eeb8051b19303b1293479546bf1cd81b8be7",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "IBTPSAp",
+          "ar_raw": "202001-202412",
+          "kallrad": 167,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "f35b8f87991d3e3f95ed6fb199080b63c2d6821f214be88f10576a7c7aab10cc",
+        "path": "data/variable-documentation/f35b8f87991d3e3f95ed6fb199080b63c2d6821f214be88f10576a7c7aab10cc.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -9232,6 +10305,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "IETABEp",
       "variable": "Ersättning vid deltagande i etableringsprogrammet",
+      "register_version": "2020",
+      "source_task_id": "a84c254e97fddc49d1b950f078fd61675638fbc377e3fbe27772c356a00b985a",
+      "id": "d59f235092f5a0375ee5181a6522a73a2bc0ee141a032ea6185ea763a0789ef0",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "IETABEp",
+          "ar_raw": "202001-202412",
+          "kallrad": 168,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "a95e3bc2279821bc9cd51caa6a404dca07b7102e514213177dc23d482af7bb86",
+        "path": "data/variable-documentation/a95e3bc2279821bc9cd51caa6a404dca07b7102e514213177dc23d482af7bb86.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "IETABEp",
+      "variable": "Ersättning vid deltagande i etableringsprogrammet",
       "register_version": "2021",
       "source_task_id": "1feac284438ecd4b1c6aa379966532b6e91d27944c63dfbcc8227d889b71e1a0",
       "id": "db232eefebc216616c703e6601b2c1755d0a5f36c2251f70cbd4d47bee1e29c1",
@@ -9255,6 +10357,35 @@
         "path": "data/variable-documentation/8a37c4652f17ba7118be1b9b6d4d63b6e76d53860f6d16ac7bf1cf3afdc28639.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "IETABEp",
+      "variable": "Ersättning vid deltagande i etableringsprogrammet",
+      "register_version": "2021",
+      "source_task_id": "a84c254e97fddc49d1b950f078fd61675638fbc377e3fbe27772c356a00b985a",
+      "id": "1efea221733070dcc2aca199cdda1a1957517484237823f1f7f67e024812c0dd",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "IETABEp",
+          "ar_raw": "202001-202412",
+          "kallrad": 168,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "a0f0e334359e2c53ab8b1d78295325b7a67fe21af01becd841c29089c2e5334f",
+        "path": "data/variable-documentation/a0f0e334359e2c53ab8b1d78295325b7a67fe21af01becd841c29089c2e5334f.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -9638,6 +10769,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "InkKalla1",
       "variable": "Ersättning för arbete",
+      "register_version": "2020",
+      "source_task_id": "751670515e4f83043867c004731c072b497c2301542e40a8bdae93f78d726cff",
+      "id": "fe6634594d6982d5c561ab529a453449e68bb0665d7ef2a60eb8a57d163b3a30",
+      "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla1",
+          "ar_raw": "202001-202412",
+          "kallrad": 171,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "b711d2b81d1697d4294380ce06b75c897dfee9c7a2845419cd76d6339b261cf5",
+        "path": "data/variable-documentation/b711d2b81d1697d4294380ce06b75c897dfee9c7a2845419cd76d6339b261cf5.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla1",
+      "variable": "Ersättning för arbete",
       "register_version": "2021",
       "source_task_id": "87d9c0e80fda05d77b0dd98e44e9f65e961e79cbc333ae70a4e06e9cbbe6beb1",
       "id": "fa5b86b380ebdc9f933035b2cb5dbcd6800aa48dfa4bf5b517ac9e4ac1070bd0",
@@ -9661,6 +10821,35 @@
         "path": "data/variable-documentation/7df8daeb65a93eead514c3321fd78acd7b76ff71fb50ee68037bf1482c78ff20.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla1",
+      "variable": "Ersättning för arbete",
+      "register_version": "2021",
+      "source_task_id": "751670515e4f83043867c004731c072b497c2301542e40a8bdae93f78d726cff",
+      "id": "3c9caccdff4fb4b7b615496e82bfb374de3fc80b2d74b0c960df3d821d4d4934",
+      "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla1",
+          "ar_raw": "202001-202412",
+          "kallrad": 171,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "06eeecac9b2d4580b5243478ebe978eb62d04884e0365bc34f09e0299f65d16c",
+        "path": "data/variable-documentation/06eeecac9b2d4580b5243478ebe978eb62d04884e0365bc34f09e0299f65d16c.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -9870,6 +11059,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "InkKalla2",
       "variable": "Ersättning vid arbetslöshet",
+      "register_version": "2020",
+      "source_task_id": "509a208f30888923f1a6c4eee4a357754f6dd7907571e4caac3c0540cdc5dfc5",
+      "id": "9420fae3f677e2e12872316bded54b87c3f1289e2cfce3f33cf2f3dc0c4c1da3",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla2",
+          "ar_raw": "202001-202412",
+          "kallrad": 172,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "c3158caae35763bf8b3e5accbf380db4798fc5c2aab3299b7c7a5eaf792bd08f",
+        "path": "data/variable-documentation/c3158caae35763bf8b3e5accbf380db4798fc5c2aab3299b7c7a5eaf792bd08f.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla2",
+      "variable": "Ersättning vid arbetslöshet",
       "register_version": "2021",
       "source_task_id": "dbe82bc85428a7996d8f0151d83b014733ceb1c17833a8ab54bf1cbfa9e6e860",
       "id": "a242f442cc396bc60f69c8bb9a6638f98fdfee807a86b0741745d34a6a030c0a",
@@ -9893,6 +11111,35 @@
         "path": "data/variable-documentation/c3c28e6d896656b8e802971573d6d4a0d56e98cade4b50c32023ecc9b4227730.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla2",
+      "variable": "Ersättning vid arbetslöshet",
+      "register_version": "2021",
+      "source_task_id": "509a208f30888923f1a6c4eee4a357754f6dd7907571e4caac3c0540cdc5dfc5",
+      "id": "83e00635a76bc893d808bcbc1a820d7f4c4423a723a0fbf0e11096b0b0467880",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla2",
+          "ar_raw": "202001-202412",
+          "kallrad": 172,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "627eb91534f40470688a233e22dd05ab87f24f09e66664b3cef1c4b790dc2818",
+        "path": "data/variable-documentation/627eb91534f40470688a233e22dd05ab87f24f09e66664b3cef1c4b790dc2818.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -10102,6 +11349,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "InkKalla3",
       "variable": "Ersättning för studier",
+      "register_version": "2020",
+      "source_task_id": "2884e3220eb5f7dd5f468483348c7673fd1c8c49053639315ea7203a3ca32e7b",
+      "id": "8553b9e981de9951a239b3d777c54a528bbf42eee31fc9f997ff3420b61420a0",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla3",
+          "ar_raw": "202001-202412",
+          "kallrad": 173,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "dd17899f1afb8c7365213ba10951fe39645c4686c801047566537fa7672f28e3",
+        "path": "data/variable-documentation/dd17899f1afb8c7365213ba10951fe39645c4686c801047566537fa7672f28e3.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla3",
+      "variable": "Ersättning för studier",
       "register_version": "2021",
       "source_task_id": "e44a997f9cdb0d7a36b5e62de8146d1fc756e09516c805831e7371c4f1aa0d3f",
       "id": "3958aec3df869196ebbfb4583f4b315d2a247dd99fec6fb06249650b0c92f51b",
@@ -10125,6 +11401,35 @@
         "path": "data/variable-documentation/bfe2caa52713bec2cbf9515508dfa1f8d8433043c7c5a00c1a4e2a0e0a21afcd.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla3",
+      "variable": "Ersättning för studier",
+      "register_version": "2021",
+      "source_task_id": "2884e3220eb5f7dd5f468483348c7673fd1c8c49053639315ea7203a3ca32e7b",
+      "id": "590e487662c7801d6624f10e93db157998237ef41887489bcf78ce38105cf921",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla3",
+          "ar_raw": "202001-202412",
+          "kallrad": 173,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "9a650bc7342be24e21cc6c0f4df8350ef5ead6e3c849a3902a7bb4fdc5c5ae28",
+        "path": "data/variable-documentation/9a650bc7342be24e21cc6c0f4df8350ef5ead6e3c849a3902a7bb4fdc5c5ae28.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -10334,6 +11639,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "InkKalla4",
       "variable": "Pension",
+      "register_version": "2020",
+      "source_task_id": "828cd2f9abfc9ffa75aa9c6e1a1eefd5277f71a1eb83386efea16a01bf238b85",
+      "id": "0218fb3fd4bcdd37b3e4ff5e594f788f3fd210033a9b694f9ce0bba76201940f",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla4",
+          "ar_raw": "202001-202412",
+          "kallrad": 174,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "78b996c191478b3f5ff01a81e255e72c53e8b6a1dd89ceda985d747ec5422857",
+        "path": "data/variable-documentation/78b996c191478b3f5ff01a81e255e72c53e8b6a1dd89ceda985d747ec5422857.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla4",
+      "variable": "Pension",
       "register_version": "2021",
       "source_task_id": "2c28795b4da769bff55afe6c7a9aca27d6cffb4246b429d0ab540d289bcddeab",
       "id": "55aaabca061464a5fe91985b329ca4bc246fed8b6a9596f5eb6b9ae1b94ad8e3",
@@ -10357,6 +11691,35 @@
         "path": "data/variable-documentation/f29e0e0ce0abd22bd05a62ee33bdc78ee4035e25ba1a9f862566b4221212956f.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla4",
+      "variable": "Pension",
+      "register_version": "2021",
+      "source_task_id": "828cd2f9abfc9ffa75aa9c6e1a1eefd5277f71a1eb83386efea16a01bf238b85",
+      "id": "065f77483175a206b002ae3ddd26494db7f06d2a6eac80e933ed6ec7e3f18d86",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla4",
+          "ar_raw": "202001-202412",
+          "kallrad": 174,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "e79aab511040586e51a64b2ea64240757765f38684f8118f17eaff56b52d2f08",
+        "path": "data/variable-documentation/e79aab511040586e51a64b2ea64240757765f38684f8118f17eaff56b52d2f08.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -10566,6 +11929,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "InkKalla5",
       "variable": "Ersättning vid långvarigt nedsatt arbetsförmåga",
+      "register_version": "2020",
+      "source_task_id": "2a6bcf20c397db42a923eb944f895e11d12b65a946ddcb0de1642dde0eb7d73a",
+      "id": "5d06fdd6a674ad3fa3b2c5c4c01a5ace2d06dda9a3cce3eaf70a82f56a118138",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla5",
+          "ar_raw": "202001-202412",
+          "kallrad": 175,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "54c0555c6e3ed34b61d5ec8a845cd3c0650c54ff21975d751f29efef76eae04b",
+        "path": "data/variable-documentation/54c0555c6e3ed34b61d5ec8a845cd3c0650c54ff21975d751f29efef76eae04b.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla5",
+      "variable": "Ersättning vid långvarigt nedsatt arbetsförmåga",
       "register_version": "2021",
       "source_task_id": "77d5de35e8ed8db27f9f70fdc8e316d9c43dbc3a2ada60df874d86b7d06c5d21",
       "id": "fb85eed24598fdd923ebc15f123d26d07c159bc373ec32ab3826683f63c2a44e",
@@ -10589,6 +11981,35 @@
         "path": "data/variable-documentation/a9d649a54131de3907c889afc417928cc6708487cc3e5601b950a74fdbf2b572.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla5",
+      "variable": "Ersättning vid långvarigt nedsatt arbetsförmåga",
+      "register_version": "2021",
+      "source_task_id": "2a6bcf20c397db42a923eb944f895e11d12b65a946ddcb0de1642dde0eb7d73a",
+      "id": "3fec86cc549e29c61e38122e3082de7174c5f21ba83d413de2103ea16e95766b",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla5",
+          "ar_raw": "202001-202412",
+          "kallrad": 175,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "ddbcac864c7720024ebdc5a23338f520c5057a56156dbb7d200cdae8e9f25e2e",
+        "path": "data/variable-documentation/ddbcac864c7720024ebdc5a23338f520c5057a56156dbb7d200cdae8e9f25e2e.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -10798,6 +12219,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "InkKalla6",
       "variable": "Ersättning vid sjukdom",
+      "register_version": "2020",
+      "source_task_id": "b562b24fec1b928a4bb5f14ecdd67f9c79f7dd968dc9d90da88a6e0c4953716c",
+      "id": "72978d67626ac60525e95d54d7626530903bdcda7b8a6ab2f5b342ddf1728afa",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla6",
+          "ar_raw": "202001-202412",
+          "kallrad": 176,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "273e8baadb14fe4726b3203905d59800083808762ff7e8039f330acf48ff77a5",
+        "path": "data/variable-documentation/273e8baadb14fe4726b3203905d59800083808762ff7e8039f330acf48ff77a5.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla6",
+      "variable": "Ersättning vid sjukdom",
       "register_version": "2021",
       "source_task_id": "b9d441342e97bc9acbe5e0fd15fea76eef36cecc7f43857b5168fe917d42c9ca",
       "id": "ffbb18a0cdda55e897d8ef4d407802eee261a4262aa8ee7edc5c3955d1016faa",
@@ -10821,6 +12271,35 @@
         "path": "data/variable-documentation/680bfedd72f68ebab1107ed97ea94dd715827cd94d551d9203520c69b396ba6d.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla6",
+      "variable": "Ersättning vid sjukdom",
+      "register_version": "2021",
+      "source_task_id": "b562b24fec1b928a4bb5f14ecdd67f9c79f7dd968dc9d90da88a6e0c4953716c",
+      "id": "86575ba97e7bcb81c835a0574dc5cb18cb08646db8cef3b91005b2fdb42c6cec",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla6",
+          "ar_raw": "202001-202412",
+          "kallrad": 176,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "74fd5c27adcde6b94c838516fefc87b724a6889545debd3dc8458f8e8a3e5c53",
+        "path": "data/variable-documentation/74fd5c27adcde6b94c838516fefc87b724a6889545debd3dc8458f8e8a3e5c53.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -11030,6 +12509,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "InkKalla7",
       "variable": "Ersättning vid föräldraledighet och/eller närståendeomvårdnad",
+      "register_version": "2020",
+      "source_task_id": "04c2719dc2f60130e2bb60c1524e9e8c1f76ede9aa8a9bf786f4c4c8a4471fdc",
+      "id": "029ccd8510bb55dfdd52fb787153fc142c9b8733ad61af51e04b3979ed243deb",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla7",
+          "ar_raw": "202001-202412",
+          "kallrad": 177,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "d954e3df19d3472fa1da6798a5280ede58dbd31e0b038db01cb37089ff14adc2",
+        "path": "data/variable-documentation/d954e3df19d3472fa1da6798a5280ede58dbd31e0b038db01cb37089ff14adc2.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla7",
+      "variable": "Ersättning vid föräldraledighet och/eller närståendeomvårdnad",
       "register_version": "2021",
       "source_task_id": "4e5cd7c84162b11a1c1b83cab8990aefd91416434934e0182ffb27c1bc2ae2eb",
       "id": "2a794345f3e5be6d1a0c36e2096de40b580ef86f1d6156aa74a5198ec66766a8",
@@ -11053,6 +12561,35 @@
         "path": "data/variable-documentation/419db10cffa755f2a55629f97ef2c6a0ac7738ac77e90e17eca591df279db10b.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla7",
+      "variable": "Ersättning vid föräldraledighet och/eller närståendeomvårdnad",
+      "register_version": "2021",
+      "source_task_id": "04c2719dc2f60130e2bb60c1524e9e8c1f76ede9aa8a9bf786f4c4c8a4471fdc",
+      "id": "c33077b4528a702c082d65587a3ca8024312e8b06a178e728def8ad5e5c85ebe",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla7",
+          "ar_raw": "202001-202412",
+          "kallrad": 177,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "db1038dec4f144dc23fae47b14affe8226d873ee5d3ef37c95f219b4b5f94245",
+        "path": "data/variable-documentation/db1038dec4f144dc23fae47b14affe8226d873ee5d3ef37c95f219b4b5f94245.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -11262,6 +12799,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "InkKalla8",
       "variable": "Ekonomiskt stöd",
+      "register_version": "2020",
+      "source_task_id": "6dbcce3bf34483413bff5b289b3e279c932d177ba858735438208da03ddb44bd",
+      "id": "239f3aeee48a12e9bccc78c2686cf682d5f56e058f3ac2bc141c3bea4676b52c",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla8",
+          "ar_raw": "202001-202412",
+          "kallrad": 178,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "064af55d424f3da1f6bab2889642bade39161963156d362ab49aa4881dd7038e",
+        "path": "data/variable-documentation/064af55d424f3da1f6bab2889642bade39161963156d362ab49aa4881dd7038e.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla8",
+      "variable": "Ekonomiskt stöd",
       "register_version": "2021",
       "source_task_id": "35ac87794dfc8c383883c84d2c5adbcfecc15d6dbf3b0d527d770638727b885d",
       "id": "60f6cd11bffb2b2de27470416db64631c468603e165af27f46aa7a141e9a50e0",
@@ -11285,6 +12851,35 @@
         "path": "data/variable-documentation/7c3414d65a6e00b039a34aa7264f14aec9b8b4fa64d57e75181b92d330fd4845.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "InkKalla8",
+      "variable": "Ekonomiskt stöd",
+      "register_version": "2021",
+      "source_task_id": "6dbcce3bf34483413bff5b289b3e279c932d177ba858735438208da03ddb44bd",
+      "id": "84e850ca9743ffcb0ed10d597f8bf6c19421830fef343a3f58802da09a42c763",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "InkKalla8",
+          "ar_raw": "202001-202412",
+          "kallrad": 178,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "6992728795ecdbc92d1f1c1c6be969c383389b86d505e75b99e85df23d2ff3b7",
+        "path": "data/variable-documentation/6992728795ecdbc92d1f1c1c6be969c383389b86d505e75b99e85df23d2ff3b7.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -11494,6 +13089,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "Jurform",
       "variable": "Juridisk form",
+      "register_version": "2020",
+      "source_task_id": "eb43b1ebc865bec42accdb0a60239e2a0a06056697a8e83df9d58df738188dba",
+      "id": "a72d8d23dbfa66810802252170fa668bbfd577803355e1229db2f0712de5be28",
+      "domain_id": "0e1783545ea1177d791c4f734afda380919b6206ee53fedfdf585dcb23b73faa",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "Jurform",
+          "ar_raw": "202001-202412",
+          "kallrad": 179,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "b7a4312e1cd4b695af76ba9d93ac7162610f3a2a3336fcc0ebe5d84a988de786",
+        "path": "data/variable-documentation/b7a4312e1cd4b695af76ba9d93ac7162610f3a2a3336fcc0ebe5d84a988de786.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "Jurform",
+      "variable": "Juridisk form",
       "register_version": "2021",
       "source_task_id": "14bace3bb8baacea6cdd95a0fea7d12ff53d03c20961489b667fbe77b61e21f0",
       "id": "7e44256d8a91e8e466a76deda70c7afb2c1073390b8609f6788e72ccc20039c5",
@@ -11517,6 +13141,35 @@
         "path": "data/variable-documentation/56168673c0ad2424683d21a76be3d7717bd67a60647a5cdafb20ef1d532dac3f.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "Jurform",
+      "variable": "Juridisk form",
+      "register_version": "2021",
+      "source_task_id": "eb43b1ebc865bec42accdb0a60239e2a0a06056697a8e83df9d58df738188dba",
+      "id": "fa3b2249371e08c04375b073e67c9ce23fe85a55c070f20dc681905252f184f8",
+      "domain_id": "f3ed0b51d85394934d34f954f9b7ca9b59b33cf2ba92422438a1bf22397dd2c8",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "Jurform",
+          "ar_raw": "202001-202412",
+          "kallrad": 179,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "6714e1dab4169b626f2d978928068ecaaec19494033c38b1d30121b6cfee5daf",
+        "path": "data/variable-documentation/6714e1dab4169b626f2d978928068ecaaec19494033c38b1d30121b6cfee5daf.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -11726,6 +13379,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "Kommun",
       "variable": "Kommun",
+      "register_version": "2020",
+      "source_task_id": "e2019b6d8bb6550f923935ca88f460b32c7fe27f0a8ec65ea13b427c04f8e6f8",
+      "id": "d2847a113f1b6fc7f582e3f73e936a41c46260feb7987d51089fb00eef0684db",
+      "domain_id": "c67d6950d8e1bc4f137d10e239d68f5b4dbb4422abaffefc81c838ee66d32f85",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "Kommun",
+          "ar_raw": "202001-202412",
+          "kallrad": 180,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "b0e54c488737b13b12de9c3a5366f2d7013a98c892eab99712ad568a236b47b6",
+        "path": "data/variable-documentation/b0e54c488737b13b12de9c3a5366f2d7013a98c892eab99712ad568a236b47b6.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "Kommun",
+      "variable": "Kommun",
       "register_version": "2021",
       "source_task_id": "dafb3ba69eeaaf52352558ee4bed549b4e760a91295ae11bc2ad5bb50d3420f9",
       "id": "273a620cbb63143d55a1ca729b81a2838f545bbd860192f015002a84dfa24e84",
@@ -11749,6 +13431,35 @@
         "path": "data/variable-documentation/cf5768277d4a8c30d8fe0dd95e71f02c276dfb80af20b485e471c456ca090f3d.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "Kommun",
+      "variable": "Kommun",
+      "register_version": "2021",
+      "source_task_id": "e2019b6d8bb6550f923935ca88f460b32c7fe27f0a8ec65ea13b427c04f8e6f8",
+      "id": "cf9310441c442b287d88990b06eca765d55870fecb97ec9d1888c33fde5369ea",
+      "domain_id": "7eb81344b5d5e84540bcb023fddc72bf675de9213af7d8b445c63d9d91a87631",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "Kommun",
+          "ar_raw": "202001-202412",
+          "kallrad": 180,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "132e68ee3bfc5e23741bc558bcb931e141ac3cba9b75ee5b95ce404607563042",
+        "path": "data/variable-documentation/132e68ee3bfc5e23741bc558bcb931e141ac3cba9b75ee5b95ce404607563042.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -11958,6 +13669,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "Lan",
       "variable": "Län",
+      "register_version": "2020",
+      "source_task_id": "6eb16e8e3c8becb847e2e853196b585fddc3e7be351824d17e6ec7ba8d515c75",
+      "id": "825d66bbebdcc38967deabda7ef681093a6b830c43ffb6a77dc92b5d70dfc349",
+      "domain_id": "4c7934644968fa524ab56221f0a031302b9a4a2a05a0c797194dfd3c48951395",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "Lan",
+          "ar_raw": "202001-202412",
+          "kallrad": 181,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "5fa93fe5f9ea7884e78b1227e0e47281c927e09f991ef530afe79e1a5cf88ae8",
+        "path": "data/variable-documentation/5fa93fe5f9ea7884e78b1227e0e47281c927e09f991ef530afe79e1a5cf88ae8.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "Lan",
+      "variable": "Län",
       "register_version": "2021",
       "source_task_id": "0431776c9e58ad7109c285b10d0328254f1b8245fe05905869a685e4dd96a8ed",
       "id": "054a5eeb3f8a6a96fa940e044999c35022f2701d8641c6f111a5ec45f0904cb0",
@@ -11981,6 +13721,35 @@
         "path": "data/variable-documentation/10ef714d533c08730b2b0f85b2e4417886be054fc7b0813c19216db5fd831b80.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "Lan",
+      "variable": "Län",
+      "register_version": "2021",
+      "source_task_id": "6eb16e8e3c8becb847e2e853196b585fddc3e7be351824d17e6ec7ba8d515c75",
+      "id": "7a4258b1c8301d6825aebe572506ff5ea879eaf19addeb2853a5dfc53d4712d3",
+      "domain_id": "c6860311bbd3145f6d87a014c7d6ceb661f1b2a93d469587d0a781815d1ddb8c",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "Lan",
+          "ar_raw": "202001-202412",
+          "kallrad": 181,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "359f887adede58a9ae344b0a0d75dfcfe8ff006716acceb80c37e5e0a3832300",
+        "path": "data/variable-documentation/359f887adede58a9ae344b0a0d75dfcfe8ff006716acceb80c37e5e0a3832300.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -12190,6 +13959,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "Sektor",
       "variable": "Institutionell sektor",
+      "register_version": "2020",
+      "source_task_id": "a1ac986919497b208a78d7b900397fc2af91b4b013f4c5a6adbdd5fad8e3d04b",
+      "id": "5cb8201e9a7270871e4aa057b13cf6e40650081274e307652faaf23670a3a849",
+      "domain_id": "afdc577d4dd821a2af9c72b038cb3b420cd59ccad51d729d72c4008110f56f4b",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "Sektor",
+          "ar_raw": "202001-202412",
+          "kallrad": 185,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "8687b351a80c17ca002f36621f6e866b31145a26199cff099feb6eada813e351",
+        "path": "data/variable-documentation/8687b351a80c17ca002f36621f6e866b31145a26199cff099feb6eada813e351.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "Sektor",
+      "variable": "Institutionell sektor",
       "register_version": "2021",
       "source_task_id": "52f8a5631688ef20d2b21b4bc8dae60d80cb631346d6fa0b06738f07e903b2f1",
       "id": "321c6d9173c94d1396a81f9715fa81f55c997821f61004f32afa046d27cb6bb1",
@@ -12213,6 +14011,35 @@
         "path": "data/variable-documentation/5d78c72bebace98299136db49869b13817ea3d4e6b4db9030bcf7efe578170cc.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "Sektor",
+      "variable": "Institutionell sektor",
+      "register_version": "2021",
+      "source_task_id": "a1ac986919497b208a78d7b900397fc2af91b4b013f4c5a6adbdd5fad8e3d04b",
+      "id": "0fb392079bdeff3a96653b84d57ae0572c9f68c773f8ffa31ca0fb79c1877f5c",
+      "domain_id": "afdc577d4dd821a2af9c72b038cb3b420cd59ccad51d729d72c4008110f56f4b",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "Sektor",
+          "ar_raw": "202001-202412",
+          "kallrad": 185,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "22e26e84d5f4380e0f6385e73bb1925bb3bc50382feac663af9cb94f1f044189",
+        "path": "data/variable-documentation/22e26e84d5f4380e0f6385e73bb1925bb3bc50382feac663af9cb94f1f044189.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -12422,6 +14249,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "TAKp",
       "variable": "Aktivitetsersättning",
+      "register_version": "2020",
+      "source_task_id": "38cff2482a9bab3a81f40b94fd5b59e098e8b1a34f17b0dbb1c5175200af3173",
+      "id": "ed2087a98cc8bc99c43f071dc8c9ba6b6740a3d06b9ccbcd351b9f6284cb0a6a",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "TAKp",
+          "ar_raw": "202001-202412",
+          "kallrad": 186,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "980be766a3d5482b86ec6708d9dffafa192de7611b563add47c3036d9188aa0c",
+        "path": "data/variable-documentation/980be766a3d5482b86ec6708d9dffafa192de7611b563add47c3036d9188aa0c.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "TAKp",
+      "variable": "Aktivitetsersättning",
       "register_version": "2021",
       "source_task_id": "403f56f878dd1fd4181aa93d67fae2e6d164f0d19b508c5f42023d3e32e746f0",
       "id": "21ad223b46333136f20ec84b86de70bd2a6ae54203c8a101f351672cd0a24a71",
@@ -12445,6 +14301,35 @@
         "path": "data/variable-documentation/fee263ed540390cf60768cdfebdf937256dbdab4d7999404188749570a2b6c5f.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "TAKp",
+      "variable": "Aktivitetsersättning",
+      "register_version": "2021",
+      "source_task_id": "38cff2482a9bab3a81f40b94fd5b59e098e8b1a34f17b0dbb1c5175200af3173",
+      "id": "633ce3d072e64340699675fdc1a71267acb35207302edb92f2c0680bba2ebc2a",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "TAKp",
+          "ar_raw": "202001-202412",
+          "kallrad": 186,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "6125c2a9ca00f5f9a73825c2af722dc6169b4c2dbc4ebd1bf1be211862941287",
+        "path": "data/variable-documentation/6125c2a9ca00f5f9a73825c2af722dc6169b4c2dbc4ebd1bf1be211862941287.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -12654,6 +14539,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "TFORPFp",
       "variable": "Föräldrapenning, barns födelse",
+      "register_version": "2020",
+      "source_task_id": "f85d1ac4a57617ffa605ca3cae9048135734dfe428c465c1eca3b9faded42bbe",
+      "id": "4fe2e2f6e918cbc15a63e85005a172f4b747ddc99baf98f8b4acc87c5184c3e9",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "TFORPFp",
+          "ar_raw": "202001-202412",
+          "kallrad": 187,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "9046146e8347eb869fa966ba51fa4e80626d0741077f0be2385ff11c1dfd6064",
+        "path": "data/variable-documentation/9046146e8347eb869fa966ba51fa4e80626d0741077f0be2385ff11c1dfd6064.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "TFORPFp",
+      "variable": "Föräldrapenning, barns födelse",
       "register_version": "2021",
       "source_task_id": "fb0a7cd35dcdbf08e7e62ec2dfac724f17ecdd616f5da5dea899244f073dfcac",
       "id": "c68e2e5ed9e34f4b30cd3fc09507c8c4fc7ff25e44c96199a3c60a72434228d1",
@@ -12677,6 +14591,35 @@
         "path": "data/variable-documentation/2defdee9feaa92486e18da38ca2b40484c8315914d833fcdc29b5e94b7ab6cd1.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "TFORPFp",
+      "variable": "Föräldrapenning, barns födelse",
+      "register_version": "2021",
+      "source_task_id": "f85d1ac4a57617ffa605ca3cae9048135734dfe428c465c1eca3b9faded42bbe",
+      "id": "d4f19ba6af079db2f107c1aa42b98dca45129abccdee63cad14bce74156b3869",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "TFORPFp",
+          "ar_raw": "202001-202412",
+          "kallrad": 187,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "ffa27f14d5cd40b72c5fa8f330d42cd2c94f1c1885bb8ddf6026383be3f43c7e",
+        "path": "data/variable-documentation/ffa27f14d5cd40b72c5fa8f330d42cd2c94f1c1885bb8ddf6026383be3f43c7e.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -12886,6 +14829,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "TFORPTp",
       "variable": "Föräldrapenning, tillfällig vård av barn",
+      "register_version": "2020",
+      "source_task_id": "4f3657d5e75c9941f395cd93a803c05be686b69273fd88200a8995db2b02a719",
+      "id": "c0761fbf544cb17a1c9c44e0001ad63db0156ff603bfd510bf5b428e3da7b0e6",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "TFORPTp",
+          "ar_raw": "202001-202412",
+          "kallrad": 188,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "1b720cf92936380890813175a59269adde03f912696476e55d233bdd54c31419",
+        "path": "data/variable-documentation/1b720cf92936380890813175a59269adde03f912696476e55d233bdd54c31419.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "TFORPTp",
+      "variable": "Föräldrapenning, tillfällig vård av barn",
       "register_version": "2021",
       "source_task_id": "03cf1c714eff8ce196659fd40343d215dcbc3e18678ca16d7693adaca442655d",
       "id": "e8650ac57ce78bac4f7a67088da892ea2021c2897564449d5969e451c8bb2529",
@@ -12909,6 +14881,35 @@
         "path": "data/variable-documentation/7a3e24cfeee28cec076c14ac0960754ac906276aa597d890f9b6fd0f7eca961f.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "TFORPTp",
+      "variable": "Föräldrapenning, tillfällig vård av barn",
+      "register_version": "2021",
+      "source_task_id": "4f3657d5e75c9941f395cd93a803c05be686b69273fd88200a8995db2b02a719",
+      "id": "d7ca641fa520db662a6d3928d306abe9169b5c2b66b7c4923591a24f2eabd3e4",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "TFORPTp",
+          "ar_raw": "202001-202412",
+          "kallrad": 188,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "cdeea2a25673d9c00769d7dcf3920215a6713cd05f5fd7015191329392d9e2c9",
+        "path": "data/variable-documentation/cdeea2a25673d9c00769d7dcf3920215a6713cd05f5fd7015191329392d9e2c9.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -13176,6 +15177,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "TREHABp",
       "variable": "Rehabiliteringsersättning",
+      "register_version": "2020",
+      "source_task_id": "1bdeb5dd16be696d9be479900b34b95f4806cc7e297ab8233d297213dff19e97",
+      "id": "42d71f491ab43d803e40050e29d529706cdaa8c872d3c1214380c34b5f5f233f",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "TREHABp",
+          "ar_raw": "202001-202412",
+          "kallrad": 190,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "3f2a9d569972d3a604139c46bfb30682057d314c4b5dd492884952afb76cb958",
+        "path": "data/variable-documentation/3f2a9d569972d3a604139c46bfb30682057d314c4b5dd492884952afb76cb958.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "TREHABp",
+      "variable": "Rehabiliteringsersättning",
       "register_version": "2021",
       "source_task_id": "ede43b35ea4089e207a8d5f4cc66cec20ec7c704ea72c7b986b744684294a749",
       "id": "5323b396236e79e86cfd440a90a5f3d0d8e81e0fbd23dc6f8cb37884c6b3545d",
@@ -13199,6 +15229,35 @@
         "path": "data/variable-documentation/f693541628be10e1677ebccef267cc5ce3cfbad7da17d2c16ab3eb7e6157e2cc.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "TREHABp",
+      "variable": "Rehabiliteringsersättning",
+      "register_version": "2021",
+      "source_task_id": "1bdeb5dd16be696d9be479900b34b95f4806cc7e297ab8233d297213dff19e97",
+      "id": "38e3bee3c24987f3e8c8a3c684144e0b4cb8b650f6d87caefdb55a5827628187",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "TREHABp",
+          "ar_raw": "202001-202412",
+          "kallrad": 190,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "ca5eee28f8ffdc8adf928d41f9cf5d47cc89c92147b63bd58cafdefc19f4af88",
+        "path": "data/variable-documentation/ca5eee28f8ffdc8adf928d41f9cf5d47cc89c92147b63bd58cafdefc19f4af88.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -13408,6 +15467,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "TSEp",
       "variable": "Sjukersättning",
+      "register_version": "2020",
+      "source_task_id": "3be1d58d14385d4c2232af66da128b38ef43777d3987ee069499a42d0ce32968",
+      "id": "08b87b652d721c7a28a5b99d593e9f0af329cd96a96df00430ee0bc254384c87",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "TSEp",
+          "ar_raw": "202001-202412",
+          "kallrad": 191,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "fed7706f046bf72a6ec17299b20b2b760e93986de27335717f39dff46c60527a",
+        "path": "data/variable-documentation/fed7706f046bf72a6ec17299b20b2b760e93986de27335717f39dff46c60527a.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "TSEp",
+      "variable": "Sjukersättning",
       "register_version": "2021",
       "source_task_id": "08e480d6adaa1ae2ae142524bf63fc4904d24ab552b770ab5ce9dcd1a251929b",
       "id": "a64a7aa3542dbf21279bd6262ff422445f3c89d50dea802793bef51ca0c032c6",
@@ -13431,6 +15519,35 @@
         "path": "data/variable-documentation/33bc5058dc51f8c207c6bab39d3508b09156a54d2a49133f6fc0828c1af28714.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "TSEp",
+      "variable": "Sjukersättning",
+      "register_version": "2021",
+      "source_task_id": "3be1d58d14385d4c2232af66da128b38ef43777d3987ee069499a42d0ce32968",
+      "id": "68c32249a2c0bcc2c58027f4f3c337cd008bd3ab5bd5e28ba64ad8048d7a1b63",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "TSEp",
+          "ar_raw": "202001-202412",
+          "kallrad": 191,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "541deac64c5e621b3c4d1324d841aba376a00feefbc952cd2271ad84c10cabef",
+        "path": "data/variable-documentation/541deac64c5e621b3c4d1324d841aba376a00feefbc952cd2271ad84c10cabef.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -13640,6 +15757,35 @@
       "variant": "Slutliga månadsuppgifter",
       "column": "TSJUKPp",
       "variable": "Sjukpenning",
+      "register_version": "2020",
+      "source_task_id": "9549391287935e1dbc139aa9602cbba4edd3105d3a8d6d9c0730028546ed25eb",
+      "id": "c7825da93f055188d4916924ddd877e16ec1143ec572475aa858dc7b07a4b757",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "TSJUKPp",
+          "ar_raw": "202001-202412",
+          "kallrad": 192,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "52ee4fef69f1b96d93e0a85c13f6690a0e402390378833e8b2350bafce084178",
+        "path": "data/variable-documentation/52ee4fef69f1b96d93e0a85c13f6690a0e402390378833e8b2350bafce084178.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "TSJUKPp",
+      "variable": "Sjukpenning",
       "register_version": "2021",
       "source_task_id": "d2cf444b0583b9b2c880fe5056120e384fdeb97c3be3036ed38a44721edf5658",
       "id": "8a54539ae7ae1dd4dad52f556d8235735fae624c2c9bf5e14754d3f29add2380",
@@ -13663,6 +15809,35 @@
         "path": "data/variable-documentation/4cfe89cff4c6fad2f185af09b08e6600f839c9e4d660a9dc04fdab68c36dceab.json"
       },
       "documentation_retrieved_at": "2026-11-21T10:23:39+00:00"
+    },
+    {
+      "register": "Befolkningens arbetsmarknadsstatus (BAS)",
+      "variant": "Slutliga månadsuppgifter",
+      "column": "TSJUKPp",
+      "variable": "Sjukpenning",
+      "register_version": "2021",
+      "source_task_id": "9549391287935e1dbc139aa9602cbba4edd3105d3a8d6d9c0730028546ed25eb",
+      "id": "26cb86ad2ffb93b6f1242045cfe93ac1a2cf70f077c37c878268a0589678095a",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:53:35+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "bas_slutmanad",
+          "variabel": "TSJUKPp",
+          "ar_raw": "202001-202412",
+          "kallrad": 192,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "325ab96771b12d158817fe568e40f58d52056f6f460c46e4701eb07a28fc63ba",
+        "path": "data/variable-documentation/325ab96771b12d158817fe568e40f58d52056f6f460c46e4701eb07a28fc63ba.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:53:35+00:00"
     },
     {
       "register": "Befolkningens arbetsmarknadsstatus (BAS)",
@@ -14098,16 +16273,16 @@
     }
   ],
   "coverage": {
-    "complete": false,
+    "complete": true,
     "collector_sha256": "18619d1609f3158080146fa6989e28fcf125d53038a5084f1debaefbb5891f27",
-    "passes": 5,
+    "passes": 6,
     "metadata_sha256": "f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be",
     "task_sha256": "feafef75f7cf66a530f806313635a2520d9e07166290c1ff8f8d65934d3bd6b1",
     "source_updated": "2026-11-29",
-    "retrieved_at": "2026-12-01T22:29:16+00:00",
+    "retrieved_at": "2026-12-01T22:53:35+00:00",
     "task_count": 59,
     "expected_bindings": 280,
-    "documented_bindings": 205,
+    "documented_bindings": 280,
     "errors": [],
     "stalled_passes": 0
   }
