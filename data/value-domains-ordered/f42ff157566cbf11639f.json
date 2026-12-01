@@ -276,8 +276,8 @@
       "id": "b7256c097e2ee82254c66edcdc803164f7b05464029c754c4b6a3ee846442f3d",
       "domain_id": "13725c4cfaebf7c77ae3cd16f03d2928d855cc7deab72ecaf20513a5ed4e77ef",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:33:18+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -293,7 +293,7 @@
         "id": "3147a908c86766ac64eff78bbc6db76528e4a83f7a324786ec4fff3246ff3c62",
         "path": "data/variable-documentation/3147a908c86766ac64eff78bbc6db76528e4a83f7a324786ec4fff3246ff3c62.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:33:18+00:00"
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
     },
     {
       "register": "Befolkningsregistret (RTB)",
@@ -798,8 +798,8 @@
       "id": "c51e8a06e83bc18da9ad43c712d0aca62598b4e13ba6e338e22039463ddcfcd3",
       "domain_id": "68fffeb74d82e4264e26d85cd2475dfa12ab8844ba674b4d528a8233503c850f",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-20T22:37:20+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -815,7 +815,7 @@
         "id": "4ac4d20a333db3ecc466d8a7d66406e540cce6567acb49abe7ee4beab945964d",
         "path": "data/variable-documentation/4ac4d20a333db3ecc466d8a7d66406e540cce6567acb49abe7ee4beab945964d.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:33:18+00:00"
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
     },
     {
       "register": "Befolkningsregistret (RTB)",
@@ -1657,6 +1657,847 @@
         "path": "data/variable-documentation/5dbc21aa6f4169eb54d81c9d71e2b30bf1ea1941dfd558d5b4a961ec29d13f96.json"
       },
       "documentation_retrieved_at": "2026-11-21T06:33:18+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "1998-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "f4a369ca46a9bf5ad34a145e8d353322d7a5f0fb0a94199d79f983ad4266e066",
+      "domain_id": "860990b699c13e7d7b559023f48997e8039259f8534fb5dd9b1167aeebd900da",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "232ac2ad633692a3f1bd3026fc102bead577e838a2e6860e58135b50cd5821e5",
+        "path": "data/variable-documentation/232ac2ad633692a3f1bd3026fc102bead577e838a2e6860e58135b50cd5821e5.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "1999-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "6182b4a7e92f58cc901795799807d758560d6ecb5659d49946efafd5c865979e",
+      "domain_id": "860990b699c13e7d7b559023f48997e8039259f8534fb5dd9b1167aeebd900da",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "92c6479d2a2d06f794dd69d2b782b3cc74d0a31e1b0f70391d986e9c269d768a",
+        "path": "data/variable-documentation/92c6479d2a2d06f794dd69d2b782b3cc74d0a31e1b0f70391d986e9c269d768a.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2000-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "56198b773a7d64c5bcf2ea6dbbcf0840c984aca3fe12c31f9b4b818b2e0b74da",
+      "domain_id": "860990b699c13e7d7b559023f48997e8039259f8534fb5dd9b1167aeebd900da",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "5724a7f108884af65b069d97bdb8f817fd49116151f612fd0e8c8630ec3613c1",
+        "path": "data/variable-documentation/5724a7f108884af65b069d97bdb8f817fd49116151f612fd0e8c8630ec3613c1.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2001-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "f0fc8ff773161efa8606c24cba4735d9a267a6a436faa8982d831bf9dba8aec9",
+      "domain_id": "860990b699c13e7d7b559023f48997e8039259f8534fb5dd9b1167aeebd900da",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "bbe0b4b175b48204f6d3a7030c3f15c544d7fca1e59943167de9390db44cd982",
+        "path": "data/variable-documentation/bbe0b4b175b48204f6d3a7030c3f15c544d7fca1e59943167de9390db44cd982.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2002-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "c4091808a9ca34a904d54613b6208e2b427f8e08ce7077394d297fe16df49591",
+      "domain_id": "860990b699c13e7d7b559023f48997e8039259f8534fb5dd9b1167aeebd900da",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "2b449b7ade671ec6cc07c252a293e42b60ea4c9d35ab4b919a1fde62e48fb8f2",
+        "path": "data/variable-documentation/2b449b7ade671ec6cc07c252a293e42b60ea4c9d35ab4b919a1fde62e48fb8f2.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2003-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "0f3d0e9809ecef1525458f2c8c93513a53d15362604df513d3a9f4d3a1ba0073",
+      "domain_id": "860990b699c13e7d7b559023f48997e8039259f8534fb5dd9b1167aeebd900da",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "b540281b838a67e7f29886945ab7ce4ec0932edd9759e2b1bfaa0ac66365c8ac",
+        "path": "data/variable-documentation/b540281b838a67e7f29886945ab7ce4ec0932edd9759e2b1bfaa0ac66365c8ac.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2004-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "07d53898d54f561479e78f8be8c6b86270a86bc215aa1e75635be979d8c4acbc",
+      "domain_id": "860990b699c13e7d7b559023f48997e8039259f8534fb5dd9b1167aeebd900da",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "4dadb2ce9988463ebbb9b73a4a3d45544c08ec06e58894c22fb9a6f098b03bf2",
+        "path": "data/variable-documentation/4dadb2ce9988463ebbb9b73a4a3d45544c08ec06e58894c22fb9a6f098b03bf2.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2005-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "136beafb4ab8ba0c1d9b39fa1f509aeb1685bd9fef1b692f3ae81be13362f728",
+      "domain_id": "860990b699c13e7d7b559023f48997e8039259f8534fb5dd9b1167aeebd900da",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "c8160b9f0caa5c70c39e9b160a4f226422bfcbe72b273209468edf2d38b30453",
+        "path": "data/variable-documentation/c8160b9f0caa5c70c39e9b160a4f226422bfcbe72b273209468edf2d38b30453.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2006-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "92fbfd63bd77be2fd06a8de68d39458172376fcea8ec08957094805d25ced49d",
+      "domain_id": "860990b699c13e7d7b559023f48997e8039259f8534fb5dd9b1167aeebd900da",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "29b73e6fd3317f35764f04dc1e8810d978933e1638b9f01e3961e610f622f4bd",
+        "path": "data/variable-documentation/29b73e6fd3317f35764f04dc1e8810d978933e1638b9f01e3961e610f622f4bd.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2007-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "0013aa9a961bfb311ac317b92bc8338e803510813fd0e3505d1b7f20b7b9e775",
+      "domain_id": "860990b699c13e7d7b559023f48997e8039259f8534fb5dd9b1167aeebd900da",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "fe192b2c9676c7693ebd233cead44176d17ee2fad0711c0003481b44af68bdba",
+        "path": "data/variable-documentation/fe192b2c9676c7693ebd233cead44176d17ee2fad0711c0003481b44af68bdba.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2008-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "66788272400edf07c59e221616838fd7ea0afba969bcd11c52869ceeb8b187f0",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "d5e7ce1d1aaffaf8932de23131f074d3e46b3ce84ba50e65f95cff24e7fbb92c",
+        "path": "data/variable-documentation/d5e7ce1d1aaffaf8932de23131f074d3e46b3ce84ba50e65f95cff24e7fbb92c.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2009-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "fdfd9cb4507d7bb425b30ee3e1847da1ca735f94917067dfef7fbc0144470415",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "dae4a78cae52fb30f06cb0929b491a0c7bcd5c58566a550ca148d93bac4824e9",
+        "path": "data/variable-documentation/dae4a78cae52fb30f06cb0929b491a0c7bcd5c58566a550ca148d93bac4824e9.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2010-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "551ff5610ae2914133e5ef58c42b53f4d536dc458b49f5bc1929462274008aa3",
+      "domain_id": "71cbb3223f46dd2561b08943f94af381b23f35e7651b4176d0bab72802fb2142",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "52ca8bf07dda24d439131355b9696381331b9edcb9438d0b096d4765f01902d1",
+        "path": "data/variable-documentation/52ca8bf07dda24d439131355b9696381331b9edcb9438d0b096d4765f01902d1.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2011-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "a0fdec00226643d9899c654a243c1979440af458d30563900367860cc325b8c4",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "69bb1dbfc62b6477c567248d4fab6695f563a3c9952fd11468a5b69e80dcbb39",
+        "path": "data/variable-documentation/69bb1dbfc62b6477c567248d4fab6695f563a3c9952fd11468a5b69e80dcbb39.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2012-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "de693c49d5faa0781b8720f89ffb1e743edb2e9ca1d5330da4025defe89fc4af",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "f6fd4e89caf5a0e19872c3964bfd441806fa4b3d1acd42ae13b001d2b3544c21",
+        "path": "data/variable-documentation/f6fd4e89caf5a0e19872c3964bfd441806fa4b3d1acd42ae13b001d2b3544c21.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2013-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "748b6de16c1393b440078df4f92e5c427c786001a8204cee00d3e66741d70127",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "a232918845d14eca042187ac1857d70446d8621020c30d4c604cdc0db7a7ef76",
+        "path": "data/variable-documentation/a232918845d14eca042187ac1857d70446d8621020c30d4c604cdc0db7a7ef76.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2014-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "0d7ff9e17dd7aee32c5d6827facc85b81110ee3ca5ad3c05a1cfacba1cb07175",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "08a174335d47d249614bba76332bc9a7d7ce0de843899bb8361bd83b6ae7161d",
+        "path": "data/variable-documentation/08a174335d47d249614bba76332bc9a7d7ce0de843899bb8361bd83b6ae7161d.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2015-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "eb67678cac66e9482c5d8c2f140e80515e6667333397dcb66a9fa725800f62d2",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "0d2e2589d0793497a99edfcc72b62693aa72a0b37a10651b89f5a3ce5efbef2b",
+        "path": "data/variable-documentation/0d2e2589d0793497a99edfcc72b62693aa72a0b37a10651b89f5a3ce5efbef2b.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2016-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "3793be1513d793f549a99f5b6ee7eefe4b4fdc819edca3157c4c1a250b0a8573",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "4ba6474628db9e7705ed823bba0dafe792ccf5a399d2750018f0c5c95ce3c326",
+        "path": "data/variable-documentation/4ba6474628db9e7705ed823bba0dafe792ccf5a399d2750018f0c5c95ce3c326.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2017-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "40c4d013b2cbc4f5ca86e77b03a670dd976cdbf0d23e5d5768dd64714b5a62ef",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "36d2c2f6022df266bea487f37eddb3ed07170b94a31f1151db9341d3c393f337",
+        "path": "data/variable-documentation/36d2c2f6022df266bea487f37eddb3ed07170b94a31f1151db9341d3c393f337.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2018-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "65babca01fa60114c252a4a90ea40f41ceb393a4d8f0f8d84fe6c6302298f321",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "ee7a6071f91466054f8ffbe75661def3f0a98a0543b66b24dda4690a06005b44",
+        "path": "data/variable-documentation/ee7a6071f91466054f8ffbe75661def3f0a98a0543b66b24dda4690a06005b44.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2019-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "d4e20b6ea136f5e523ead89a730570da5443fb87bd618c06723ed0098e2bf4a7",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "ff3a4acf2d79785eda41e64c895217923852cc0ed68cd462cad136954d757308",
+        "path": "data/variable-documentation/ff3a4acf2d79785eda41e64c895217923852cc0ed68cd462cad136954d757308.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2020-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "9b968590811c74229eb3b8088770d5203a447c4bf2419809cb8c724f1ffb06d5",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "30e4f2048570c0a8815fdb58da51dbf24a761d52b40120e94ba3a44cc42bc141",
+        "path": "data/variable-documentation/30e4f2048570c0a8815fdb58da51dbf24a761d52b40120e94ba3a44cc42bc141.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2021-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "b95c0380b16bbadd7bb4b724caf3c6bba8f46470a4dcfc5d8d92a208efa91c9e",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "7bfb0c06004fbbd137bc79e281ed85a86a10d04543e9275af3123a8d38f4fa16",
+        "path": "data/variable-documentation/7bfb0c06004fbbd137bc79e281ed85a86a10d04543e9275af3123a8d38f4fa16.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2022-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "b49e309f2ba9cb298f8c8964a6f3834e5ce2447c59605b8b7ae544262a8ecfd8",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "3b39ba12654ad1637a8baff4a0899100323e457a82882193db0fd5130cbb91f0",
+        "path": "data/variable-documentation/3b39ba12654ad1637a8baff4a0899100323e457a82882193db0fd5130cbb91f0.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2023-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "281f9130ba26220512ba048c6ae6031c3f1b3ad7e92cdfc9f7d7bd21726526ff",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "9e2cb01b011d9dc488e26a42020318232652e76aaf4260084d809ed8bfb48c0f",
+        "path": "data/variable-documentation/9e2cb01b011d9dc488e26a42020318232652e76aaf4260084d809ed8bfb48c0f.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2024-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "c25529812fd86678792bbb56166d54bc9571bc3dc7e03a3d99b10a2fed740a40",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "9d7c7c8f9034bdc632a23ed233786a0d8d0f83f66f68d6895bda1cd339f526d5",
+        "path": "data/variable-documentation/9d7c7c8f9034bdc632a23ed233786a0d8d0f83f66f68d6895bda1cd339f526d5.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2025-12-31",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "e4d3e8761fa78b786a4550dada7f3d2e26ea61dd8559f8916d47b296629e7a90",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "7495d675443c845083e32d633f0ee478154a12b019df4be316c0b1e6b7ba25d3",
+        "path": "data/variable-documentation/7495d675443c845083e32d633f0ee478154a12b019df4be316c0b1e6b7ba25d3.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
+    },
+    {
+      "register": "Befolkningsregistret (RTB)",
+      "variant": "Folkbokförda personer",
+      "column": "Fodelselan",
+      "variable": "Födelselän",
+      "register_version": "2026-09-30 preliminär",
+      "source_task_id": "12c6f1ea864b7e4eb30c0240745715b86cb57517159b88698ce523331af322fa",
+      "id": "ee746ccccafc7389faa0df667fbfd676d6b9369ca99bb946d6cbb0b4d2ee47ee",
+      "domain_id": "6c3c6b0fef8db9be4bb295b4d7d6dd1c2f5e67e1ecbf872a4efcdfcc170166fc",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "fodelseuppg",
+          "variabel": "FodelseLan",
+          "ar_raw": null,
+          "kallrad": 441,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": true,
+      "documentation": {
+        "id": "5dbc21aa6f4169eb54d81c9d71e2b30bf1ea1941dfd558d5b4a961ec29d13f96",
+        "path": "data/variable-documentation/5dbc21aa6f4169eb54d81c9d71e2b30bf1ea1941dfd558d5b4a961ec29d13f96.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
     },
     {
       "register": "Befolkningsregistret (RTB)",
@@ -3002,8 +3843,8 @@
       "id": "48f6062430685ce0c64b015cfea83c42648460a4c192a2ddbddba44a7b8c292e",
       "domain_id": "47f2b3a3d034c31a1d48a8188ea445b68810973409fd318ff406444435134a72",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:33:18+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -3019,7 +3860,7 @@
         "id": "470377c13011d68e9c0af3cd5d30a559d092cc935c8c90557bde8aa8df701d4f",
         "path": "data/variable-documentation/470377c13011d68e9c0af3cd5d30a559d092cc935c8c90557bde8aa8df701d4f.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:33:18+00:00"
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
     },
     {
       "register": "Befolkningsregistret (RTB)",
@@ -4655,8 +5496,8 @@
       "id": "a60c3fcc743cef15546509183f15c5c3c03de48cf9ee45ae0da1e057e75a6449",
       "domain_id": "5e35d5fcc1c603650b8cde6ace73e676923ca879dfa7bba9104bf3f765baa2c2",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:33:18+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -4672,7 +5513,7 @@
         "id": "a0c6aaf18c3c8a51dba0bb0ae218989cbf8fe963e15fc4db017a2ab68f5a0200",
         "path": "data/variable-documentation/a0c6aaf18c3c8a51dba0bb0ae218989cbf8fe963e15fc4db017a2ab68f5a0200.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:33:18+00:00"
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
     },
     {
       "register": "Befolkningsregistret (RTB)",
@@ -6308,8 +7149,8 @@
       "id": "97afefda230a42effc9a8a4790741d1815b3c58bb86c96afe1aed82bfde579df",
       "domain_id": "d64ffdc8d62944fcc04175a9fac1fd7ae38d5e2cc726581f1198adc185523f67",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:33:18+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -6325,7 +7166,7 @@
         "id": "605ba0a00f8f5f8bd2c15418881d91286d49a9823ca882e778ba8f588c3b44f8",
         "path": "data/variable-documentation/605ba0a00f8f5f8bd2c15418881d91286d49a9823ca882e778ba8f588c3b44f8.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:33:18+00:00"
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
     },
     {
       "register": "Befolkningsregistret (RTB)",
@@ -7033,8 +7874,8 @@
       "id": "49cce9b6a3cc07dbe02c8ea25aa3241ed2bc6429aa0e1376ca5fc5c92b83b29b",
       "domain_id": "f18646254b12456db3c765ff451a7fef7c4737feeb922c807c50f4a9cf0098a8",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-20T22:37:20+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -7050,7 +7891,7 @@
         "id": "d36a5f3d836c6cfc1c67b9117168adc1c6260d5a5a81826546c877987743aff2",
         "path": "data/variable-documentation/d36a5f3d836c6cfc1c67b9117168adc1c6260d5a5a81826546c877987743aff2.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:33:18+00:00"
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
     },
     {
       "register": "Befolkningsregistret (RTB)",
@@ -7758,8 +8599,8 @@
       "id": "fbedd30d03ae6711a931d1e10e46fde5541fe386cc0fbd7d6b014334d6a23c7a",
       "domain_id": "b17dabe1248a118804a0e9cbe0e22034ca36ff04e231ef11cb92c468a013d8d5",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-20T22:37:20+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:26:47+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -7775,7 +8616,7 @@
         "id": "6894603ac0ad2597eecfbd2d5afcb741120aa3a4bd144c11822e821cbac7f7a5",
         "path": "data/variable-documentation/6894603ac0ad2597eecfbd2d5afcb741120aa3a4bd144c11822e821cbac7f7a5.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:33:18+00:00"
+      "documentation_retrieved_at": "2026-12-01T22:26:47+00:00"
     }
   ],
   "domains": [
@@ -9023,15 +9864,15 @@
   "coverage": {
     "complete": true,
     "collector_sha256": "18619d1609f3158080146fa6989e28fcf125d53038a5084f1debaefbb5891f27",
-    "passes": 4,
+    "passes": 5,
     "metadata_sha256": "f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be",
-    "task_sha256": "48963cfdde1cbd7d9409ee77c1d841d8e96d8972b6af1e85a2e8a75f27538865",
-    "source_updated": "2026-11-15",
-    "retrieved_at": "2026-11-21T12:00:08+00:00",
+    "task_sha256": "96782d13f28c5f11c412505600cdb73af3d04b5100d0d500e0b4490be8b40fb2",
+    "source_updated": "2026-11-29",
+    "retrieved_at": "2026-12-01T22:26:47+00:00",
     "task_count": 8,
     "expected_bindings": 268,
     "documented_bindings": 268,
     "errors": [],
-    "stalled_passes": 1
+    "stalled_passes": 0
   }
 }
