@@ -15,8 +15,8 @@
       "id": "6d46977ea37240be7c527044f0c323a4a2c9b780f6f6691976a56aa1bcfd4957",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -32,7 +32,7 @@
         "id": "d7680a2511621bc85576e715b1bf281bfe6b647a37866678262063db0a5c4b23",
         "path": "data/variable-documentation/d7680a2511621bc85576e715b1bf281bfe6b647a37866678262063db0a5c4b23.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -44,8 +44,8 @@
       "id": "ed2360fa772e9478ebc15d5f63985428fca6671ee17e683f1cf3d3583e3f2f81",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -61,7 +61,94 @@
         "id": "15e47c07785b37bbe2694249bc060ebd330fcd02c7bf8fcc3cec378f9d944936",
         "path": "data/variable-documentation/15e47c07785b37bbe2694249bc060ebd330fcd02c7bf8fcc3cec378f9d944936.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
+    },
+    {
+      "register": "Registret för integrationsstudier STATIV",
+      "variant": "STATIV",
+      "column": "AFDagarArFar",
+      "variable": "Inskriven vid Arbetsförmedlingen dagar under året, fader",
+      "register_version": "2024",
+      "source_task_id": "4af3043dfc3c589c32258b25f249f4b8808b683e4ce3f40e54dae6d0a1dddbde",
+      "id": "4b195a49d144913694e3ac96d2607cff014010729ce93a14ec612cc5429cccc3",
+      "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "stativ",
+          "variabel": "AfDagarArFar",
+          "ar_raw": "1997-2024",
+          "kallrad": 3776,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "4f3366b6224a5d5a0373d25ece4a18ba078301c5b0726025dc6c86d2c93d2e3e",
+        "path": "data/variable-documentation/4f3366b6224a5d5a0373d25ece4a18ba078301c5b0726025dc6c86d2c93d2e3e.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
+    },
+    {
+      "register": "Registret för integrationsstudier STATIV",
+      "variant": "STATIV",
+      "column": "AFInSkr",
+      "variable": "Inskriven vid Arbetsförmedlingen",
+      "register_version": "2024",
+      "source_task_id": "0ddc961a94f1b00fbb766a8c4dd92c9da414ae513096a3e1cb494305e22f732b",
+      "id": "1694ccfeee0b36f1b81c07bf9e33f4161b06345162f56824e93428668156c8ee",
+      "domain_id": "d5119ba4e4baa8c5e2a243b78091f12b25161d0a28e3648f8497fae94598e9af",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "stativ",
+          "variabel": "AfInskr",
+          "ar_raw": "1997-2024",
+          "kallrad": 3779,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "ae0421ca285d976331cf553366fe563dc765e030aed86264aa872a4dfd5a2a34",
+        "path": "data/variable-documentation/ae0421ca285d976331cf553366fe563dc765e030aed86264aa872a4dfd5a2a34.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
+    },
+    {
+      "register": "Registret för integrationsstudier STATIV",
+      "variant": "STATIV",
+      "column": "AFSokYrkErf",
+      "variable": "Erfarenhet i sökt yrke",
+      "register_version": "2024",
+      "source_task_id": "5dbb168ffe16ffd4de4190ad9ffdbca47aea7ba9d09781d26ba89ec01e1c2f16",
+      "id": "1d211a8b944ca85e392f0e915f773e74a1f95e964a4a56c708289e32bfb249df",
+      "domain_id": "f8cb07c84166e141726be734475e88123a7cba7ee1c0d8e7aa052edfe399ccb2",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "stativ",
+          "variabel": "AfSokYrkErf",
+          "ar_raw": "1997-2024",
+          "kallrad": 3786,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "d436125fcf4380d7d3dac24b9629b267cae830cb1beb22745b8d0c44d01819b2",
+        "path": "data/variable-documentation/d436125fcf4380d7d3dac24b9629b267cae830cb1beb22745b8d0c44d01819b2.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -653,8 +740,8 @@
       "id": "e70e11ac99bcae6046dcfa4356b8ee6392960e7e83b074cccc121c686233a14f",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -670,7 +757,7 @@
         "id": "695b666b9645701d2d52b069ccc0fd593f1ca636eb4a6d20c775c3d9a0e108e0",
         "path": "data/variable-documentation/695b666b9645701d2d52b069ccc0fd593f1ca636eb4a6d20c775c3d9a0e108e0.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -1465,8 +1552,8 @@
       "id": "3e14a953e870b51df959cb6f379b3b465aa366842946b120697bf188753506b9",
       "domain_id": "aee21de6e251633673381e235471352dbd6b5b6e8b27a3d7b02866a072fbac5d",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -1482,7 +1569,7 @@
         "id": "db6e372b233ff17a84297093813dbaa740ecb33dd126a9c375f034fcf32db474",
         "path": "data/variable-documentation/db6e372b233ff17a84297093813dbaa740ecb33dd126a9c375f034fcf32db474.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -2277,8 +2364,8 @@
       "id": "4eaaae62f2e47dd1adf6de82e039180145a97d03144699400598df21885edc22",
       "domain_id": "aee21de6e251633673381e235471352dbd6b5b6e8b27a3d7b02866a072fbac5d",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -2294,7 +2381,7 @@
         "id": "9e6fefabf24bfe077f60410fc89a6274a7cd9e4516aa22017efd7e3e56f90d08",
         "path": "data/variable-documentation/9e6fefabf24bfe077f60410fc89a6274a7cd9e4516aa22017efd7e3e56f90d08.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -2451,8 +2538,8 @@
       "id": "9c3dc68d20ba4d2fce75a17e6e7fc3b247eca41d32097e8f4e352425bfef3828",
       "domain_id": "dce9cf9e8ae607448f18a12fea80ed55ac76a8d0a43a15d357b1efa8d8c9dcb0",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -2468,7 +2555,7 @@
         "id": "cacbad091bbbd8b476bdfdb4ca7f34179f83a8be7c0abecfda3bd8be609ab10b",
         "path": "data/variable-documentation/cacbad091bbbd8b476bdfdb4ca7f34179f83a8be7c0abecfda3bd8be609ab10b.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -3263,8 +3350,8 @@
       "id": "89eda403b769e8b73a517c4a3294972cafb2a7299c186eb8667b289ac955e777",
       "domain_id": "4bdfa3ff49c2e4c6cbc2a1134b1ccbcd65bf9680e0fb2b0d35456e07e7e6c4c8",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -3280,7 +3367,7 @@
         "id": "fdd293e366a8544c3413a901fe21d6b0447ba8f91566870a03a61fcc8630bb6a",
         "path": "data/variable-documentation/fdd293e366a8544c3413a901fe21d6b0447ba8f91566870a03a61fcc8630bb6a.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -4075,8 +4162,8 @@
       "id": "e6baa64fb1e017e0b496d9143587c809113353c374a25a045a666c184db077ca",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -4092,7 +4179,7 @@
         "id": "9b3cb86a48bd9242c14ac5bb8e5fc9c65e740fe57e5c531b78bd21770b761e6a",
         "path": "data/variable-documentation/9b3cb86a48bd9242c14ac5bb8e5fc9c65e740fe57e5c531b78bd21770b761e6a.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -5699,8 +5786,8 @@
       "id": "626bab927cc5c9c41636f6c87e12e8597210d068e800836361473023e2a40c82",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -5716,7 +5803,7 @@
         "id": "50b4be9c7054c7ddf36aa6f92caad2b6ad018b3f9d72970bd90a2df90c091601",
         "path": "data/variable-documentation/50b4be9c7054c7ddf36aa6f92caad2b6ad018b3f9d72970bd90a2df90c091601.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -6511,8 +6598,8 @@
       "id": "15fa82afca53f4a617d3aa9237e08ce74e38fe71ac64f4dc18471321fb2baf63",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -6528,7 +6615,7 @@
         "id": "15bb56c7edae9ce7a03bb0e9929485b216047737a6bd28adee5a9a5cf94b9831",
         "path": "data/variable-documentation/15bb56c7edae9ce7a03bb0e9929485b216047737a6bd28adee5a9a5cf94b9831.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -8135,8 +8222,8 @@
       "id": "b84246e079013b29efb216c796f7419ca32bd38e03c99f441504cad9f1655e06",
       "domain_id": "e73850a079b0af3566dfa2634647dfe99d584094a9dd696fe15f76e5226d54df",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -8152,7 +8239,7 @@
         "id": "d6913a37cbde82a197dab36d9d8d13867dae1af1e7430d092ec02f44cc86217c",
         "path": "data/variable-documentation/d6913a37cbde82a197dab36d9d8d13867dae1af1e7430d092ec02f44cc86217c.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -8947,8 +9034,8 @@
       "id": "344f4661e759b435a7124f7514dca36ec74cb151d87e2b4087024f0cfbf2bab2",
       "domain_id": "8b2c6d6c826035cc0c0db3c50af2cbf0fd0f13e760e6388206f7ec9d3d72f8e4",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -8964,7 +9051,7 @@
         "id": "555932e7b0398f360d15f67df591b97aa0ec70c1be36f2513ac67873d8a7b012",
         "path": "data/variable-documentation/555932e7b0398f360d15f67df591b97aa0ec70c1be36f2513ac67873d8a7b012.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -9701,8 +9788,8 @@
       "id": "68ee81bda9e817bf11aef43bcb05e07da976af68eede66def3c34be2187269b5",
       "domain_id": "be07a821111abdb7b506d3bcba4e708d2e78872ed9a8be66d2f08f94bddecae8",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -9718,7 +9805,7 @@
         "id": "8d29cd6a507919b5b19e9fc5ed4c663bcfa77123501375120dd6ebe78b4f6d3e",
         "path": "data/variable-documentation/8d29cd6a507919b5b19e9fc5ed4c663bcfa77123501375120dd6ebe78b4f6d3e.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -10455,8 +10542,8 @@
       "id": "2c06f6a852facb5648b2a53b6770aea147d6783987cdd05682271fd2563a8eaf",
       "domain_id": "be07a821111abdb7b506d3bcba4e708d2e78872ed9a8be66d2f08f94bddecae8",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -10472,7 +10559,7 @@
         "id": "333382f872291c23358c5297734073750244b78131773740ef3c7781a162fb44",
         "path": "data/variable-documentation/333382f872291c23358c5297734073750244b78131773740ef3c7781a162fb44.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -11267,8 +11354,8 @@
       "id": "64087252b96e94e39aad0eddeda3603a2fe1852252050f2a6c38fd0de2f7fe51",
       "domain_id": "73ecb7e084e749be15f3be8c40714f3d04fdcbffd651ea47c3f5612b4379058e",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -11284,7 +11371,7 @@
         "id": "19ba508a5cf8af05a3462d58c76c44d0009591f9cc47c846b2d39066aec7b2d8",
         "path": "data/variable-documentation/19ba508a5cf8af05a3462d58c76c44d0009591f9cc47c846b2d39066aec7b2d8.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -12068,6 +12155,35 @@
         "path": "data/variable-documentation/fad8f417d8cdcdb2d71af5256e5a736694da770be5c9f56317fe464882c01ec9.json"
       },
       "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+    },
+    {
+      "register": "Registret för integrationsstudier STATIV",
+      "variant": "STATIV",
+      "column": "AfSokKat_grupp",
+      "variable": "Sökandekategori, grupperad",
+      "register_version": "2013",
+      "source_task_id": "d3710e508796c78ef9fb545567db729089383d7639bbd59647769f4bc9eb4d31",
+      "id": "b55eebe31959fd3c4830843a08a7ca10c6567eaaeba572680022874fc02619e5",
+      "domain_id": "5aa1d24cb2480ea2350e92a36abaabfa36cf709d698d64503534fdeb16205806",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "stativ",
+          "variabel": "AfSokKat_grupp",
+          "ar_raw": "1997-2024",
+          "kallrad": 3785,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "fad8f417d8cdcdb2d71af5256e5a736694da770be5c9f56317fe464882c01ec9",
+        "path": "data/variable-documentation/fad8f417d8cdcdb2d71af5256e5a736694da770be5c9f56317fe464882c01ec9.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -13674,8 +13790,8 @@
       "id": "9f78fc5fd424444dc32d03d00b875a47bd2b17000494d1a0ac2d489c70abaec6",
       "domain_id": "bef1ec3977e11152e4b168ad56ec8a1de70ce710e213af4b429ded18eb3f3753",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -13691,7 +13807,7 @@
         "id": "f0fb7115bd243f4d21ed18e4f5b08eb0be02b6e6f59df32642d7ec4bbbbb4e11",
         "path": "data/variable-documentation/f0fb7115bd243f4d21ed18e4f5b08eb0be02b6e6f59df32642d7ec4bbbbb4e11.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -14486,8 +14602,8 @@
       "id": "4d6857b80223417ca217e1792f49957822265af292b19ef43897caedc62f2fc9",
       "domain_id": "b8e2c6bc1bc4c0c1a05c50303539237520b255fc66efcde34082b155ca290f45",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -14503,7 +14619,7 @@
         "id": "be3cad6c0ce77a326b794b0fc9669857fbf5f81ea09f8a5336bf1551645cb2b1",
         "path": "data/variable-documentation/be3cad6c0ce77a326b794b0fc9669857fbf5f81ea09f8a5336bf1551645cb2b1.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -14544,8 +14660,8 @@
       "id": "da9d86554b450dbf800f4b89225a4791e29e5910cd2a4f5d54bdbc8f7bc54ebf",
       "domain_id": "c30361a925a41b83109e31d91c6312fc4f6a18fbffb86511e9c4cb99085cea7e",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -14561,7 +14677,7 @@
         "id": "9eacd09323b3bb9786f8f8f88b6e8414bf9f811c1612ba018d3583c898b5b01f",
         "path": "data/variable-documentation/9eacd09323b3bb9786f8f8f88b6e8414bf9f811c1612ba018d3583c898b5b01f.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -15269,8 +15385,8 @@
       "id": "4e234849c32fc7bd18bdbdc4319b88f628bd594d867ce1c2aa6942fb0752b4cd",
       "domain_id": "825bf46ab3b1997ba71d481ce9e1e91fcf62bf4157e00e59be92f535fe409ba3",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -15286,7 +15402,7 @@
         "id": "a11e5300a0c98a1ececae81f39757adad7d2e32d69ad7fbdeeea0d8162104838",
         "path": "data/variable-documentation/a11e5300a0c98a1ececae81f39757adad7d2e32d69ad7fbdeeea0d8162104838.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -15356,8 +15472,8 @@
       "id": "57c6e5b4ef61b651b7172314b95322d9acbcd8fa72b21d7b2d6f7a6e162dd792",
       "domain_id": "fc716f7c955876bd6272419e81786fea01ff9cb13cdd9c7a1103cf54fa334929",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -15373,7 +15489,7 @@
         "id": "0f0544c7b9585906ba5667405c7304d72acaa80e365cfeb7de61c4f8f83b5ea5",
         "path": "data/variable-documentation/0f0544c7b9585906ba5667405c7304d72acaa80e365cfeb7de61c4f8f83b5ea5.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -16139,8 +16255,8 @@
       "id": "abde1976e1ffc908f54495c22e395bc4a1f66be152430e063bab351862e9cf03",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -16156,7 +16272,7 @@
         "id": "117402a02b806ad26cc2af0019f30de6d107dc1f55d5a6b4245d9747b38b106d",
         "path": "data/variable-documentation/117402a02b806ad26cc2af0019f30de6d107dc1f55d5a6b4245d9747b38b106d.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -16255,8 +16371,8 @@
       "id": "18f1364f42d231b74037bcadaa8898ba33200a1b73e7fc2bd42a13530365282c",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -16272,7 +16388,7 @@
         "id": "d8699ba4de5f8e1d54a63821ea71d59fb3d28a2f10d7a9a70b46507aca5e4f16",
         "path": "data/variable-documentation/d8699ba4de5f8e1d54a63821ea71d59fb3d28a2f10d7a9a70b46507aca5e4f16.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -16487,8 +16603,8 @@
       "id": "fa209bb82e179fbd00b2cddf66a0d6a4c59b776fbf14cfb84ba8eb4ee7f0165a",
       "domain_id": "0aa80616425095ffad6cad952c31d5e92bbe712baf2bec3cd47a39325f0ecfd0",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -16504,7 +16620,7 @@
         "id": "8ac615818614ee183dbb8383fcdd469458a67c88287ff3ca8243f9eb0a16f4c8",
         "path": "data/variable-documentation/8ac615818614ee183dbb8383fcdd469458a67c88287ff3ca8243f9eb0a16f4c8.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -16828,6 +16944,35 @@
     {
       "register": "Registret för integrationsstudier STATIV",
       "variant": "STATIV",
+      "column": "AktStod_Dag",
+      "variable": "Aktivitetsstöd vid utbildning, dagar",
+      "register_version": "2023",
+      "source_task_id": "a052f69ab864598f83288982ae82427ee5248fd8f45ecb11ceff8971c41b97d7",
+      "id": "59e1067ad8da2b309affea27d70cd3a4a447065f7ec9d5ce561aa1aacc57ad8a",
+      "domain_id": "8dc517513d5ed8be6cc3d98a3765fec9852838e5014bb10590bb4321844d5800",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "stativ",
+          "variabel": "AktStod_Dag",
+          "ar_raw": "2013-2023",
+          "kallrad": 3794,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "a3d9b8814ce7e9513194f5e1a5bb4ac81c0ed3c96da4dfa2978ad8aed10bfe42",
+        "path": "data/variable-documentation/a3d9b8814ce7e9513194f5e1a5bb4ac81c0ed3c96da4dfa2978ad8aed10bfe42.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
+    },
+    {
+      "register": "Registret för integrationsstudier STATIV",
+      "variant": "STATIV",
       "column": "AktStod_dag",
       "variable": "Aktivitetsstöd vid utbildning, dagar",
       "register_version": "2013",
@@ -17143,6 +17288,35 @@
         "path": "data/variable-documentation/a3d9b8814ce7e9513194f5e1a5bb4ac81c0ed3c96da4dfa2978ad8aed10bfe42.json"
       },
       "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+    },
+    {
+      "register": "Registret för integrationsstudier STATIV",
+      "variant": "STATIV",
+      "column": "Aktstod_belopp",
+      "variable": "Aktivitetsstöd vid utbildning, ersättningsbelopp",
+      "register_version": "2023",
+      "source_task_id": "051450829f66209f56e074345d75d81e36dd29d598ad5e59fa08df29249a4aa2",
+      "id": "23d710d976ba661894f2838e2881f8a8823f24a2fa0066593c830e38b6882a7b",
+      "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
+      "status": "not_enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
+      "definition_only_verified": true,
+      "orders": [
+        {
+          "databasvy": "stativ",
+          "variabel": "AktStod_Belopp",
+          "ar_raw": "2013-2023",
+          "kallrad": 3793,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "d5fdb6e4e6968cd35f690d34058a94e1a30b7861575145e330a2df7137a7ac9f",
+        "path": "data/variable-documentation/d5fdb6e4e6968cd35f690d34058a94e1a30b7861575145e330a2df7137a7ac9f.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -17908,8 +18082,8 @@
       "id": "a452d28242100c76c5a0ce9f917e299f6d9c6452673060173ee2b49073bbf0c3",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -17925,7 +18099,7 @@
         "id": "7b228e6d411357148f265d926353f456a121ab07354a1eae394e32ada1185240",
         "path": "data/variable-documentation/7b228e6d411357148f265d926353f456a121ab07354a1eae394e32ada1185240.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -18720,8 +18894,8 @@
       "id": "817b733c7ee5a808274a264b49b0dc60879539d4db730ed4b35111beafc28e68",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -18737,7 +18911,7 @@
         "id": "4abbdbc96ae6b8639c6891de402e87fbe5ce384afc7416efa0487c6a6e5654e3",
         "path": "data/variable-documentation/4abbdbc96ae6b8639c6891de402e87fbe5ce384afc7416efa0487c6a6e5654e3.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -18952,8 +19126,8 @@
       "id": "45d55d2440783f304c3218be20df27c0341d919c3a3b3a71f4015bf8b76a9f6c",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -18969,7 +19143,7 @@
         "id": "7b0253a71813792de1d463a404a0a5a1ff736b83b569f454fea32d0a2f7c55d1",
         "path": "data/variable-documentation/7b0253a71813792de1d463a404a0a5a1ff736b83b569f454fea32d0a2f7c55d1.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -19445,8 +19619,8 @@
       "id": "b0e2315c43adf0ea76ca9ee5977efb7393c3bf239acd93efd2e2cd220b526718",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -19462,7 +19636,7 @@
         "id": "205c108e8f83aed507e074fb7e179ebff17d6188218895ad7c4fc8bd7e0af166",
         "path": "data/variable-documentation/205c108e8f83aed507e074fb7e179ebff17d6188218895ad7c4fc8bd7e0af166.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -20228,8 +20402,8 @@
       "id": "ba1f807f567b3293061dbb96a7422637c6bb55f25663f0f06e9fef221f66381d",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -20245,7 +20419,7 @@
         "id": "fbb232d778b3447b5b44d03d99992c1405d3bf79a97c917017f75bb485659e37",
         "path": "data/variable-documentation/fbb232d778b3447b5b44d03d99992c1405d3bf79a97c917017f75bb485659e37.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -20895,8 +21069,8 @@
       "id": "326d745425de3fe3a66698985e9a789470269d7fafabfaa949ab663084b43bf7",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -20912,7 +21086,7 @@
         "id": "092ed430c2688cf1f0ea06eb303d427ac5a14237495dddba2367966720078f4a",
         "path": "data/variable-documentation/092ed430c2688cf1f0ea06eb303d427ac5a14237495dddba2367966720078f4a.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -20953,8 +21127,8 @@
       "id": "f54d7cb5ef0d9226b99cfd96ecd3840ef585f63de2234e24362dbd65b2291eb4",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -20970,7 +21144,7 @@
         "id": "fd16f78f03e84195cbf237f69c6c50aa8310ef49564b335b1d0558fd405bea45",
         "path": "data/variable-documentation/fd16f78f03e84195cbf237f69c6c50aa8310ef49564b335b1d0558fd405bea45.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -21591,8 +21765,8 @@
       "id": "1dd5b428e14f488a22396788970e8d94588d4b976c411ae5b9331d113767c272",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -21608,7 +21782,7 @@
         "id": "65dbe1f8bf4224eabb2d6bd2a5bfc4a9030ce0452eb397b1f7c3ae30f1340fc7",
         "path": "data/variable-documentation/65dbe1f8bf4224eabb2d6bd2a5bfc4a9030ce0452eb397b1f7c3ae30f1340fc7.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -21649,8 +21823,8 @@
       "id": "4721334abdb43f098a1591231e6028f7fb4e984b42bf7801f26b3d91812a39f0",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -21666,7 +21840,7 @@
         "id": "64e59082788073f78acf69aa396558c952475c784e0f21ac281f45871647eb12",
         "path": "data/variable-documentation/64e59082788073f78acf69aa396558c952475c784e0f21ac281f45871647eb12.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -22432,8 +22606,8 @@
       "id": "e90993e3d5341da6dec3de999280091855ded379bb90f515332d66f5dce20b58",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -22449,7 +22623,7 @@
         "id": "e7c1f5b847f5cfd0ca13b0f584e512f5f180b3513810c7af518659a9fc7adea1",
         "path": "data/variable-documentation/e7c1f5b847f5cfd0ca13b0f584e512f5f180b3513810c7af518659a9fc7adea1.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -22954,8 +23128,8 @@
       "id": "63cb50587a95ffd02074e4fe611a8893744d58d0cb157eb2155dc312694797f6",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -22971,7 +23145,7 @@
         "id": "50e449ffbfcdfa8b33269ff4ae1b4f2953b5004a1f18825832a95a231fa904d6",
         "path": "data/variable-documentation/50e449ffbfcdfa8b33269ff4ae1b4f2953b5004a1f18825832a95a231fa904d6.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -23505,8 +23679,8 @@
       "id": "6dec60b00865f0f0eb3e5811041908592e50382e3c3b52821d5423c5318b002e",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -23522,7 +23696,7 @@
         "id": "ad9d50a820ae0d9a0a3e917f84b7a3ff4fed1dc9f7578308552d87c67970acf8",
         "path": "data/variable-documentation/ad9d50a820ae0d9a0a3e917f84b7a3ff4fed1dc9f7578308552d87c67970acf8.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -24056,8 +24230,8 @@
       "id": "585f925c9e100311c2366ced47b49989e92b78bb1a8c92c6fcf65a0b5f9544ff",
       "domain_id": "8dc517513d5ed8be6cc3d98a3765fec9852838e5014bb10590bb4321844d5800",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -24073,7 +24247,7 @@
         "id": "b660b852d867ed71511296019d718583640475fb6d7f1ba184792b7523eb9b36",
         "path": "data/variable-documentation/b660b852d867ed71511296019d718583640475fb6d7f1ba184792b7523eb9b36.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -24839,8 +25013,8 @@
       "id": "fb86a12866bea48b6bb52b9ee4d64b2f7ab714b23bbadb36d738ff98b68967a1",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -24856,7 +25030,7 @@
         "id": "3f189a0455bfffcb7e743eda7071bc1123cec503ce7aad5632740bdcb2e29efb",
         "path": "data/variable-documentation/3f189a0455bfffcb7e743eda7071bc1123cec503ce7aad5632740bdcb2e29efb.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -25245,8 +25419,8 @@
       "id": "f3291e801cd1ef43d30995c986d66bf88d11b5097cc3dd37c71328d6fe1bb3ec",
       "domain_id": "65a2bcbefcb4f71e8058183b3fd97c4bb46a2607296779f0b38f386f4e48c42a",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -25262,7 +25436,7 @@
         "id": "70cd14a252524d793606cde7c6f1e427e7096cae41f29519df7a046a1457bf64",
         "path": "data/variable-documentation/70cd14a252524d793606cde7c6f1e427e7096cae41f29519df7a046a1457bf64.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -25332,8 +25506,8 @@
       "id": "564d2b4e598eca1a55257142b91694f503bf2954537a4749de212588efe10337",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -25349,7 +25523,7 @@
         "id": "03d048cbee4b0f06a524b4d297ab1a1572e1f21664e21556f3bf91d5743e6c4e",
         "path": "data/variable-documentation/03d048cbee4b0f06a524b4d297ab1a1572e1f21664e21556f3bf91d5743e6c4e.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -26115,8 +26289,8 @@
       "id": "73589786004f1efaf7e1b7748a43efb5a405990b48081fa34826ada3a47f9405",
       "domain_id": "e158bd3e171be240ae260ec56562ef23b3830f47048fd9c5fec2acce33ad624f",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -26132,7 +26306,7 @@
         "id": "65b6a95561f7ebf8855ef2cc237d21ff8fed0f349ccbc866177483f4278e4d89",
         "path": "data/variable-documentation/65b6a95561f7ebf8855ef2cc237d21ff8fed0f349ccbc866177483f4278e4d89.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -26144,8 +26318,8 @@
       "id": "ef8dc30cc86565a8d5dd0f67619cf55b497603287a6c3319255222c14932775d",
       "domain_id": "a111c9379cd31d11c9854a273ba35a26b0786c0b3becb639e19179e56f1b49c7",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -26161,7 +26335,7 @@
         "id": "bcb857743a7754c975828bb0c7a0157da44947a45a0282fc90a33c821dee3e41",
         "path": "data/variable-documentation/bcb857743a7754c975828bb0c7a0157da44947a45a0282fc90a33c821dee3e41.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -26202,8 +26376,8 @@
       "id": "c3cff21f1d850f6c9a23149e4dae6cef279a0e581cfe4d224dc589c1ba0710b2",
       "domain_id": "eb90d22d76a7e0131c10cc86ea592dc29178e88144262fb7839f387c863addc6",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -26219,7 +26393,7 @@
         "id": "fdc6f3b9e0b1c9f3898b215830a54c16e2d7d24805923c1631ec4b1ff57f6f4c",
         "path": "data/variable-documentation/fdc6f3b9e0b1c9f3898b215830a54c16e2d7d24805923c1631ec4b1ff57f6f4c.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -26471,8 +26645,8 @@
       "id": "02287024993d54cc8389bd8e4e1c8d39fae79e95b9549e7a84f10fe6b3da83bb",
       "domain_id": null,
       "status": "documentation_only",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T10:58:55+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "orders": [
         {
           "databasvy": "stativ",
@@ -26487,7 +26661,7 @@
         "id": "e7feae09562d276b0107997c384d721471e2b3827f466a996fd50c040f1ac2c7",
         "path": "data/variable-documentation/e7feae09562d276b0107997c384d721471e2b3827f466a996fd50c040f1ac2c7.json"
       },
-      "documentation_retrieved_at": "2026-11-21T10:58:55+00:00",
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00",
       "domain_error": "Exportens värdemängdsnivå matchar inte vald nivå: []",
       "domain_error_collector": "18619d1609f3158080146fa6989e28fcf125d53038a5084f1debaefbb5891f27"
     },
@@ -26501,8 +26675,8 @@
       "id": "8d932434044382f6da8943fa7ae201a84f98800cb62d5aabc86daee449bbe5a5",
       "domain_id": null,
       "status": "documentation_only",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T10:58:55+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "orders": [
         {
           "databasvy": "stativ",
@@ -26517,7 +26691,7 @@
         "id": "bafc5fe93970965f79fe76daa8147d5c13223de71954f1795bafb9d435e00ac0",
         "path": "data/variable-documentation/bafc5fe93970965f79fe76daa8147d5c13223de71954f1795bafb9d435e00ac0.json"
       },
-      "documentation_retrieved_at": "2026-11-21T10:58:55+00:00",
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00",
       "domain_error": "Exportens värdemängdsnivå matchar inte vald nivå: []",
       "domain_error_collector": "18619d1609f3158080146fa6989e28fcf125d53038a5084f1debaefbb5891f27"
     },
@@ -26908,8 +27082,8 @@
       "id": "524b49025285144ac4eef3cd170d68a58f2ae383d351317c590efde6830c936e",
       "domain_id": "224cdcb46e7c4814f753730e04f17a4825408bb76b6d6ff48a1d6caca5042c81",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -26925,7 +27099,7 @@
         "id": "29fc0a6e2fbfa1f0378e85500094f5c696b39be8fef9681526aecb65f7249df9",
         "path": "data/variable-documentation/29fc0a6e2fbfa1f0378e85500094f5c696b39be8fef9681526aecb65f7249df9.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -27053,8 +27227,8 @@
       "id": "993c08b8ed69248190412c23101f14790c38d52a7f8fd482f0d6b96d90e3cb21",
       "domain_id": "3d06cc6fb295051be8cbf11dccdd1a8df91976aef5693981b8e8108063055361",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -27070,7 +27244,7 @@
         "id": "045d62dd4d42ab48d7ea8f43c8d0d65ca37e3ca532be049b03b42dc7aff67672",
         "path": "data/variable-documentation/045d62dd4d42ab48d7ea8f43c8d0d65ca37e3ca532be049b03b42dc7aff67672.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -27111,8 +27285,8 @@
       "id": "a27a666ec8f57b7fa09f850b4a84303801dd7e9167f66cb1841de5bfe0bf9092",
       "domain_id": "6991380be1f1758e5a0b7be5b81bc466e7dd21d1a0c430c1e1f854d206f0a935",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -27128,7 +27302,7 @@
         "id": "a53a4a3c59422975e64de7ee6392e9c1df31cde51403172e8aade61185065b7b",
         "path": "data/variable-documentation/a53a4a3c59422975e64de7ee6392e9c1df31cde51403172e8aade61185065b7b.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -27169,8 +27343,8 @@
       "id": "ff82ed89490712ba14ce8a7a4f4bb1df2cdbe52a1c483ce091ae7c0e97fa6ac1",
       "domain_id": "e57811e7bc52cf8bb1ac76bcaa19993cb019e1e48b828fb8ac020f2c81febe23",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -27186,7 +27360,7 @@
         "id": "df8f4ef38f89c76fe88891f7ac119125150bca9acf2acb412e2b359223cf2822",
         "path": "data/variable-documentation/df8f4ef38f89c76fe88891f7ac119125150bca9acf2acb412e2b359223cf2822.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -27227,8 +27401,8 @@
       "id": "91bc7ec6a27ccb76ce68ef0629d333479c116236a80752a577e7b025b735efba",
       "domain_id": "e57811e7bc52cf8bb1ac76bcaa19993cb019e1e48b828fb8ac020f2c81febe23",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -27244,7 +27418,7 @@
         "id": "080bbbc962577013fe45c56849b5a484b248040baca664a6826be2d3c6d9d9e6",
         "path": "data/variable-documentation/080bbbc962577013fe45c56849b5a484b248040baca664a6826be2d3c6d9d9e6.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -27285,8 +27459,8 @@
       "id": "2859e2ed2d3a7356385007bcf8c1cb1250df366542cb105adf24b90df25c591f",
       "domain_id": "e57811e7bc52cf8bb1ac76bcaa19993cb019e1e48b828fb8ac020f2c81febe23",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -27302,7 +27476,7 @@
         "id": "9b1212e5e129494ef51efccf6bc2529fb2ec1f16327289806cb7f55b2658d8f5",
         "path": "data/variable-documentation/9b1212e5e129494ef51efccf6bc2529fb2ec1f16327289806cb7f55b2658d8f5.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -27343,8 +27517,8 @@
       "id": "1501a19c7ba0b7816b8e46f6de0384b114aca88ca1dfb80aa40ff9112cac528d",
       "domain_id": "6991380be1f1758e5a0b7be5b81bc466e7dd21d1a0c430c1e1f854d206f0a935",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -27360,7 +27534,7 @@
         "id": "734f8fe78ff548bf39470e783029f93b34a879ff511ece798ef235090d49e7d1",
         "path": "data/variable-documentation/734f8fe78ff548bf39470e783029f93b34a879ff511ece798ef235090d49e7d1.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -27401,8 +27575,8 @@
       "id": "e09f2e9995842c77e905534f9a0278be34e1a4f4fd8c0a57abc47552d705a135",
       "domain_id": "6991380be1f1758e5a0b7be5b81bc466e7dd21d1a0c430c1e1f854d206f0a935",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -27418,7 +27592,7 @@
         "id": "c48df958b009f7c569f7ee18f83dba045d79e0e3bb734a37b4ca4d610ada600b",
         "path": "data/variable-documentation/c48df958b009f7c569f7ee18f83dba045d79e0e3bb734a37b4ca4d610ada600b.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -27459,8 +27633,8 @@
       "id": "64b80178b67aa20b40d12b20a576fa594879fc704a951b782aa1e71b1201731d",
       "domain_id": "03db03d12708823fd811462e5aa3d7a0381e97e8511dd689a49a6db3ef033609",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -27476,7 +27650,7 @@
         "id": "13f4ec9d4c46c28d835f98db61774dbc65f1c7a3f693fcadc08c0c2e0e0123c3",
         "path": "data/variable-documentation/13f4ec9d4c46c28d835f98db61774dbc65f1c7a3f693fcadc08c0c2e0e0123c3.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -28271,8 +28445,8 @@
       "id": "3a0c5a0751e0a14c7ad05f62c8d11523a6fb2879be45cbbefc25c7e283e907ca",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -28288,7 +28462,7 @@
         "id": "31186dce693feebbe9752b564fa252e5b6368921b39488b04b84e04de7ade2ff",
         "path": "data/variable-documentation/31186dce693feebbe9752b564fa252e5b6368921b39488b04b84e04de7ade2ff.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -29083,8 +29257,8 @@
       "id": "cdca1fbc714d95c485c25d4248912d27ad6268c2ae884ff899396b5a5b5b8f8b",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -29100,7 +29274,7 @@
         "id": "f0ce8dc7693d3c43fc5a95e86518ff3deaaac394678da311c429205b64fd9724",
         "path": "data/variable-documentation/f0ce8dc7693d3c43fc5a95e86518ff3deaaac394678da311c429205b64fd9724.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -29895,8 +30069,8 @@
       "id": "7cdd6f2b2f85c29441159433f918c407dcc2c5c60a0ab7d1ba7e51018a522b6e",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -29912,7 +30086,7 @@
         "id": "d0994a1edd4bdbd5dc35a52a12314216192e08e24cf24ce5eee6cf5e7f4009b7",
         "path": "data/variable-documentation/d0994a1edd4bdbd5dc35a52a12314216192e08e24cf24ce5eee6cf5e7f4009b7.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -30475,8 +30649,8 @@
       "id": "0e2a3f7f1af2caee558d2a57b1e6cfa1b84a3470f406308104d511d01818d753",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -30492,7 +30666,7 @@
         "id": "b486664272106fea85ff9bcdb74e496db85935176f2c467babe4cc623e64fac7",
         "path": "data/variable-documentation/b486664272106fea85ff9bcdb74e496db85935176f2c467babe4cc623e64fac7.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -30707,8 +30881,8 @@
       "id": "56d8dc53c8d20132830a4da1ee9c7fb6bdf059450c67f05070a6eede70550f79",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -30724,7 +30898,7 @@
         "id": "7730b34a98dd21c9e5ea148311580181cd1dc299195c8168fd5f43738a8c6098",
         "path": "data/variable-documentation/7730b34a98dd21c9e5ea148311580181cd1dc299195c8168fd5f43738a8c6098.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -31287,8 +31461,8 @@
       "id": "2db64bfbc210ba96624c6e1970f9e80f12cbacd23d9edbe81cba0e9f6bab3a11",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -31304,7 +31478,7 @@
         "id": "7f10cb49dedb47a5be305f1961933fe0bc51854fe009d0a16b2736c658aee0e0",
         "path": "data/variable-documentation/7f10cb49dedb47a5be305f1961933fe0bc51854fe009d0a16b2736c658aee0e0.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -32099,8 +32273,8 @@
       "id": "506c113172b62fecd2c09bc22ff68861be34bc77de7e26b32dbd83a9861cc3bc",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -32116,7 +32290,7 @@
         "id": "10b7a0b32251580274aaf37a6cf7a94d6043f5203ffb6c3b09ece69921e378f0",
         "path": "data/variable-documentation/10b7a0b32251580274aaf37a6cf7a94d6043f5203ffb6c3b09ece69921e378f0.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -32911,8 +33085,8 @@
       "id": "0c86f328f2a13d6cb305b3febf967e5b9c1e730781f689562d56d307cc18464a",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -32928,7 +33102,7 @@
         "id": "71b9021c6f2cc7e903bc1737df17a37836a5d1715b14c9e705a1d77e55726137",
         "path": "data/variable-documentation/71b9021c6f2cc7e903bc1737df17a37836a5d1715b14c9e705a1d77e55726137.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -33404,8 +33578,8 @@
       "id": "7438533ab6fbd05fa6eb6fa0e5e21334935d5064d0f4711896ca0f403875c088",
       "domain_id": "65a2bcbefcb4f71e8058183b3fd97c4bb46a2607296779f0b38f386f4e48c42a",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -33421,7 +33595,7 @@
         "id": "447a16a0380fbd3f1a2d5d037e62010ff76a5651e7d475df88835899051790c8",
         "path": "data/variable-documentation/447a16a0380fbd3f1a2d5d037e62010ff76a5651e7d475df88835899051790c8.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -33926,8 +34100,8 @@
       "id": "66c84e50b64666f05bba44771e2716a8a135c2bf92eea73ae2bf3696390a7140",
       "domain_id": "4301f770f0a5153cb474bbf5061fade890634ce30f53924bea5c2e8477561119",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -33943,7 +34117,7 @@
         "id": "0b7f7265dcb9a08e1f883998c2541b22028519d91374d5d376da0ada1e3fc4c9",
         "path": "data/variable-documentation/0b7f7265dcb9a08e1f883998c2541b22028519d91374d5d376da0ada1e3fc4c9.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -34187,8 +34361,8 @@
       "id": "e94ece0fd67a87702db451d74bdc3e34e951fd2dabfeffa9ab9e03dea72d4183",
       "domain_id": "45d88706c5d13d49b994ceaf114965d2bde5ceca845b5e8a4416eeea902b03c9",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -34204,7 +34378,7 @@
         "id": "6a985f9fc3ea61b3519c29a8c7422d863b46f4e18c2b6fc47ee754fa8f53e462",
         "path": "data/variable-documentation/6a985f9fc3ea61b3519c29a8c7422d863b46f4e18c2b6fc47ee754fa8f53e462.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -34709,8 +34883,8 @@
       "id": "6a48bbc69c0fd8fc4a24864c5a2e70c10ef3eb118b595764a658a53b16154210",
       "domain_id": "d3d5b843ece1662d55f1a8d70a06db221f467c7778518b8155125be2c7729b7d",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -34726,7 +34900,7 @@
         "id": "278b5c3866990da8adaf701003c2d257e6c8e9d4d04a465ab96be6cffa4063c2",
         "path": "data/variable-documentation/278b5c3866990da8adaf701003c2d257e6c8e9d4d04a465ab96be6cffa4063c2.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -34970,8 +35144,8 @@
       "id": "a5e980999b08db6b1f11da90ba09c9436a69384a1c7af829cd7a63ab0bfd883d",
       "domain_id": "dc1ed98c6fb16e05415bac4bd555dab1b4db8ccad459b214068a698fd5d7ba65",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -34987,7 +35161,7 @@
         "id": "4c52c8c925c2fd9a1ffcf24404e2e6859c6e0148485dd70c8f184040d8a7a4af",
         "path": "data/variable-documentation/4c52c8c925c2fd9a1ffcf24404e2e6859c6e0148485dd70c8f184040d8a7a4af.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -35376,8 +35550,8 @@
       "id": "000e67252eaf28c0a7cd6d0cd840701b1baa9d40c3a03acc0ba137479d0c8ea7",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -35393,7 +35567,7 @@
         "id": "14c3de37d63364578b7e1365b1583dbb2ccee304df8b34bf2dd82e639740d0ce",
         "path": "data/variable-documentation/14c3de37d63364578b7e1365b1583dbb2ccee304df8b34bf2dd82e639740d0ce.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -36188,8 +36362,8 @@
       "id": "4410c5cbbee34f5be4ab616edc7732b170e551f6d4bac4c4f979286b81fbae26",
       "domain_id": "a740bb57006cf765c003227a73c4ca33e1e091e6c47bae99dafce5ea3af114cf",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -36205,7 +36379,7 @@
         "id": "77ddfe3d244256b7209e84ec51d47df038ca828b3f62ee5d556336648197c890",
         "path": "data/variable-documentation/77ddfe3d244256b7209e84ec51d47df038ca828b3f62ee5d556336648197c890.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -36217,8 +36391,8 @@
       "id": "b72425546e1d5b9bb2ca3e156457ac4bd86d25a90c5518dd39b5048dcff58c61",
       "domain_id": "a740bb57006cf765c003227a73c4ca33e1e091e6c47bae99dafce5ea3af114cf",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -36234,7 +36408,7 @@
         "id": "9c2eac72820f8c845e4f76a9378c99fdc8bc75b81647b7c75a6deb4b87f2dfe1",
         "path": "data/variable-documentation/9c2eac72820f8c845e4f76a9378c99fdc8bc75b81647b7c75a6deb4b87f2dfe1.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -36246,8 +36420,8 @@
       "id": "0ce317050f02ebb9f98d553edb83d6e39788e7aec067319c2e86cb32310ef979",
       "domain_id": "a740bb57006cf765c003227a73c4ca33e1e091e6c47bae99dafce5ea3af114cf",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -36263,7 +36437,7 @@
         "id": "a5d538e49501eea4e298fbdbaf122bdc7d68743b6de3a897a9540e4870a77868",
         "path": "data/variable-documentation/a5d538e49501eea4e298fbdbaf122bdc7d68743b6de3a897a9540e4870a77868.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -37058,8 +37232,8 @@
       "id": "fe9b1ab6a2f1f4865e48b180240b6e3c36fc71719fc824abbbb4be05a88fef30",
       "domain_id": "a740bb57006cf765c003227a73c4ca33e1e091e6c47bae99dafce5ea3af114cf",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -37075,7 +37249,7 @@
         "id": "34784959befc2547e36a88a3de632936aab1f5289f3a90257a09b6ca194b1861",
         "path": "data/variable-documentation/34784959befc2547e36a88a3de632936aab1f5289f3a90257a09b6ca194b1861.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -37870,8 +38044,8 @@
       "id": "a9c5620c6abadeebb113159c1e042712edc316612eb30a7b03e11935c6733eac",
       "domain_id": "a740bb57006cf765c003227a73c4ca33e1e091e6c47bae99dafce5ea3af114cf",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -37887,7 +38061,7 @@
         "id": "93acc6b3a9a5a78e6e8c8b7862bc9aee3b062665f1a7573356772582a7cbddec",
         "path": "data/variable-documentation/93acc6b3a9a5a78e6e8c8b7862bc9aee3b062665f1a7573356772582a7cbddec.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -38015,8 +38189,8 @@
       "id": "5298c28d5c3bb73f2e02a28f45d204c3c350e9bc7ee12fbdddcc64146184a1e9",
       "domain_id": "8de81ed38e0d8316d6eb412b5b3c4c930e7531a632f0292112cd74f71b20259e",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -38032,7 +38206,7 @@
         "id": "2f4c5bd14e085f3c7fbc95d9d5c1b9252471729d1aa1360acf372dac212fb716",
         "path": "data/variable-documentation/2f4c5bd14e085f3c7fbc95d9d5c1b9252471729d1aa1360acf372dac212fb716.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -38102,8 +38276,8 @@
       "id": "8ebe30411d1bb52a3531b47f78b2f50b09055fbbe50165ed2b22deb10ad3f7b6",
       "domain_id": "8de81ed38e0d8316d6eb412b5b3c4c930e7531a632f0292112cd74f71b20259e",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -38119,7 +38293,7 @@
         "id": "780d02084a45a2d5fe8c8faad7a35436742842e235c486c34a7a51795c6c3843",
         "path": "data/variable-documentation/780d02084a45a2d5fe8c8faad7a35436742842e235c486c34a7a51795c6c3843.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -38247,8 +38421,8 @@
       "id": "7caa9ae33c9a7325ad981659b736241c6dd1336c8f14e792df60e792b5480a27",
       "domain_id": "1e5cfdacc17e95263fbe0ad54762afd320f873238c39a549979a653a7acf6b11",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -38264,7 +38438,7 @@
         "id": "1f17d42f5294d309a3e1915b517b2e5917a8543c16eb42a1ce8650a74a596cb3",
         "path": "data/variable-documentation/1f17d42f5294d309a3e1915b517b2e5917a8543c16eb42a1ce8650a74a596cb3.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -38334,8 +38508,8 @@
       "id": "605cb1995734f75082ce33cbcd7aaf866ac3f975e0244d093a6c0cda93493614",
       "domain_id": "1e5cfdacc17e95263fbe0ad54762afd320f873238c39a549979a653a7acf6b11",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -38351,7 +38525,7 @@
         "id": "c688a47d551281784d3569318e70f11982bda5399209640a1245e087d861f478",
         "path": "data/variable-documentation/c688a47d551281784d3569318e70f11982bda5399209640a1245e087d861f478.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -38479,8 +38653,8 @@
       "id": "56f0d0bba61f3da90a5a011f2a1bc0dabd5b6a14976cf504623ff7a7b25c2f6a",
       "domain_id": "1e5cfdacc17e95263fbe0ad54762afd320f873238c39a549979a653a7acf6b11",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -38496,7 +38670,7 @@
         "id": "c5bae593676862e1e22b189d9ae302fb7f9c265198967a4ee39f42eb7ffc8bc1",
         "path": "data/variable-documentation/c5bae593676862e1e22b189d9ae302fb7f9c265198967a4ee39f42eb7ffc8bc1.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -38566,8 +38740,8 @@
       "id": "ba66dd273148a1b4f655bd5ccde7d7cb1c7c36f0465cc35050f8b7e47a218d47",
       "domain_id": "1e5cfdacc17e95263fbe0ad54762afd320f873238c39a549979a653a7acf6b11",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -38583,7 +38757,7 @@
         "id": "1299d6b533ee2a89ab31c9da35f93b3a4f639cf8f38f0685bce8954b3aa208c2",
         "path": "data/variable-documentation/1299d6b533ee2a89ab31c9da35f93b3a4f639cf8f38f0685bce8954b3aa208c2.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -38711,8 +38885,8 @@
       "id": "81c990d3b2403f47e810285617297ea8b1114efe079f8ddc40742b1f0e408e95",
       "domain_id": "eec9c61dbaae1fed083149f625ac21f5d666a5bb808b8fcd4eab946778304a42",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -38728,7 +38902,7 @@
         "id": "3c7d081c6d17bc07d5ef0bdc7cba6d24ccefceb6efe1434b7504f2e31ff665c1",
         "path": "data/variable-documentation/3c7d081c6d17bc07d5ef0bdc7cba6d24ccefceb6efe1434b7504f2e31ff665c1.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -38769,8 +38943,8 @@
       "id": "9dfcf7df591af0b2af2f4961a34f62f9112fb23c873ce1d2697a8ca737a3fde1",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -38786,7 +38960,7 @@
         "id": "b9d0a5a9131ccf111d436714c3bc698537311c04bbcf414f21cb279d0e175d16",
         "path": "data/variable-documentation/b9d0a5a9131ccf111d436714c3bc698537311c04bbcf414f21cb279d0e175d16.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -39494,8 +39668,8 @@
       "id": "d6f2b95ef9d126c853fc2a493a21f9bd000b11aa81da80ccfb0cfced007ba1ae",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -39511,7 +39685,7 @@
         "id": "a6fbf0a6dca1daf7e7b6bfdb5acf4128ba054558ed10fef82ed567c3995ad7f5",
         "path": "data/variable-documentation/a6fbf0a6dca1daf7e7b6bfdb5acf4128ba054558ed10fef82ed567c3995ad7f5.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -39552,8 +39726,8 @@
       "id": "2cc13df4ac784f24aa98fb3273cea6b3940d2274df46d42cd26c29a3c68b4f1a",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -39569,7 +39743,7 @@
         "id": "ddd0de51a75897fa2fcc17637ded492fc820be339f88d51d0834d6e9c17e6119",
         "path": "data/variable-documentation/ddd0de51a75897fa2fcc17637ded492fc820be339f88d51d0834d6e9c17e6119.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -40277,8 +40451,8 @@
       "id": "00224d34a69c71f8719ddeb1c3d5b87ee75de733378370e434035e7896c3f175",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -40294,7 +40468,7 @@
         "id": "5a79baf2ac82a3ec9a22520e06633d17e52b28a7370c7ad3efa70261d5963b72",
         "path": "data/variable-documentation/5a79baf2ac82a3ec9a22520e06633d17e52b28a7370c7ad3efa70261d5963b72.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -40335,8 +40509,8 @@
       "id": "8fa74b70644f5fe39fb13615b6bf81f451bd56786a75c7d6065ccd323a83c61c",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -40352,7 +40526,7 @@
         "id": "10968278b04ed1b6285081cdd936ba5726704af52852cd44b1f4371ff41871c2",
         "path": "data/variable-documentation/10968278b04ed1b6285081cdd936ba5726704af52852cd44b1f4371ff41871c2.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -41060,8 +41234,8 @@
       "id": "d2da5b3cf346eaa66cee5063b673725b99d0ab0beeace47e9490c337f540bb65",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -41077,7 +41251,7 @@
         "id": "8807b5036ea9b5af5ba4626a0478e6939f25e3d7d88ab676e081d4605a3e0516",
         "path": "data/variable-documentation/8807b5036ea9b5af5ba4626a0478e6939f25e3d7d88ab676e081d4605a3e0516.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -41234,8 +41408,8 @@
       "id": "8769df6e176b88bf65fc966df39259cc3b851101b3712ed9e703336565b5caf9",
       "domain_id": "5f7e91a51f34ef374ee8d0de64ef13f13825950a4e5c9d47090d1c2811d0f2dc",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -41251,7 +41425,7 @@
         "id": "51737c3845367dbbc976394ed96132c43808a8ba295df6489bf42de533dcd9ee",
         "path": "data/variable-documentation/51737c3845367dbbc976394ed96132c43808a8ba295df6489bf42de533dcd9ee.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -41408,8 +41582,8 @@
       "id": "b3f1411e1cc732e3adf455ee413ac82e682fb3fbe02227377b8b95ac1dacbf09",
       "domain_id": "0aa80616425095ffad6cad952c31d5e92bbe712baf2bec3cd47a39325f0ecfd0",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -41425,7 +41599,7 @@
         "id": "9389f7499edb2f04768443768fba32853364f97a94e1e0254d8309ae1ac23ce8",
         "path": "data/variable-documentation/9389f7499edb2f04768443768fba32853364f97a94e1e0254d8309ae1ac23ce8.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -41582,8 +41756,8 @@
       "id": "f215532961d38f0e522731bc0857b0efa920b9b04d5763dabd105208f0e4fc36",
       "domain_id": "12cf3e1c54d3232a58fa84eaed32d2446d59280c6b97fc00f91330f6acc87d3d",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -41599,7 +41773,7 @@
         "id": "607f49368e9e21b087c8b7cbf34bff5b4bc9b927863ac5fff14aca4014db0b2e",
         "path": "data/variable-documentation/607f49368e9e21b087c8b7cbf34bff5b4bc9b927863ac5fff14aca4014db0b2e.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -41756,8 +41930,8 @@
       "id": "8ac71aae412805625e5d52a28f57bf200415c53483fc28d0f702d23a29d3eec8",
       "domain_id": "161ca353f23a599aea975b0fba3d3308740252286ffe9763072479d8f8c67203",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -41773,7 +41947,7 @@
         "id": "634327b6fa1e597ebf899377208014052e7a993b043bb776b1c63b573a67d02a",
         "path": "data/variable-documentation/634327b6fa1e597ebf899377208014052e7a993b043bb776b1c63b573a67d02a.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -42046,8 +42220,8 @@
       "id": "ea281fe87b63576da4c255ba187e5d1631503a22a93fd140d3c9773c29544277",
       "domain_id": "76dc67c93de4069750c2e1f9e25f4b3edc148331aea2b6830c65b3a50c997eae",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -42063,7 +42237,7 @@
         "id": "64edb7fd701bac013e3e44afcfda3c953c09289ee29f2042489f3e66e7135121",
         "path": "data/variable-documentation/64edb7fd701bac013e3e44afcfda3c953c09289ee29f2042489f3e66e7135121.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -42336,8 +42510,8 @@
       "id": "6fc259f75f82b71c563be12fac9061c92b9c2c59d75e3e2a6d5dd6952e74b8c1",
       "domain_id": "76dc67c93de4069750c2e1f9e25f4b3edc148331aea2b6830c65b3a50c997eae",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -42353,7 +42527,7 @@
         "id": "e02db33bea57b24e67321ea933b4e82cda735d563854f05578583a770a39628a",
         "path": "data/variable-documentation/e02db33bea57b24e67321ea933b4e82cda735d563854f05578583a770a39628a.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -42626,8 +42800,8 @@
       "id": "bffd2914cfad43b1e7a650fc7c0f2f32e173c1653686828310fc4dcc13c7aeb8",
       "domain_id": "76dc67c93de4069750c2e1f9e25f4b3edc148331aea2b6830c65b3a50c997eae",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -42643,7 +42817,7 @@
         "id": "d3ffa3e1fb8493ed0ecd02d040ee729ff3a7a33f94453008f4237eb0910c1dac",
         "path": "data/variable-documentation/d3ffa3e1fb8493ed0ecd02d040ee729ff3a7a33f94453008f4237eb0910c1dac.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -42916,8 +43090,8 @@
       "id": "59d455e379d966630397a6758c0a6cdc59ba6807e2adfc133aa219f5964b543e",
       "domain_id": "86a53dcfcb5f5d2c98fd591015a6eca78688d5b417797bd8cf8d47bec14088b9",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -42933,7 +43107,7 @@
         "id": "c529f3cb8584d095c29540ab80b420d2e0ea366dbb5a299325cb0308e3ecb846",
         "path": "data/variable-documentation/c529f3cb8584d095c29540ab80b420d2e0ea366dbb5a299325cb0308e3ecb846.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -43206,8 +43380,8 @@
       "id": "72ddb3cdd862a4eb18cfc436197540403434ba0ca318dcce604279e5067d3dd3",
       "domain_id": "0aa80616425095ffad6cad952c31d5e92bbe712baf2bec3cd47a39325f0ecfd0",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -43223,7 +43397,7 @@
         "id": "25c1e82648480260eab03bfda3ebdde2474b0769e58f173aad6185f4840d1f84",
         "path": "data/variable-documentation/25c1e82648480260eab03bfda3ebdde2474b0769e58f173aad6185f4840d1f84.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -43496,8 +43670,8 @@
       "id": "7c1e3af52c947c252ca13af5de65942e80396b6ff019b3c57a91b543dd8a8908",
       "domain_id": "0aa80616425095ffad6cad952c31d5e92bbe712baf2bec3cd47a39325f0ecfd0",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -43513,7 +43687,7 @@
         "id": "3c704ec6f358e485dc8c84fcebdeb477e37df9037aadc58942bc6c2f5c4f35f1",
         "path": "data/variable-documentation/3c704ec6f358e485dc8c84fcebdeb477e37df9037aadc58942bc6c2f5c4f35f1.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -43786,8 +43960,8 @@
       "id": "276810584189c993ce05debe0ba780caaf287d4299d4e40ac858dfbc6c83858c",
       "domain_id": "76dc67c93de4069750c2e1f9e25f4b3edc148331aea2b6830c65b3a50c997eae",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -43803,7 +43977,7 @@
         "id": "45d70322243c333893d26f86b55c34d6484b6dcdcc763ab55f1d669fa0382db6",
         "path": "data/variable-documentation/45d70322243c333893d26f86b55c34d6484b6dcdcc763ab55f1d669fa0382db6.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -44076,8 +44250,8 @@
       "id": "7f252f8d286940bb2499765dd861799f4ea57e435cdbed35e28476a14c0dd5bd",
       "domain_id": "76dc67c93de4069750c2e1f9e25f4b3edc148331aea2b6830c65b3a50c997eae",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -44093,7 +44267,7 @@
         "id": "8703c131bdff57b3949e741cfebae686db059d305d140138cf6eb0df493af8f7",
         "path": "data/variable-documentation/8703c131bdff57b3949e741cfebae686db059d305d140138cf6eb0df493af8f7.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -44366,8 +44540,8 @@
       "id": "15426ab9c9fd3c5902db8ccef1b3bfb65f6af270fb319e0d0259688a3e6b6e5d",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -44383,7 +44557,7 @@
         "id": "aa9ceb78a27bb144d06e52c44fd06e7b9d2b3f7efb34b8e8e31fd9f46a36a750",
         "path": "data/variable-documentation/aa9ceb78a27bb144d06e52c44fd06e7b9d2b3f7efb34b8e8e31fd9f46a36a750.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -44656,8 +44830,8 @@
       "id": "791e9c6b4b822bee29e630d9837b485a6c7de43c903bd890ac7127459b66ace8",
       "domain_id": "5f960aacfa0c8332e0411552238a2f5257f6cd1b6821dafe9ad629a7b347331c",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -44673,7 +44847,7 @@
         "id": "3e6d94ebbf3fc1510a96fc7ec1b11abb9d195c1dad77bbdb237adde19366d5c0",
         "path": "data/variable-documentation/3e6d94ebbf3fc1510a96fc7ec1b11abb9d195c1dad77bbdb237adde19366d5c0.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -44946,8 +45120,8 @@
       "id": "3e65daa881ea3edfd4cb7e8f8677b4d5cecf4ec5910b19f48fe2e15c7344456d",
       "domain_id": "76dc67c93de4069750c2e1f9e25f4b3edc148331aea2b6830c65b3a50c997eae",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -44963,7 +45137,7 @@
         "id": "616f995541cb742914414e00c3369a09a604efcd729455c0daec4d375032a121",
         "path": "data/variable-documentation/616f995541cb742914414e00c3369a09a604efcd729455c0daec4d375032a121.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -45236,8 +45410,8 @@
       "id": "4072f3a1618297c1596a4065144fa8d53066590c742897b97d938c4996771bcb",
       "domain_id": "76dc67c93de4069750c2e1f9e25f4b3edc148331aea2b6830c65b3a50c997eae",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -45253,7 +45427,7 @@
         "id": "d1c1c977e551c2c4a3c4ba2f783cccad87e3b0d4766d8d515a269f76edd06bc5",
         "path": "data/variable-documentation/d1c1c977e551c2c4a3c4ba2f783cccad87e3b0d4766d8d515a269f76edd06bc5.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -45526,8 +45700,8 @@
       "id": "d12133cb3a87329f1ce9c27c4e06506639ebcaf40b8b7488b44dc017a2b3db2f",
       "domain_id": "76dc67c93de4069750c2e1f9e25f4b3edc148331aea2b6830c65b3a50c997eae",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -45543,7 +45717,7 @@
         "id": "c81007b15d2a4712c53283c73fb4db80107e694cb0affc38d8e390cec7466ecd",
         "path": "data/variable-documentation/c81007b15d2a4712c53283c73fb4db80107e694cb0affc38d8e390cec7466ecd.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -45816,8 +45990,8 @@
       "id": "a90133a98aab35b4c894f621eb40bafbeedc27e83ad494e599c279992425e50b",
       "domain_id": "0aa80616425095ffad6cad952c31d5e92bbe712baf2bec3cd47a39325f0ecfd0",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -45833,7 +46007,7 @@
         "id": "3c1de463b4b7fc9098d56a1efd85966fdcbd13f6924748f40dc7d8afff53a225",
         "path": "data/variable-documentation/3c1de463b4b7fc9098d56a1efd85966fdcbd13f6924748f40dc7d8afff53a225.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -46106,8 +46280,8 @@
       "id": "576446160e390110fbeef583e4632e9de3e239782591015a25a4496db8ce7e38",
       "domain_id": "0aa80616425095ffad6cad952c31d5e92bbe712baf2bec3cd47a39325f0ecfd0",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -46123,7 +46297,7 @@
         "id": "aaf1345cebe7685fedc1ee2b88892634a819629be43ef469174de3a8a7a1dac3",
         "path": "data/variable-documentation/aaf1345cebe7685fedc1ee2b88892634a819629be43ef469174de3a8a7a1dac3.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -46396,8 +46570,8 @@
       "id": "237567a66d48c1722d1c7fa7eac5961e68c13fb2f271d2bcd68412cf540a82ba",
       "domain_id": "76dc67c93de4069750c2e1f9e25f4b3edc148331aea2b6830c65b3a50c997eae",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -46413,7 +46587,7 @@
         "id": "f2d198614684963dee6fe9b51d37b772dfef6dd91e9af68da3538466e2fc12b2",
         "path": "data/variable-documentation/f2d198614684963dee6fe9b51d37b772dfef6dd91e9af68da3538466e2fc12b2.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -46686,8 +46860,8 @@
       "id": "f720cde023374b38e3b0f7feea154e6734b64bb9030eb46a084e5be088d7a985",
       "domain_id": "0aa80616425095ffad6cad952c31d5e92bbe712baf2bec3cd47a39325f0ecfd0",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -46703,7 +46877,7 @@
         "id": "f4c627cb92c7b83f248d18d7b02a5a5bd3024c77668c3adab3a1cc75362c940b",
         "path": "data/variable-documentation/f4c627cb92c7b83f248d18d7b02a5a5bd3024c77668c3adab3a1cc75362c940b.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -46976,8 +47150,8 @@
       "id": "06d28ea3f568a2b6a48b4f54d808379f634a8932b2d632f21f0ad47e1cb16087",
       "domain_id": "6d40d1a232ccc83a5b454d8ab13f83578414e37dcf3cdd4218a09abb6e14a039",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -46993,7 +47167,7 @@
         "id": "4129df29ced9fefe4d9e07df39df0209d3a507dbecdc4cd325aef417cf590066",
         "path": "data/variable-documentation/4129df29ced9fefe4d9e07df39df0209d3a507dbecdc4cd325aef417cf590066.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -47266,8 +47440,8 @@
       "id": "a3e0f081bc80c43308d75196b8c87ae645dc1436cfddb306311384183e9e0a67",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -47283,7 +47457,7 @@
         "id": "dbf1c81f3262cab99a79afafb62b3085f542bd3c9707856a24c1b3d34856fbd9",
         "path": "data/variable-documentation/dbf1c81f3262cab99a79afafb62b3085f542bd3c9707856a24c1b3d34856fbd9.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -47556,8 +47730,8 @@
       "id": "a7f06aacb74a4733562e2317be01ca0aaa7626bd1fb4fa12da261f27a3d059b8",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -47573,7 +47747,7 @@
         "id": "891776033c36395ca802f106793aa06cec31b39b1dc06d3482fcb125e348ec18",
         "path": "data/variable-documentation/891776033c36395ca802f106793aa06cec31b39b1dc06d3482fcb125e348ec18.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -47846,8 +48020,8 @@
       "id": "8ae82c12ceafe9dbcaa856151d27ddc60f36be0ed20b62c1efd8b58617a6d962",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -47863,7 +48037,7 @@
         "id": "bdd8617f08d3cbbaf2d787836abb2f5451d21d7353b9e47302ab69e86850a928",
         "path": "data/variable-documentation/bdd8617f08d3cbbaf2d787836abb2f5451d21d7353b9e47302ab69e86850a928.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -48136,8 +48310,8 @@
       "id": "78495a2ca80e5b6b74f8ded41d12823303a3c285be1945d735d91f8456090863",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -48153,7 +48327,7 @@
         "id": "e330b775dd50ef5369562dcf33e136ab536ed1028839d97512d1a297ad2f4257",
         "path": "data/variable-documentation/e330b775dd50ef5369562dcf33e136ab536ed1028839d97512d1a297ad2f4257.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -48426,8 +48600,8 @@
       "id": "a54a9d398a551ffe9dba0b41df5643a5c2efe9f6c3a84faa00638d9b93961a7c",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -48443,7 +48617,7 @@
         "id": "b71a80d3d92989a0d06fad712c7f6cf2aeaca508d42fa1c3c6a0c7ee8580fcb3",
         "path": "data/variable-documentation/b71a80d3d92989a0d06fad712c7f6cf2aeaca508d42fa1c3c6a0c7ee8580fcb3.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -48600,8 +48774,8 @@
       "id": "06a709ce9e78a337f66abceb49b8457020a8a5b441e81fb209abe1bc8474e02a",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -48617,7 +48791,7 @@
         "id": "0611a9fd2d45d0ecd73da1ef0b65553b7a0c08a96b7805ab4df8263bf94326f1",
         "path": "data/variable-documentation/0611a9fd2d45d0ecd73da1ef0b65553b7a0c08a96b7805ab4df8263bf94326f1.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -48890,8 +49064,8 @@
       "id": "410f84d2418c041cffeea3bfd169da9b140288661388285cbed1baa2ffaed762",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -48907,7 +49081,7 @@
         "id": "4dc0050595c4faf675e95e0a642f4da8467ff57893cea9118c0965306b389a1d",
         "path": "data/variable-documentation/4dc0050595c4faf675e95e0a642f4da8467ff57893cea9118c0965306b389a1d.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -49180,8 +49354,8 @@
       "id": "7bd04e78b1f009aaef586319556f52067bf731df6c2823e58ee2a7e773bc9715",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -49197,7 +49371,7 @@
         "id": "d1f0a0dd9bb7e118f790dd13d6d7de9dccc82121bce0f90483dc4bb54d2b4be8",
         "path": "data/variable-documentation/d1f0a0dd9bb7e118f790dd13d6d7de9dccc82121bce0f90483dc4bb54d2b4be8.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -49470,8 +49644,8 @@
       "id": "064fd2870b60c720983aaa47fe363e0b22c4f87321b636b9553369a15a20c299",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -49487,7 +49661,7 @@
         "id": "269cc3c1c21c013c36daa0a5a772e8c0b4b71fcac80efa65ac8aa574d6d78f0b",
         "path": "data/variable-documentation/269cc3c1c21c013c36daa0a5a772e8c0b4b71fcac80efa65ac8aa574d6d78f0b.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -49760,8 +49934,8 @@
       "id": "5ff5faf6365c5c9afd2f25028b69563f6643d00f29c1c3a5eea82d87a97d4da4",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -49777,7 +49951,7 @@
         "id": "c0aeafeb34338d1b1388452a10208eefaffb2376921047669085f22ccfd410a9",
         "path": "data/variable-documentation/c0aeafeb34338d1b1388452a10208eefaffb2376921047669085f22ccfd410a9.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -50050,8 +50224,8 @@
       "id": "0921d837555c4bd6802d19e5adf8c7a02e3c6148c497a1740f5c38f398aa6273",
       "domain_id": "91f6fe1880520c94699c5337eb6b8f96ec84d5dc6719cc478674144f26fe473e",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -50067,7 +50241,7 @@
         "id": "61a2ef0f9569551527f31389a6160d3ff7cc5ac5fa1c98da1198b352d1faab8e",
         "path": "data/variable-documentation/61a2ef0f9569551527f31389a6160d3ff7cc5ac5fa1c98da1198b352d1faab8e.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -50340,8 +50514,8 @@
       "id": "10672cfcb78abd2c67275d8c8df665d5c5248a56dbbeb213c6c588a16cddcaf8",
       "domain_id": "6a8715c156a097411082c8ab6aa96577feff0345ffe043611a335e6592d0c7cf",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -50357,7 +50531,7 @@
         "id": "9950c64b505406b408ad8d72d296ff9be35a0adfa851dae7b65343ac94a5b257",
         "path": "data/variable-documentation/9950c64b505406b408ad8d72d296ff9be35a0adfa851dae7b65343ac94a5b257.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -51161,8 +51335,8 @@
       "id": "be91664858bf5bc87ede3d7c4777c4e2133af96d07f4f230eb9be914393f94bf",
       "domain_id": "0bb0f20ee957ba6fdacf4f93216989c09ca850b1d871da012ee5c16e2413a301",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -51185,7 +51359,7 @@
         "id": "3dc9a21e016ed12c7afa405c82f347506659459dcb381a1e3be90f1a1f51c809",
         "path": "data/variable-documentation/3dc9a21e016ed12c7afa405c82f347506659459dcb381a1e3be90f1a1f51c809.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -51197,8 +51371,8 @@
       "id": "d73533a07039f48e04ea6278840940bbb5226225b973e66fbd51455f488c9517",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -51214,7 +51388,7 @@
         "id": "6a95b738698fbc1e7c9e65d9c9421c18aca068119707c38a176eb97b62b9f5dd",
         "path": "data/variable-documentation/6a95b738698fbc1e7c9e65d9c9421c18aca068119707c38a176eb97b62b9f5dd.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -51603,8 +51777,8 @@
       "id": "306aa57a8981589eca7e96521dcf226edf76678af7d9c6a7115b47f90a3bfb2f",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -51620,7 +51794,7 @@
         "id": "4e69f1c64ed9b2049a9e5636e64037b356ada960f9aa6803eba83c707fe21db9",
         "path": "data/variable-documentation/4e69f1c64ed9b2049a9e5636e64037b356ada960f9aa6803eba83c707fe21db9.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -52009,8 +52183,8 @@
       "id": "b075616f3b6ac979a5aac51d1256e7b3b57d636c409b6a09676940cfdec647be",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -52026,7 +52200,7 @@
         "id": "fc8180b8bfd83ff0f53216e0a24a8bbc95f9ab242f075008ec0cbd2888ab8a17",
         "path": "data/variable-documentation/fc8180b8bfd83ff0f53216e0a24a8bbc95f9ab242f075008ec0cbd2888ab8a17.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -52212,8 +52386,8 @@
       "id": "493b7e307b3eafe9dbeb6ed3069a41ff85604919e816c1e928a425d7f69fd00a",
       "domain_id": "0aa80616425095ffad6cad952c31d5e92bbe712baf2bec3cd47a39325f0ecfd0",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -52229,7 +52403,7 @@
         "id": "2298c5b125b56a2237466f0fef31dd7397ed3d81b0ec94af86cd9191a39183d0",
         "path": "data/variable-documentation/2298c5b125b56a2237466f0fef31dd7397ed3d81b0ec94af86cd9191a39183d0.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -52415,8 +52589,8 @@
       "id": "a7dfe2297bef43132d6fb714f0c794eabe8f241f115761de227b38007164d437",
       "domain_id": "1c17521cacd11c70bc8720d498001e226c9243e9c4954726b1dcba8ac941e3aa",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -52432,7 +52606,7 @@
         "id": "51707ceb9f797571463f5c31c2e61ab8af9f61df068a6ce51b02e53286c4dc9d",
         "path": "data/variable-documentation/51707ceb9f797571463f5c31c2e61ab8af9f61df068a6ce51b02e53286c4dc9d.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -52618,8 +52792,8 @@
       "id": "7e60399a97a8746e4fdf44ed121492550704c8e4645c7d96159aa1e0fb3f1ace",
       "domain_id": "0aa80616425095ffad6cad952c31d5e92bbe712baf2bec3cd47a39325f0ecfd0",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -52635,7 +52809,7 @@
         "id": "ba3024a53b5d4eb602c0220a9bf6603e13009a452b0ff82ebb44c2949009bd18",
         "path": "data/variable-documentation/ba3024a53b5d4eb602c0220a9bf6603e13009a452b0ff82ebb44c2949009bd18.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -53053,8 +53227,8 @@
       "id": "80213575ca82e46fcf2af2818b8ea025924b3f0a5967e0f3d5d094a1242e8573",
       "domain_id": "0aa80616425095ffad6cad952c31d5e92bbe712baf2bec3cd47a39325f0ecfd0",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -53070,7 +53244,7 @@
         "id": "c224d239c09ac94f676cf74cb1a939305ecdb502498cd67bb405b37974d45d07",
         "path": "data/variable-documentation/c224d239c09ac94f676cf74cb1a939305ecdb502498cd67bb405b37974d45d07.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -53169,8 +53343,8 @@
       "id": "563091479666118cf7d5be88c48889f516f15cdfe3d244c4273f7cbc389e84f5",
       "domain_id": "45f650ddf871b21b081a595dd7a020adc642bd74539b6262e2b893b2b4aaabac",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -53186,7 +53360,7 @@
         "id": "7c4b537b3ebc1277a30b3352b6cb37354754c2ac894634224372d03e855485a6",
         "path": "data/variable-documentation/7c4b537b3ebc1277a30b3352b6cb37354754c2ac894634224372d03e855485a6.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -53604,8 +53778,8 @@
       "id": "62a69f2a2cda0341c86eb34b9f98dfa2be72e92fc3e39cafd0018467864dba23",
       "domain_id": "1c17521cacd11c70bc8720d498001e226c9243e9c4954726b1dcba8ac941e3aa",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -53621,7 +53795,7 @@
         "id": "bc120890c194ad72e4b09d9322c3f800b519762edb9342db4763bb9153c0f015",
         "path": "data/variable-documentation/bc120890c194ad72e4b09d9322c3f800b519762edb9342db4763bb9153c0f015.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -54039,8 +54213,8 @@
       "id": "7c2d21cead2bf6be51b775e416003104cc01078d4402e55fc4082333d5064ff7",
       "domain_id": "1c17521cacd11c70bc8720d498001e226c9243e9c4954726b1dcba8ac941e3aa",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -54056,7 +54230,7 @@
         "id": "ec64e8c3abbad447209390a912d0e4498f51037ccb06ccd80b07bcb1dba9de63",
         "path": "data/variable-documentation/ec64e8c3abbad447209390a912d0e4498f51037ccb06ccd80b07bcb1dba9de63.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -54329,8 +54503,8 @@
       "id": "73374e6448d49f472abcbbe07e6e359ba5f0c38499928d27f8bbb9f4dbdc1c3a",
       "domain_id": "1c17521cacd11c70bc8720d498001e226c9243e9c4954726b1dcba8ac941e3aa",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -54346,7 +54520,7 @@
         "id": "a2edb4c34156766ea81348804fc3fa2c58300d896e01133d11d884af58d567ac",
         "path": "data/variable-documentation/a2edb4c34156766ea81348804fc3fa2c58300d896e01133d11d884af58d567ac.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -54532,8 +54706,8 @@
       "id": "70d4ab7771ccf1a0da7d698b818d53a15bcbbc6565d0fc2280c8c213e9522216",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -54549,7 +54723,7 @@
         "id": "f4796ce6fab1774ae0fea4fe9b21291a615beb7af77065d2b517a5c9d81bc5d0",
         "path": "data/variable-documentation/f4796ce6fab1774ae0fea4fe9b21291a615beb7af77065d2b517a5c9d81bc5d0.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -54822,8 +54996,8 @@
       "id": "a48f1c02a7f3517ab9e0c4aaadc848b931745e9d390fbda22afbc79ba4f9b5b3",
       "domain_id": "667f60ae285aaf780a8a55836c0884cb09993b1514bfba87c2b3648c4ac27b92",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -54839,7 +55013,7 @@
         "id": "faf958d797391336a195ede59d0c3564404c42ba5a2c361b5ef08216edd75b74",
         "path": "data/variable-documentation/faf958d797391336a195ede59d0c3564404c42ba5a2c361b5ef08216edd75b74.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -55025,8 +55199,8 @@
       "id": "691da30f6ab8f5fd95ebf6c3c8b86e8ed22558508438fc7435a1fcce96ab6b5f",
       "domain_id": "1c17521cacd11c70bc8720d498001e226c9243e9c4954726b1dcba8ac941e3aa",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -55042,7 +55216,7 @@
         "id": "85193f2496c9f34445d84e9274b649d92f01d734fc841b1015cda9b64be0967a",
         "path": "data/variable-documentation/85193f2496c9f34445d84e9274b649d92f01d734fc841b1015cda9b64be0967a.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -55228,8 +55402,8 @@
       "id": "0b8ae9a46a52da72eca52f4d43fde89d13e29b6bb4a23f843a0d9dd87fed86e1",
       "domain_id": "1c17521cacd11c70bc8720d498001e226c9243e9c4954726b1dcba8ac941e3aa",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -55245,7 +55419,7 @@
         "id": "2b5affc695e8c1293c9eb7e3f5e536965cab6d4ac85643d9e8b6d2100f0fc7b8",
         "path": "data/variable-documentation/2b5affc695e8c1293c9eb7e3f5e536965cab6d4ac85643d9e8b6d2100f0fc7b8.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -55431,8 +55605,8 @@
       "id": "eb5fe41e9694a780fa7ce50007b657a2d5db704f09ef522d0295bd1527f976ba",
       "domain_id": "1c17521cacd11c70bc8720d498001e226c9243e9c4954726b1dcba8ac941e3aa",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -55448,7 +55622,7 @@
         "id": "7c1143a770a931e16f92195ab6f07038ee2305e00dc81cf17acb4eac0de1a0bd",
         "path": "data/variable-documentation/7c1143a770a931e16f92195ab6f07038ee2305e00dc81cf17acb4eac0de1a0bd.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -55866,8 +56040,8 @@
       "id": "4a21848b4ea5bfcf5dd87556711a359482be184825170db399b14a455a2f3194",
       "domain_id": "2501abc4d690f9d7b4cd3fcb3e99241c78e7388d99cfbfcfa0f9a8c0c58db735",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -55883,7 +56057,7 @@
         "id": "c622099ce62a2bbb63ebf5acfd3e08cb50877af982819bcf3428036f4870d0fa",
         "path": "data/variable-documentation/c622099ce62a2bbb63ebf5acfd3e08cb50877af982819bcf3428036f4870d0fa.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -56301,8 +56475,8 @@
       "id": "472e160d9374156c48a71af4ac4956b973c0a828c7217b595db47834f6899e90",
       "domain_id": "2501abc4d690f9d7b4cd3fcb3e99241c78e7388d99cfbfcfa0f9a8c0c58db735",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -56318,7 +56492,7 @@
         "id": "5f22bc8b8e6c82197cb91c57eaaaddea659a56cf720cdd1f21f4048fdd599a4a",
         "path": "data/variable-documentation/5f22bc8b8e6c82197cb91c57eaaaddea659a56cf720cdd1f21f4048fdd599a4a.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -56504,8 +56678,8 @@
       "id": "11cc7d938d98607947b9f7fe2c281ead1200e80cf9f9411274fbfe9752b09afe",
       "domain_id": "1c17521cacd11c70bc8720d498001e226c9243e9c4954726b1dcba8ac941e3aa",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -56521,7 +56695,7 @@
         "id": "321959139e393d75b9370161069bc66f55398c7782879ddc3d07f3efca2fea11",
         "path": "data/variable-documentation/321959139e393d75b9370161069bc66f55398c7782879ddc3d07f3efca2fea11.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -56939,8 +57113,8 @@
       "id": "e1f7fd68ac1033ed828ea871b7c2a20898486dcfca5b17cb59998de479360874",
       "domain_id": "1d0f466d4f34cde0f63a4b7a1ecbf75297c1ddfc3ca292908fcc6a50d10afa87",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -56956,7 +57130,7 @@
         "id": "c6c56d9c01568321a34d90403b00e85119827797cd0622146097b353ff412df5",
         "path": "data/variable-documentation/c6c56d9c01568321a34d90403b00e85119827797cd0622146097b353ff412df5.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -57055,8 +57229,8 @@
       "id": "b9d8a897244099990877bc21565b39011f7337dae36b5af240de90b8d4c742ca",
       "domain_id": "552157842d131964395e42c399724d8752693694e088f6cc29c9eeddc56ca8ae",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -57072,7 +57246,7 @@
         "id": "666f858e26ecfe2d04b354323742182aa0ef203ead03854d17ec9833c2d33041",
         "path": "data/variable-documentation/666f858e26ecfe2d04b354323742182aa0ef203ead03854d17ec9833c2d33041.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -57867,8 +58041,8 @@
       "id": "54b85c0fc583621cde51611987caf304ca2bbde3f8947b967258fca98e4019ad",
       "domain_id": "aa2c4f9238a165d2648ff0d0b79ac62edefdd2d103222263c04ff6e2cebb902c",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -57884,7 +58058,7 @@
         "id": "53cf0ca91624c2e399c71a184faddc41c620f4cf4b5ed2974dd8b5abffa916ba",
         "path": "data/variable-documentation/53cf0ca91624c2e399c71a184faddc41c620f4cf4b5ed2974dd8b5abffa916ba.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -58070,8 +58244,8 @@
       "id": "be20df286f41fa8c4da1f101ec4c2f5ba3c3599d3baf80f6a832a9c64ed39509",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -58087,7 +58261,7 @@
         "id": "616b3753fc2cb747b50f917dc3c9a6ddea2653c3bca059ae6b23dd2eca49263b",
         "path": "data/variable-documentation/616b3753fc2cb747b50f917dc3c9a6ddea2653c3bca059ae6b23dd2eca49263b.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -58882,8 +59056,8 @@
       "id": "91042d1506ae5f1a1e42ad176544524585ad1cf14ce16462b886feddc16c2e89",
       "domain_id": "87e54d0389341020b4bd09448d7cddbc980d30886d1f7096611ed5360c9d5ba5",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -58899,7 +59073,7 @@
         "id": "2d4bd92862951c1c1017c5513a4f3ed05042d9c3e522899f3386f2ae24fa5304",
         "path": "data/variable-documentation/2d4bd92862951c1c1017c5513a4f3ed05042d9c3e522899f3386f2ae24fa5304.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -59694,8 +59868,8 @@
       "id": "6f20766bba08bd35b147ef0179237639e510f16abef6a8d4d5fdafe711d69132",
       "domain_id": "775fa851edb875d57fa4b3a8ea7d6cfa754d5a2a93150037fe6b5dcb691faa8d",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -59711,7 +59885,7 @@
         "id": "5ac09f36a0413bedf839e4270f9e3b3b144f3ff478b714d8c43d3268ad500b8b",
         "path": "data/variable-documentation/5ac09f36a0413bedf839e4270f9e3b3b144f3ff478b714d8c43d3268ad500b8b.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -60506,8 +60680,8 @@
       "id": "6f710db56e5e4dc7381ea1c6315a6b6d5c14aebe73689091ce7c2234d4f11f59",
       "domain_id": "4f2991b33d9bd8a585be9bc323e680f3de62dc67cd87f54f54078979cff26a4f",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -60523,7 +60697,7 @@
         "id": "e86f04508e814bcea678a08232b5ebb6106ac922cb526d902b02f7b22c5abe6f",
         "path": "data/variable-documentation/e86f04508e814bcea678a08232b5ebb6106ac922cb526d902b02f7b22c5abe6f.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -61318,8 +61492,8 @@
       "id": "467c7ebf51b644e8a62bdb7227ab93e4dc473ab2c3a2532935f32944e22a9024",
       "domain_id": "f84ec5673b1b9c978cb16534a568c55068cd907bce992826dc15c1438053b1cd",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -61335,7 +61509,7 @@
         "id": "3b29f674f71bcf4ca5a1d253276a3ceacc0d5c04c02770fe8eebfbc7bf815c08",
         "path": "data/variable-documentation/3b29f674f71bcf4ca5a1d253276a3ceacc0d5c04c02770fe8eebfbc7bf815c08.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -62101,8 +62275,8 @@
       "id": "52764f0f9060ee1ac403a398cf65524cfd8049d05448ea617eb79478b0aff47f",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -62118,7 +62292,7 @@
         "id": "e0ceec392b2e08dc9bd72c6654bb19196be2583438af4bb7c388e3a85b685d3b",
         "path": "data/variable-documentation/e0ceec392b2e08dc9bd72c6654bb19196be2583438af4bb7c388e3a85b685d3b.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -62884,8 +63058,8 @@
       "id": "fc3793eb3014dccb5d19b69f5d91c7e6681b71a10ece60be26cdf66dee1fdd30",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -62901,7 +63075,7 @@
         "id": "a91ad9dbf4699fcd383b60a9d095badbc46bf046273ae941a84d20df41784a30",
         "path": "data/variable-documentation/a91ad9dbf4699fcd383b60a9d095badbc46bf046273ae941a84d20df41784a30.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -63319,8 +63493,8 @@
       "id": "2416575c6501eb45dec318f51bed9d4094234402709f9b71f80f5247ef486b4b",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -63336,7 +63510,7 @@
         "id": "0d5c2f3fd5afb85561fd306e2d78179a59c4b930eb1f31f2ced262f016c2f8ea",
         "path": "data/variable-documentation/0d5c2f3fd5afb85561fd306e2d78179a59c4b930eb1f31f2ced262f016c2f8ea.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -63754,8 +63928,8 @@
       "id": "f4507d0540506ed77d6a7edb3b83c5fd826cef0e4ebcd5a8db770c201fa9ccb7",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -63771,7 +63945,7 @@
         "id": "a1fb6f2cf6aaea9c94cf649e73314c98106afe948485a587ce64d39b92d63d1c",
         "path": "data/variable-documentation/a1fb6f2cf6aaea9c94cf649e73314c98106afe948485a587ce64d39b92d63d1c.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -64189,8 +64363,8 @@
       "id": "831afedd5f3835c07549cc295657696070da564959a07c34376e177a41f7dbb6",
       "domain_id": "8dc517513d5ed8be6cc3d98a3765fec9852838e5014bb10590bb4321844d5800",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -64206,7 +64380,7 @@
         "id": "af0f28f334628feb625338d2d143e0b4ee80d61465f25a6571008d93620be8c6",
         "path": "data/variable-documentation/af0f28f334628feb625338d2d143e0b4ee80d61465f25a6571008d93620be8c6.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -64972,8 +65146,8 @@
       "id": "86b0e101f5676eefb859d5679cd70b725919ae8c09c190a331f51ae285a13ac2",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -64989,7 +65163,7 @@
         "id": "c4892936de453e15b008ef6fc26879c31b6b68675fd1b6a1e9a04764a453657e",
         "path": "data/variable-documentation/c4892936de453e15b008ef6fc26879c31b6b68675fd1b6a1e9a04764a453657e.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -65030,8 +65204,8 @@
       "id": "ef54c31f8fb3568586c00cea5a250b675ec45cd3e0d4cb77be99cbbb319c3425",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -65047,7 +65221,7 @@
         "id": "4512bc63dc0e0e9a546483f862870fed1650b9e10c2c23f21637c168667ccca5",
         "path": "data/variable-documentation/4512bc63dc0e0e9a546483f862870fed1650b9e10c2c23f21637c168667ccca5.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -65610,8 +65784,8 @@
       "id": "4bf916b267ca8949495882cab8328717b53b12141e125f3315a71fc31ed95e52",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -65627,7 +65801,7 @@
         "id": "fdbaaff0ef16d16a981f86ecb612ca9de2c5ab5542efd7fb94f7f86988c41c4c",
         "path": "data/variable-documentation/fdbaaff0ef16d16a981f86ecb612ca9de2c5ab5542efd7fb94f7f86988c41c4c.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -66074,8 +66248,8 @@
       "id": "3ef91c8f048dc342b0bbafe90b06dfcc7e0ff304baa48ddfc1d4eb2c035ad61f",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -66091,7 +66265,7 @@
         "id": "ea59b3b2779dce6208b8f959fa4a6acf5277825dc5e91d78230eae906e762dc1",
         "path": "data/variable-documentation/ea59b3b2779dce6208b8f959fa4a6acf5277825dc5e91d78230eae906e762dc1.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -66480,8 +66654,8 @@
       "id": "203213f8dbaca9580d058a9d47941be8466a568fbe0d95a3cf2416fa0ca4778d",
       "domain_id": "c36d570a395a940d5e40c4631e1be8a05fcbb2ec07f5e01700a937fe8a6a290e",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -66497,7 +66671,7 @@
         "id": "662ac397800f77a2672e1f091cba896707be1f0db44cdd848b15cd2cc22bc7b0",
         "path": "data/variable-documentation/662ac397800f77a2672e1f091cba896707be1f0db44cdd848b15cd2cc22bc7b0.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -66886,8 +67060,8 @@
       "id": "c73c0b12530c7794701317d49dc1bf58d90e6310f638cf0e208a3418d800399b",
       "domain_id": "c36d570a395a940d5e40c4631e1be8a05fcbb2ec07f5e01700a937fe8a6a290e",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -66903,7 +67077,7 @@
         "id": "0da52a5b484336e07632850a0e0c84234ef365255b830f7322d25e1f5fa8481d",
         "path": "data/variable-documentation/0da52a5b484336e07632850a0e0c84234ef365255b830f7322d25e1f5fa8481d.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -67292,8 +67466,8 @@
       "id": "86e8c3b9bd221d334b93d3d60a9be6db0653cd5fbeefbf5bd8c24f40a3027d3a",
       "domain_id": "c36d570a395a940d5e40c4631e1be8a05fcbb2ec07f5e01700a937fe8a6a290e",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -67309,7 +67483,7 @@
         "id": "f8c09b699c2f957459a71b3799c5f19879c8a786a1ca6a65c0c877834447825d",
         "path": "data/variable-documentation/f8c09b699c2f957459a71b3799c5f19879c8a786a1ca6a65c0c877834447825d.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -67698,8 +67872,8 @@
       "id": "84c0f8a395727efaf32e039ac740c925b1fc943c7a520457d7ade9cbdf0a3378",
       "domain_id": "a210e057c8b9d8f89c3c1edeefda15c5d7ec460463213683c5b4ebf7eb50403c",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -67715,7 +67889,7 @@
         "id": "b39c3239874690bb699863c6a2aef3157aa8d57f8e820cc2ab9a298f8d4a93e1",
         "path": "data/variable-documentation/b39c3239874690bb699863c6a2aef3157aa8d57f8e820cc2ab9a298f8d4a93e1.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -68104,8 +68278,8 @@
       "id": "00085a1885cf37595f8e5387c2d177022e1c3ee82904118257f2d1d4ff5d6711",
       "domain_id": "a925bb01e4ead5aa940ce652d75c7c07eff7f49869c8e9ced050268fcc1ff6f3",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -68121,7 +68295,7 @@
         "id": "1e3241b254937b3f4ce1f9cb145e7486534ff5e8ff112530eecd720b24ff05ce",
         "path": "data/variable-documentation/1e3241b254937b3f4ce1f9cb145e7486534ff5e8ff112530eecd720b24ff05ce.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -68510,8 +68684,8 @@
       "id": "3ba661583d69aa9300cd647aa6877378249e4dac1fd1bedb64409649e56de3dc",
       "domain_id": "a925bb01e4ead5aa940ce652d75c7c07eff7f49869c8e9ced050268fcc1ff6f3",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -68527,7 +68701,7 @@
         "id": "62c61e3f56ca836be9cab2f4ce26201c6d90009c51130ba1c475dd13eb9c7145",
         "path": "data/variable-documentation/62c61e3f56ca836be9cab2f4ce26201c6d90009c51130ba1c475dd13eb9c7145.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -69276,8 +69450,8 @@
       "id": "5a7910779a09504d856ecff7c73046c17390f205e87d403b6807a647d5b93de5",
       "domain_id": "35279b249ee4539593e1168b1d1c10e39cefe932fa814adc97c7b899dce0bb53",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -69300,7 +69474,7 @@
         "id": "4bf1e3807396e9e91fb27b27a40ea59ccdbb41d8dbe6322133161a6f480750f8",
         "path": "data/variable-documentation/4bf1e3807396e9e91fb27b27a40ea59ccdbb41d8dbe6322133161a6f480750f8.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -69384,8 +69558,8 @@
       "id": "1068e9258452fc606b0d4f134d0ba7213ec6813736599340e7a8a5b74de978ae",
       "domain_id": "35279b249ee4539593e1168b1d1c10e39cefe932fa814adc97c7b899dce0bb53",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -69408,7 +69582,7 @@
         "id": "9ca3491c50d9c85c3b341269b63e3ea027036df9a884a6df495b3b5bee987818",
         "path": "data/variable-documentation/9ca3491c50d9c85c3b341269b63e3ea027036df9a884a6df495b3b5bee987818.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -69420,8 +69594,8 @@
       "id": "d0859437f9050706ecda34cc26eb672bc25faa3e08579139347456cde1991bdb",
       "domain_id": "35279b249ee4539593e1168b1d1c10e39cefe932fa814adc97c7b899dce0bb53",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -69437,7 +69611,7 @@
         "id": "fddd7c5ee3c0fca7b59b5a1440a614ace9aacc984a5896bfa4f8be65d44cea89",
         "path": "data/variable-documentation/fddd7c5ee3c0fca7b59b5a1440a614ace9aacc984a5896bfa4f8be65d44cea89.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -69449,8 +69623,8 @@
       "id": "40857d5009bde5265552ee47c5eb30c793a742dfb6b46156c4fa299240e6c248",
       "domain_id": "35279b249ee4539593e1168b1d1c10e39cefe932fa814adc97c7b899dce0bb53",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -69466,7 +69640,7 @@
         "id": "2c2ee2eeaa008e2b6fbe1cf2df9e0588c5e6a1af9f3fdc16bc100aebffca319d",
         "path": "data/variable-documentation/2c2ee2eeaa008e2b6fbe1cf2df9e0588c5e6a1af9f3fdc16bc100aebffca319d.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -70232,8 +70406,8 @@
       "id": "f45c10bd260ce3dfdafdb9b74251c3ba0f23bfe79eb492abd4afd84514b321d7",
       "domain_id": "35279b249ee4539593e1168b1d1c10e39cefe932fa814adc97c7b899dce0bb53",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -70249,7 +70423,7 @@
         "id": "795b80ded6bf88350b326158943b97088a3af844e77a9c7f8e5a4d273f7ad1dc",
         "path": "data/variable-documentation/795b80ded6bf88350b326158943b97088a3af844e77a9c7f8e5a4d273f7ad1dc.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -71015,8 +71189,8 @@
       "id": "7e8741b5f5172c1ee2bbe5d949ddd036327b6b7fe1444eda910c407456ce9815",
       "domain_id": "35279b249ee4539593e1168b1d1c10e39cefe932fa814adc97c7b899dce0bb53",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -71032,7 +71206,7 @@
         "id": "ebaf8659b58134b371d2bbb8a3d22bc4849c1dff36d9be20c4d71b02b5a8b18d",
         "path": "data/variable-documentation/ebaf8659b58134b371d2bbb8a3d22bc4849c1dff36d9be20c4d71b02b5a8b18d.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -71421,8 +71595,8 @@
       "id": "c13d64de420ededd09bd74fa6c84c4ca37a6c61deea166b8c748ebaefe877b9f",
       "domain_id": "88ab9859679d4fe8e68389f6dd4bc4d349638e63c72756d6afa6d082516a81cb",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -71438,7 +71612,7 @@
         "id": "e0481e66e2412c6e6161d77a25b71a0b9adb8f5b95f56d7a99b415a13932aae5",
         "path": "data/variable-documentation/e0481e66e2412c6e6161d77a25b71a0b9adb8f5b95f56d7a99b415a13932aae5.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -72204,8 +72378,8 @@
       "id": "97ab650b45180dd1533ccf1f26fe7937f4a9a31627e0be4fa9a3eb0ac1ee4762",
       "domain_id": "b7387d8c6cac3b9d8e7ed5c637cf55b7dba8119cf8c50d47fbaef7d8e0e58dd4",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -72221,7 +72395,7 @@
         "id": "28b08daa9afe1fce7d6c04c4da019f9babfe6bfbcff393340db9c81dd5170b88",
         "path": "data/variable-documentation/28b08daa9afe1fce7d6c04c4da019f9babfe6bfbcff393340db9c81dd5170b88.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -72610,8 +72784,8 @@
       "id": "c9a5f779a3579f634e9fc32ea9b06b5d06f846b6cffd110faa580bbed3bfa8af",
       "domain_id": "fadb4fad12c8c0ce0f6d9298244bfeee5407f0173e53e42a991ca3d7b7be130b",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -72627,7 +72801,7 @@
         "id": "ffd54b22615001e368cb4273a2a2ff6d503edde29ca1711219aba8592670e6e0",
         "path": "data/variable-documentation/ffd54b22615001e368cb4273a2a2ff6d503edde29ca1711219aba8592670e6e0.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -73393,8 +73567,8 @@
       "id": "1603ac9017e1a540b0873e375d568f738b67cc94159707c969a2d9fc188166c9",
       "domain_id": "a5206a904b4d2e2e0de5f4b85d67f1127189a1cd973d9efd70ff1dfdc22d5091",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -73410,7 +73584,7 @@
         "id": "9068d683d2b887a951a0623468c28c1547c110143ccc80474acbfa609e292c7f",
         "path": "data/variable-documentation/9068d683d2b887a951a0623468c28c1547c110143ccc80474acbfa609e292c7f.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -73480,8 +73654,8 @@
       "id": "9f307c41f527f707421cee702bcbbd4b365d127e1557ca1e1d9e8b170a87998d",
       "domain_id": "221b6c4c332a95e1d4d1fee891690891233ee0fce25cda5bc258fcbb6e19fcc6",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -73497,7 +73671,7 @@
         "id": "e5a384ee05553a04c5041d84c3c9535b1da938a001b97df030fcf9a1ca1d6ed1",
         "path": "data/variable-documentation/e5a384ee05553a04c5041d84c3c9535b1da938a001b97df030fcf9a1ca1d6ed1.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -74205,8 +74379,8 @@
       "id": "4108a0635136bbfc147525e4e25e68949921810bc12184ab68f0e38c0d764eae",
       "domain_id": "1aa5a0b05589c1e315e9ebdfbe3a9f3924e8795c247114e487d4325639cfb45c",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -74222,7 +74396,7 @@
         "id": "1d869e2dc2f4f5c62bbcf404069910095fbe9dd158786bbbe072e34f3eec81ab",
         "path": "data/variable-documentation/1d869e2dc2f4f5c62bbcf404069910095fbe9dd158786bbbe072e34f3eec81ab.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -75017,8 +75191,8 @@
       "id": "37c6618226c56e448cca3c533a1a3bda8538795a6df70add44b44cdf0aabe9d6",
       "domain_id": "a7c0ba5acd0ca6f0484f5ae037afe9cd929b838e2f451eecd1def92e5c932cea",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -75034,7 +75208,7 @@
         "id": "ffd131df835d29227093fdad7368f37104899ca99d9ead8bbc526494fed94369",
         "path": "data/variable-documentation/ffd131df835d29227093fdad7368f37104899ca99d9ead8bbc526494fed94369.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -75104,8 +75278,8 @@
       "id": "1597720f899dd593a28e255a4a3521d070b1eaf026f38c94b4bda006629d55b7",
       "domain_id": "df925ae15bb1c692880d466353e8d2d6dfafad153a9513f104149063dbc85285",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -75121,7 +75295,7 @@
         "id": "22cceae70c8eb7560b54f380782ae2131454ee4035781ac37140a5b78e968f54",
         "path": "data/variable-documentation/22cceae70c8eb7560b54f380782ae2131454ee4035781ac37140a5b78e968f54.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -75191,8 +75365,8 @@
       "id": "640077ff53b7120ef4303a1b12a68863c12856c7a25d7e94b141bafb9a89ee23",
       "domain_id": "e7bb7f9559723a982801eb307f73bfd5bd943cd87389d0db53dcb6f5926841ba",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -75208,7 +75382,7 @@
         "id": "668d8bb6c31b5e84e569c79a652eb355c2abab68eb91099421159a3ac1fdccec",
         "path": "data/variable-documentation/668d8bb6c31b5e84e569c79a652eb355c2abab68eb91099421159a3ac1fdccec.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -75278,8 +75452,8 @@
       "id": "134f498d54459fcedca7845db169f9b58027aed9258d1897e109f34899207818",
       "domain_id": "e7bb7f9559723a982801eb307f73bfd5bd943cd87389d0db53dcb6f5926841ba",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -75295,7 +75469,7 @@
         "id": "653ad6868ac6e70c2b6ec309f00c576aa79738ea10f87cb92e2931314ba9566c",
         "path": "data/variable-documentation/653ad6868ac6e70c2b6ec309f00c576aa79738ea10f87cb92e2931314ba9566c.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -76090,8 +76264,8 @@
       "id": "191fbcaa5d29ec9b99816b056c3e1e1368044d26ef113b50636758cd216be369",
       "domain_id": "7869cfa92fde899dfaf31a3dcb41dab63557172fd4e9653aecbaadb5d85af474",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -76107,7 +76281,7 @@
         "id": "d7edc4780695a63638817d6c4da7acb7223c7a91acb3eb3120bdb522b4113bc4",
         "path": "data/variable-documentation/d7edc4780695a63638817d6c4da7acb7223c7a91acb3eb3120bdb522b4113bc4.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -76699,8 +76873,8 @@
       "id": "3490ad997c06c0a2c4b0c1b70c4dbd4c02291e0024cf38c150aa76de749085e0",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -76716,7 +76890,7 @@
         "id": "a1469ae5848a76cf845fb394de45853ea053b8418aaed5d33b2f4630b7c2950c",
         "path": "data/variable-documentation/a1469ae5848a76cf845fb394de45853ea053b8418aaed5d33b2f4630b7c2950c.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -77221,8 +77395,8 @@
       "id": "6b747bf167260e71600392dcc5a3cbf64634805028022285d1414bf04201270e",
       "domain_id": "22f3c719c150bb88b27426f9ce23a556c1c5ce0da7f2ae6e47621b14c4846049",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -77238,7 +77412,7 @@
         "id": "17274a3e608bfdbc3f0e58de1170c1111adddbb1ea04e03d223f237d93ab9820",
         "path": "data/variable-documentation/17274a3e608bfdbc3f0e58de1170c1111adddbb1ea04e03d223f237d93ab9820.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -78033,8 +78207,8 @@
       "id": "b294877a13a00e01e4cccb164f5a6fe0a8b9e0eaf2ee60a81b0c87ab609563c4",
       "domain_id": "ce7c7c3ce44a7141d81092fac497602af45723c0782a6d4b84bf537a2ab32d82",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -78050,7 +78224,7 @@
         "id": "04fc9f3e42716576d8958bf56757f9e88ecc9d6c128cceb2bdb49234cc87f6c6",
         "path": "data/variable-documentation/04fc9f3e42716576d8958bf56757f9e88ecc9d6c128cceb2bdb49234cc87f6c6.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -78091,8 +78265,8 @@
       "id": "2e97d54b3e523650cf6698aa5952a571be8dcb1e67ef6ced81d434385b623999",
       "domain_id": "0499a95f01c40aa173531422204842aa71724c67e792acab28c2077c5f0f4da0",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -78108,7 +78282,7 @@
         "id": "887ba84062e5a086d078b81a9aedbd6a7d83e9b9a90d4ae4e92b9d60c1bb367b",
         "path": "data/variable-documentation/887ba84062e5a086d078b81a9aedbd6a7d83e9b9a90d4ae4e92b9d60c1bb367b.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -78323,8 +78497,8 @@
       "id": "fce85bedcd8cb7277245284b58f3cf1fc25418390b636b7926da05e8415c2f16",
       "domain_id": "0f3bdca9eb3b28cc5a1e8cdc85eab3cca7c04dbc5fd50fd46785c5daafd165a4",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T10:58:55+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -78340,7 +78514,7 @@
         "id": "0559de48bc2a2a6c3fe54979ffa19658ff897ad1a7a3794692993ba5f5896b40",
         "path": "data/variable-documentation/0559de48bc2a2a6c3fe54979ffa19658ff897ad1a7a3794692993ba5f5896b40.json"
       },
-      "documentation_retrieved_at": "2026-11-21T10:58:55+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -78381,8 +78555,8 @@
       "id": "86c4977625f85dc95d749b6d9329211393656238fc1a8cafde9a2c4dcd07d54d",
       "domain_id": "9070e561d5b75af512b3bff2bfe3480c42a33aac58bc60b4f3ed3f06df404a82",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -78398,7 +78572,7 @@
         "id": "333dad3f6d6dc4a0e2e5b7d86e7d9a9a460fe3e7a2d330a92cc56ea1d3f242cc",
         "path": "data/variable-documentation/333dad3f6d6dc4a0e2e5b7d86e7d9a9a460fe3e7a2d330a92cc56ea1d3f242cc.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -78758,8 +78932,8 @@
       "id": "43ed65585f1bb2ece5f899ff3a465e3999f49ccf12740c108ad9c0665ffa97a8",
       "domain_id": "a80f16a6b4b04b9398c0732c21936f7c0f7874daa16ef3ae5fbca9b690147303",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -78775,7 +78949,7 @@
         "id": "323d588bd8e0d768a3a0d5d89aac53bf53b499ed501bba3b84b9cea51b1076d4",
         "path": "data/variable-documentation/323d588bd8e0d768a3a0d5d89aac53bf53b499ed501bba3b84b9cea51b1076d4.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -78787,8 +78961,8 @@
       "id": "165393cc2d08ed1575e44ac1e9e6556ad07d55f47e2a76e582a9e86be2fdf318",
       "domain_id": "a80f16a6b4b04b9398c0732c21936f7c0f7874daa16ef3ae5fbca9b690147303",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -78804,7 +78978,7 @@
         "id": "53e96a3b217781743fbb984839bafa2720247a36d2d78497cb2c2cf337e87fdd",
         "path": "data/variable-documentation/53e96a3b217781743fbb984839bafa2720247a36d2d78497cb2c2cf337e87fdd.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -79599,8 +79773,8 @@
       "id": "788289ba6d578fd1957fb685af2a434b8420910abb19bab2186ddfa2e0c5afbc",
       "domain_id": "8dc517513d5ed8be6cc3d98a3765fec9852838e5014bb10590bb4321844d5800",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -79616,7 +79790,7 @@
         "id": "c9a6a97f6706fdc8fb86093cbb685eae3766d6f22fecda0214707a2f313c18b5",
         "path": "data/variable-documentation/c9a6a97f6706fdc8fb86093cbb685eae3766d6f22fecda0214707a2f313c18b5.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -79657,8 +79831,8 @@
       "id": "b590891461d53d0c24f1615c5d8fc6e0e24486602b6a59641e3720ab0bdc6510",
       "domain_id": "0e1783545ea1177d791c4f734afda380919b6206ee53fedfdf585dcb23b73faa",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -79674,7 +79848,7 @@
         "id": "b540be608fe5bd8ed79a0b183a92f1437779e13151f256e04fac9a194bb25683",
         "path": "data/variable-documentation/b540be608fe5bd8ed79a0b183a92f1437779e13151f256e04fac9a194bb25683.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -80469,8 +80643,8 @@
       "id": "8f867d0047bcaa5fc007129ce73ce656d6f38ad3a279ba3541678cc58c8712e1",
       "domain_id": "a700cd66070f6fbbed64aa3bde951ab79a8c6dc4d4326b4b56829f995353a5ca",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -80486,7 +80660,7 @@
         "id": "dc49c0839291eb55795cc138f3c591daf53435a01abc2b941a56d60c6c985e1b",
         "path": "data/variable-documentation/dc49c0839291eb55795cc138f3c591daf53435a01abc2b941a56d60c6c985e1b.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -81281,8 +81455,8 @@
       "id": "096ce9b2d9e7f32ca5f471fe241adf0a7746c92708026c5b94f101cae8e29532",
       "domain_id": "fdd1b92d0fa6bfeb6303a84a5f5e0d90614093b3c1063f7e8856a1b911da93e4",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -81298,7 +81472,7 @@
         "id": "585d513a5d83e3548d803df84cb0f3f6ace9f2adacd02d150347301e12981e99",
         "path": "data/variable-documentation/585d513a5d83e3548d803df84cb0f3f6ace9f2adacd02d150347301e12981e99.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -81919,8 +82093,8 @@
       "id": "8f7832a77d394cfefe5ccf8a6e62815c551f15e545fb5047fb5829fc1ea8cc26",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -81936,7 +82110,7 @@
         "id": "dcf290f98436d1d6f2e3e2146999ac730c12e1a86fab036b7550955e899be447",
         "path": "data/variable-documentation/dcf290f98436d1d6f2e3e2146999ac730c12e1a86fab036b7550955e899be447.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -82731,8 +82905,8 @@
       "id": "8697618d7872e9d88ea32f26b5e1d1702daf298b35c15479e5161c4fd3d0ed27",
       "domain_id": "ce7c7c3ce44a7141d81092fac497602af45723c0782a6d4b84bf537a2ab32d82",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -82748,7 +82922,7 @@
         "id": "f27530cda4a43be771670da8b49068776f26ccb337c8b64463acd530fb0736e8",
         "path": "data/variable-documentation/f27530cda4a43be771670da8b49068776f26ccb337c8b64463acd530fb0736e8.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -83514,8 +83688,8 @@
       "id": "199badd6db3b381d7d2d3901a6130873c1a1545cb370c5f71891d97fbf518718",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T07:09:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:31:40+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -83531,7 +83705,7 @@
         "id": "84b7f82f774248bec5dfb20e289c90459166803dece0d2df946481753cc4a3f4",
         "path": "data/variable-documentation/84b7f82f774248bec5dfb20e289c90459166803dece0d2df946481753cc4a3f4.json"
       },
-      "documentation_retrieved_at": "2026-11-21T07:09:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T23:31:40+00:00"
     },
     {
       "register": "Registret för integrationsstudier STATIV",
@@ -145157,27 +145331,19 @@
   "coverage": {
     "complete": false,
     "collector_sha256": "18619d1609f3158080146fa6989e28fcf125d53038a5084f1debaefbb5891f27",
-    "passes": 28,
+    "passes": 29,
     "metadata_sha256": "f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be",
-    "task_sha256": "293983f74364210bfaf0414790bdf224691464018d102d870c664f1d35cbf342",
-    "source_updated": "2026-11-15",
-    "retrieved_at": "2026-11-21T19:01:26+00:00",
-    "task_count": 337,
-    "expected_bindings": 4913,
-    "documented_bindings": 4913,
+    "task_sha256": "17217b69c283c411b6753476af7a8b9f98a3eda22d14af1789b6d31e955321b8",
+    "source_updated": "2026-11-29",
+    "retrieved_at": "2026-12-01T23:31:40+00:00",
+    "task_count": 335,
+    "expected_bindings": 4897,
+    "documented_bindings": 4750,
     "errors": [
       "Lan: Locator expected to have count '1'\nActual value: 0 \nCall log:\n  - Expect \"to_have_count\" with timeout 60000ms\n  - waiting for get_by_role(\"table\").first.get_by_role(\"row\").filter(has=get_by_role(\"cell\", name=\"Lan\", exact=True)).filter(has=get_by_role(\"cell\", name=\"Registret för integrationsstudier STATIV\", exact=True)).filter(has=get_by_role(\"cell\", name=\"STATIV\", exact=True)).filter(has=get_by_role(\"cell\", name=\"Län\", exact=True)).filter(has=get_by_role(\"cell\", name=\"1997\", exact=True)).filter(has=get_by_role(\"cell\", name=\"2024\", exact=True))\n    63 × locator resolved to 0 elements\n       - unexpected value \"0\"\n",
-      "AstSNI2002 2010: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []",
-      "AstSNI2002NyMet 2003: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []",
-      "AstSNI2002 2009: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []",
-      "AstSNI2002 2008: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []",
-      "AstSNI2002 2007: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []",
-      "AstSNI2002 2006: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []",
-      "AstSNI2002 2005: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []",
-      "AstSNI2002 2004: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []",
-      "AstSNI2002 2003: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []",
-      "AstSNI2002 2002: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []"
+      "AstSNI2002 2010: Exportens värdemängdsnivå matchar inte vald nivå: []",
+      "AstSNI2002NyMet 2003: Exportens värdemängdsnivå matchar inte vald nivå: []"
     ],
-    "stalled_passes": 2
+    "stalled_passes": 0
   }
 }
