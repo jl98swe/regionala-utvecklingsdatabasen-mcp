@@ -566,8 +566,8 @@
       "id": "61424335e855c2aae5a618b6aa96db45f0761faf54da1aaac22714cdda6e73a7",
       "domain_id": "a99b21a84e92cd8fd3052cf78542491cb90d596d2b17ac98160f0dd3d0f4d43a",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:50:07+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:13:30+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -583,7 +583,7 @@
         "id": "6fa9af4570f41ea7c259fc2cb67874913a7e651d3eb29c4a4213e7d2d88d54ea",
         "path": "data/variable-documentation/6fa9af4570f41ea7c259fc2cb67874913a7e651d3eb29c4a4213e7d2d88d54ea.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:50:07+00:00"
+      "documentation_retrieved_at": "2026-12-01T22:13:30+00:00"
     },
     {
       "register": "SCB:s företagsregister",
@@ -1146,8 +1146,8 @@
       "id": "5679f5c1109c078cfcb592ab67c9480a77e36647e1dbfd6c10f80e6aa593382a",
       "domain_id": "a99b21a84e92cd8fd3052cf78542491cb90d596d2b17ac98160f0dd3d0f4d43a",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:50:07+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:13:30+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -1163,7 +1163,7 @@
         "id": "49ba9646e485c102545f9a0f91078d4375a89b15895bdff7e2aed5786a37f3d3",
         "path": "data/variable-documentation/49ba9646e485c102545f9a0f91078d4375a89b15895bdff7e2aed5786a37f3d3.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:50:07+00:00"
+      "documentation_retrieved_at": "2026-12-01T22:13:30+00:00"
     }
   ],
   "domains": [
@@ -1179,15 +1179,15 @@
   "coverage": {
     "complete": true,
     "collector_sha256": "18619d1609f3158080146fa6989e28fcf125d53038a5084f1debaefbb5891f27",
-    "passes": 3,
+    "passes": 4,
     "metadata_sha256": "f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be",
     "task_sha256": "b7120632a0208128c50cde18538c39105b07b2f5506ab8a98af8373a47adcc83",
-    "source_updated": "2026-11-15",
-    "retrieved_at": "2026-11-21T11:56:13+00:00",
+    "source_updated": "2026-11-29",
+    "retrieved_at": "2026-12-01T22:13:30+00:00",
     "task_count": 2,
     "expected_bindings": 40,
     "documented_bindings": 40,
     "errors": [],
-    "stalled_passes": 1
+    "stalled_passes": 2
   }
 }
