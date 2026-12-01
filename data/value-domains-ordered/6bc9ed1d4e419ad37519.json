@@ -15,8 +15,8 @@
       "id": "376fbfe2b95246a8032402b4912ca30eff11fa733a87f85fccb7319af1688c64",
       "domain_id": "bee23a9b9561ddcaf489713175fa8b3da72986569c5fd0d7f454464d5dd2d2bf",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T05:18:44+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T21:53:17+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -32,7 +32,7 @@
         "id": "704f8cefc79aadff27c995d09c81f676f5b42f95af928534e7c50fe2c7a50405",
         "path": "data/variable-documentation/704f8cefc79aadff27c995d09c81f676f5b42f95af928534e7c50fe2c7a50405.json"
       },
-      "documentation_retrieved_at": "2026-11-21T08:01:44+00:00"
+      "documentation_retrieved_at": "2026-12-01T21:53:17+00:00"
     },
     {
       "register": "Longitudinell integrationsdatabas (LISA)",
@@ -44,8 +44,8 @@
       "id": "1dd644b6b9604abbbc26df436d0c392f316b914504c396154c9def00a3c1df98",
       "domain_id": "630f7e2c6feccb0ad8fc9eca8f47e5962a9058c991ce69989588c30a6df02429",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T05:18:44+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T21:53:17+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -61,7 +61,7 @@
         "id": "cc813dabbb3bbeea13d678ac7307d771076aa65e1ecad476984f4096238be296",
         "path": "data/variable-documentation/cc813dabbb3bbeea13d678ac7307d771076aa65e1ecad476984f4096238be296.json"
       },
-      "documentation_retrieved_at": "2026-11-21T08:01:44+00:00"
+      "documentation_retrieved_at": "2026-12-01T21:53:17+00:00"
     }
   ],
   "domains": [
@@ -85,15 +85,15 @@
   "coverage": {
     "complete": true,
     "collector_sha256": "18619d1609f3158080146fa6989e28fcf125d53038a5084f1debaefbb5891f27",
-    "passes": 3,
+    "passes": 4,
     "metadata_sha256": "f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be",
     "task_sha256": "6621c8b06eb894e972233a7c08b6a48c8d549e721c32b276192bd2becade6c22",
-    "source_updated": "2026-11-15",
-    "retrieved_at": "2026-11-21T11:28:34+00:00",
+    "source_updated": "2026-11-29",
+    "retrieved_at": "2026-12-01T21:53:17+00:00",
     "task_count": 2,
     "expected_bindings": 2,
     "documented_bindings": 2,
     "errors": [],
-    "stalled_passes": 1
+    "stalled_passes": 2
   }
 }
