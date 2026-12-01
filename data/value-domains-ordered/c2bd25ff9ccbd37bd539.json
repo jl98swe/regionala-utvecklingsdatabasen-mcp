@@ -595,8 +595,8 @@
       "id": "04942994d6577f53cb7c92ba15f125a55fb87c7653730e83bff8a1eb543e2667",
       "domain_id": "412a426562d09e2054f33ee5461fed33605cdae58dde189ce1e6ff67afe75575",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:47:41+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:08:08+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -612,7 +612,7 @@
         "id": "d06497d4f01ce5bdfd6b19c3e8c32155325472f3d16fcd7c5b98d19e749788fe",
         "path": "data/variable-documentation/d06497d4f01ce5bdfd6b19c3e8c32155325472f3d16fcd7c5b98d19e749788fe.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:47:41+00:00"
+      "documentation_retrieved_at": "2026-12-01T22:08:08+00:00"
     },
     {
       "register": "Företagens ekonomi (FEK)",
@@ -1146,8 +1146,8 @@
       "id": "f5ba7618c504d533183ca978cf52576e985839b8d1772cea737c25cc1a3a908e",
       "domain_id": "8dc517513d5ed8be6cc3d98a3765fec9852838e5014bb10590bb4321844d5800",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:47:41+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:08:08+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -1163,7 +1163,7 @@
         "id": "e34e0842f2bf76358c9fed9d5ebec398e14f69279afd086cad9535bb41249048",
         "path": "data/variable-documentation/e34e0842f2bf76358c9fed9d5ebec398e14f69279afd086cad9535bb41249048.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:47:41+00:00"
+      "documentation_retrieved_at": "2026-12-01T22:08:08+00:00"
     }
   ],
   "domains": [
@@ -1187,15 +1187,15 @@
   "coverage": {
     "complete": true,
     "collector_sha256": "18619d1609f3158080146fa6989e28fcf125d53038a5084f1debaefbb5891f27",
-    "passes": 3,
+    "passes": 4,
     "metadata_sha256": "f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be",
     "task_sha256": "029206735ddec7d21ab5e3e22f65f98546a1d6d1b1f6ff4d402bc8b6e938fd1d",
-    "source_updated": "2026-11-15",
-    "retrieved_at": "2026-11-21T11:46:53+00:00",
+    "source_updated": "2026-11-29",
+    "retrieved_at": "2026-12-01T22:08:08+00:00",
     "task_count": 2,
     "expected_bindings": 40,
     "documented_bindings": 40,
     "errors": [],
-    "stalled_passes": 1
+    "stalled_passes": 2
   }
 }
