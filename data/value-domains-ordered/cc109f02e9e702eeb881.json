@@ -363,8 +363,8 @@
       "id": "d5dad9411a89b271c48197a23795c7ea20341fda3209033ba0ddcb219cecf5cd",
       "domain_id": "8dc517513d5ed8be6cc3d98a3765fec9852838e5014bb10590bb4321844d5800",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:48:59+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:05:30+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -380,7 +380,7 @@
         "id": "eadcbc9ee565591c17c2b75dbbd76d5cc90a1178c5ac343595ec4f0cc78af1b8",
         "path": "data/variable-documentation/eadcbc9ee565591c17c2b75dbbd76d5cc90a1178c5ac343595ec4f0cc78af1b8.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:48:59+00:00"
+      "documentation_retrieved_at": "2026-12-01T22:05:30+00:00"
     },
     {
       "register": "Inkomst och taxering (IoT)",
@@ -740,8 +740,8 @@
       "id": "d87240c0e5208aba073c2fe09fae635053dcf20353c87ac02b0eceabc330c572",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:48:59+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:05:30+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -757,7 +757,7 @@
         "id": "8b400e2814b3eb46da8d1a0d949170f2043fb35a8c4a49c9762e4e9ec0465c6f",
         "path": "data/variable-documentation/8b400e2814b3eb46da8d1a0d949170f2043fb35a8c4a49c9762e4e9ec0465c6f.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:48:59+00:00"
+      "documentation_retrieved_at": "2026-12-01T22:05:30+00:00"
     },
     {
       "register": "Inkomst och taxering (IoT)",
@@ -1117,8 +1117,8 @@
       "id": "5974bd9aaa7b5aa10549d560140a19dc87177c4f99a83c66b813e5e50c7c9e09",
       "domain_id": "fc1e49628aaf099f64e586cbb51dac19ecdfceb6e8a809e6042620f2990e0145",
       "status": "not_enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:48:59+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T22:05:30+00:00",
       "definition_only_verified": true,
       "orders": [
         {
@@ -1134,7 +1134,7 @@
         "id": "c21eabbacfa8eac4a04bb6933f29f1e72ea1538e694e135f915ee652fd4bb6d6",
         "path": "data/variable-documentation/c21eabbacfa8eac4a04bb6933f29f1e72ea1538e694e135f915ee652fd4bb6d6.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:48:59+00:00"
+      "documentation_retrieved_at": "2026-12-01T22:05:30+00:00"
     }
   ],
   "domains": [
@@ -1174,15 +1174,15 @@
   "coverage": {
     "complete": true,
     "collector_sha256": "18619d1609f3158080146fa6989e28fcf125d53038a5084f1debaefbb5891f27",
-    "passes": 3,
+    "passes": 4,
     "metadata_sha256": "f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be",
     "task_sha256": "3d4dad6492ce96df43882e5d6ded185e4abc1ebf4592d44e4fac011cde9f1f33",
-    "source_updated": "2026-11-15",
-    "retrieved_at": "2026-11-21T11:48:22+00:00",
+    "source_updated": "2026-11-29",
+    "retrieved_at": "2026-12-01T22:05:30+00:00",
     "task_count": 3,
     "expected_bindings": 39,
     "documented_bindings": 39,
     "errors": [],
-    "stalled_passes": 1
+    "stalled_passes": 2
   }
 }
