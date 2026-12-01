@@ -1,6 +1,6 @@
 {
   "metadata_sha256": "f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be",
-  "scb_source_updated": "2026-11-15",
+  "scb_source_updated": "2026-11-29",
   "views": [
     {
       "databasvy": "ak6",
@@ -3010,12 +3010,38 @@
           "matched": 2,
           "ordered_non_identity": 3,
           "coverage": 0.667,
-          "weighted_overlap": 7.703,
+          "weighted_overlap": 6.608,
           "columns": [
             "Kommun",
             "LansKod"
           ],
           "source_columns": 22
+        },
+        {
+          "register": "Småorter",
+          "variant": "Småorter",
+          "matched": 2,
+          "ordered_non_identity": 3,
+          "coverage": 0.667,
+          "weighted_overlap": 6.608,
+          "columns": [
+            "Kommun",
+            "LansKod"
+          ],
+          "source_columns": 21
+        },
+        {
+          "register": "Tätorter",
+          "variant": "Tätorter",
+          "matched": 2,
+          "ordered_non_identity": 3,
+          "coverage": 0.667,
+          "weighted_overlap": 6.608,
+          "columns": [
+            "Kommun",
+            "LansKod"
+          ],
+          "source_columns": 19
         },
         {
           "register": "Allmänna val, valdeltagande",
@@ -3052,30 +3078,6 @@
             "Kommun"
           ],
           "source_columns": 128
-        },
-        {
-          "register": "Analyser om befolkningens utbildning",
-          "variant": "Lärarförsörjningen, icke aktiva lärare",
-          "matched": 1,
-          "ordered_non_identity": 3,
-          "coverage": 0.333,
-          "weighted_overlap": 1.347,
-          "columns": [
-            "Kommun"
-          ],
-          "source_columns": 103
-        },
-        {
-          "register": "Arbetskraftsundersökningar (AKU)",
-          "variant": "AKU 1987 - mars 2005",
-          "matched": 1,
-          "ordered_non_identity": 3,
-          "coverage": 0.333,
-          "weighted_overlap": 1.347,
-          "columns": [
-            "Kommun"
-          ],
-          "source_columns": 215
         }
       ]
     },

@@ -1,6 +1,6 @@
 # Beställningens registerkopplingar
 
-Beställningsmetadata: `f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be`. SCB-index uppdaterat 2026-11-15.
+Beställningsmetadata: `f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be`. SCB-index uppdaterat 2026-11-29.
 
 88 vyer; 1454 variabelposter kopplade; 197 identifierarposter utan uppräknad värdemängd; 2487 poster kvar att reda ut.
 

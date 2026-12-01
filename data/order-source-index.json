@@ -1,7 +1,7 @@
 {
   "schema_version": "2.0",
   "metadata_sha256": "f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be",
-  "plan_sha256": "990d7a41f06ee24c4080b0def840e7b6455549827a911090ef9f70b2a9820e5f",
+  "plan_sha256": "f91e898de011cb2482eeb08db1f584905682dc429ed650bcbd955efd4967e340",
   "groups": [
     {
       "id": "f42ff157566cbf11639f",
@@ -30,7 +30,7 @@
         {
           "databasvy": "fodelseuppg",
           "variabel": "FodelseLan",
-          "source_column": "FodelseLan"
+          "source_column": "Fodelselan"
         },
         {
           "databasvy": "fodelseuppg",
@@ -838,7 +838,7 @@
         {
           "databasvy": "lisa_individ",
           "variabel": "SektorKodSReg",
-          "source_column": "SektorKodSreg"
+          "source_column": "SektorKodSReg"
         },
         {
           "databasvy": "lisa_individ",
@@ -1306,7 +1306,7 @@
         {
           "databasvy": "lisa_individ",
           "variabel": "SektorKodSReg",
-          "source_column": "SektorKodSReg"
+          "source_column": "SektorKodSreg"
         },
         {
           "databasvy": "lisa_individ",
@@ -2648,7 +2648,7 @@
         {
           "databasvy": "stativ",
           "variabel": "AfDagarArFar",
-          "source_column": "AfDagarArFar"
+          "source_column": "AFDagarArFar"
         },
         {
           "databasvy": "stativ",
@@ -2663,7 +2663,7 @@
         {
           "databasvy": "stativ",
           "variabel": "AfInskr",
-          "source_column": "AfInskr"
+          "source_column": "AFInSkr"
         },
         {
           "databasvy": "stativ",
@@ -2693,12 +2693,12 @@
         {
           "databasvy": "stativ",
           "variabel": "AfSokKat_grupp",
-          "source_column": "AfSokKat_Grupp"
+          "source_column": "AfSokKat_grupp"
         },
         {
           "databasvy": "stativ",
           "variabel": "AfSokYrkErf",
-          "source_column": "AfSokYrkErf"
+          "source_column": "AFSokYrkErf"
         },
         {
           "databasvy": "stativ",
@@ -2733,12 +2733,12 @@
         {
           "databasvy": "stativ",
           "variabel": "AktStod_Belopp",
-          "source_column": "AktStod_Belopp"
+          "source_column": "Aktstod_belopp"
         },
         {
           "databasvy": "stativ",
           "variabel": "AktStod_Dag",
-          "source_column": "AktStod_dag"
+          "source_column": "AktStod_Dag"
         },
         {
           "databasvy": "stativ",
@@ -4013,7 +4013,7 @@
         {
           "databasvy": "stativ",
           "variabel": "Sun2000Niva_oldMor",
-          "source_column": "SUN2000Niva_oldMor"
+          "source_column": "Sun2000Niva_oldMor"
         },
         {
           "databasvy": "stativ",
@@ -4093,7 +4093,7 @@
         {
           "databasvy": "stativ",
           "variabel": "UTTyp",
-          "source_column": "UTTyp"
+          "source_column": "UtTyp"
         },
         {
           "databasvy": "stativ",
@@ -4508,7 +4508,7 @@
         {
           "databasvy": "esf",
           "variabel": "AvslOrsak",
-          "source_column": "AvslOrsak"
+          "source_column": "avslorsak"
         },
         {
           "databasvy": "esf",
@@ -4523,7 +4523,7 @@
         {
           "databasvy": "esf",
           "variabel": "ProjektNamn",
-          "source_column": "ProjektNamn"
+          "source_column": "projektnamn"
         },
         {
           "databasvy": "esf",
@@ -6974,7 +6974,7 @@
         {
           "databasvy": "fdb_fe_ngs",
           "variabel": "RangOrdning",
-          "source_column": "Rangordning"
+          "source_column": "RangOrdning"
         },
         {
           "databasvy": "fdb_fe_ngs",
@@ -7259,7 +7259,7 @@
         {
           "databasvy": "fdb_ve_ngs",
           "variabel": "RangOrdning",
-          "source_column": "Rangordning"
+          "source_column": "RangOrdning"
         },
         {
           "databasvy": "fdb_ve_ngs",
@@ -7430,7 +7430,7 @@
         {
           "databasvy": "slutbetyg_ak9",
           "variabel": "MeritVarde",
-          "source_column": "Meritvarde"
+          "source_column": "MeritVarde"
         },
         {
           "databasvy": "slutbetyg_ak9",
@@ -7580,7 +7580,7 @@
         {
           "databasvy": "avggymn",
           "variabel": "FriTypGy",
-          "source_column": "FritypGy"
+          "source_column": "FriTypGy"
         },
         {
           "databasvy": "avggymn",
@@ -7640,7 +7640,7 @@
         {
           "databasvy": "avggymn",
           "variabel": "hman",
-          "source_column": "HMan"
+          "source_column": "Hman"
         }
       ],
       "path": "data/value-domains-ordered/4a959a593251232a0147.json",
@@ -7730,7 +7730,7 @@
         {
           "databasvy": "elevgymn",
           "variabel": "STVKod",
-          "source_column": "Stvkod"
+          "source_column": "StvKod"
         },
         {
           "databasvy": "elevgymn",
@@ -8247,12 +8247,12 @@
         {
           "databasvy": "sfi_kursdelt_ht",
           "variabel": "Hemkommun",
-          "source_column": "HemKommun"
+          "source_column": "Hemkommun"
         },
         {
           "databasvy": "sfi_kursdelt_ht",
           "variabel": "Hkommun",
-          "source_column": "Hkommun"
+          "source_column": "HKommun"
         },
         {
           "databasvy": "sfi_kursdelt_ht",
@@ -8262,7 +8262,7 @@
         {
           "databasvy": "sfi_kursdelt_ht",
           "variabel": "LSKvux",
-          "source_column": "lskvux"
+          "source_column": "Lskvux"
         },
         {
           "databasvy": "sfi_kursdelt_ht",
@@ -8287,7 +8287,7 @@
         {
           "databasvy": "sfi_kursdelt_ht",
           "variabel": "Skolkommun",
-          "source_column": "SkolKommun"
+          "source_column": "Skolkommun"
         },
         {
           "databasvy": "sfi_kursdelt_ht",
@@ -8332,12 +8332,12 @@
         {
           "databasvy": "sfi_kursdelt_vt",
           "variabel": "Hemkommun",
-          "source_column": "HemKommun"
+          "source_column": "Hemkommun"
         },
         {
           "databasvy": "sfi_kursdelt_vt",
           "variabel": "Hkommun",
-          "source_column": "Hkommun"
+          "source_column": "HKommun"
         },
         {
           "databasvy": "sfi_kursdelt_vt",
@@ -8347,7 +8347,7 @@
         {
           "databasvy": "sfi_kursdelt_vt",
           "variabel": "LSKvux",
-          "source_column": "lskvux"
+          "source_column": "Lskvux"
         },
         {
           "databasvy": "sfi_kursdelt_vt",
@@ -8372,7 +8372,7 @@
         {
           "databasvy": "sfi_kursdelt_vt",
           "variabel": "Skolkommun",
-          "source_column": "SkolKommun"
+          "source_column": "Skolkommun"
         },
         {
           "databasvy": "sfi_kursdelt_vt",
