@@ -1,0 +1,102 @@
+{
+  "source": "https://mikrometadata.scb.se/",
+  "fields": [
+    {
+      "name": "Datatyp",
+      "value": "float"
+    },
+    {
+      "name": "Variabelnamn",
+      "value": "Andel av inkomsten som är föranledd av föräldraledighet eller omvårdnad av närstående"
+    },
+    {
+      "name": "Variabeldefinition",
+      "value": "Andel av inkomsten som är föranledd av föräldraledighet eller omvårdnad av närstående."
+    },
+    {
+      "name": "VariabelOperationell_definition",
+      "value": "Andel av den totala summan av förvärvsinkomster och transfereringar som består av ersättning vid föräldraledighet och/eller närståendeomvårdnad, efter att skatten har tagits bort. Uppgifterna bearbetas utifrån de slutliga månadsversionerna avseende kalenderåret."
+    },
+    {
+      "name": "Måttenhet",
+      "value": "Andel"
+    },
+    {
+      "name": "VariabelExtern_Kommentar",
+      "value": ""
+    },
+    {
+      "name": "Registerversionbeskrivning",
+      "value": "Innehåller uppgifter om arbetsmarknadsstatus under november månad 2022  för samtliga personer som var folkbokförda den 31/12 2022."
+    },
+    {
+      "name": "Populationnamn",
+      "value": "Folkbokförda personer i Sverige"
+    },
+    {
+      "name": "Populationnamn",
+      "value": "Folkbokförda personer per den sista i månaden innan referensmånaden"
+    },
+    {
+      "name": "Populationnamn",
+      "value": "Folkbokförda personer per den sista i referensmånaden"
+    },
+    {
+      "name": "Populationdefinition",
+      "value": "Folkbokförda personer i Sverige 31/12 undersökningsåret."
+    },
+    {
+      "name": "Populationdefinition",
+      "value": "Folkbokförda personer per den sista i  referensmånaden."
+    },
+    {
+      "name": "Populationdefinition",
+      "value": "Sveriges folkbokförda befolkning per den sista dagen i månaden innan referensmånaden. "
+    },
+    {
+      "name": "Populationkommentar",
+      "value": ""
+    },
+    {
+      "name": "Populationdatum",
+      "value": "2022-12-31"
+    },
+    {
+      "name": "Registerversionmätinformation",
+      "value": "Uppgifter inhämtas från de slutliga månadsuppgifterna samt från Utbildningsregistret. "
+    },
+    {
+      "name": "Objekttypnamn",
+      "value": "Person"
+    },
+    {
+      "name": "Objekttypdefinition",
+      "value": "Alla slags fysiska personer. Inkluderar t.ex. anställd, elev, patient, barn."
+    },
+    {
+      "name": "Registervariantnamn",
+      "value": "Årsuppgifter"
+    },
+    {
+      "name": "Registervariantrubrik",
+      "value": "Årsuppgifter"
+    },
+    {
+      "name": "Registervariantbeskrivning",
+      "value": "Registervarianten innehåller uppgifter om samtliga personer som var folkbokförda i Sverige vid slutet av året och beskriver varje individs arbetsmarknadsstatus under november månad."
+    },
+    {
+      "name": "Registernamn",
+      "value": "Befolkningens arbetsmarknadsstatus"
+    },
+    {
+      "name": "Registerrubrik",
+      "value": "Befolkningens arbetsmarknadsstatus (BAS)"
+    },
+    {
+      "name": "Registersyfte",
+      "value": "Syftet med registret är att utifrån administrativ data producera statistik som visar befolkningens arbetsmarknadsstatus. "
+    }
+  ],
+  "id": "fe302862ff09a7cc36dc1106ff2b84fb69468f0c6bab1453262a003a19a535cd"
+}
