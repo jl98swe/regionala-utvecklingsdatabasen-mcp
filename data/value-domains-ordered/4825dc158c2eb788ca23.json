@@ -305,8 +305,8 @@
       "id": "f90503abb5b56f931fb0e50dabc2be9f2d57358440177ee5ebc4a678223e92da",
       "domain_id": "591416f5ebcc561d5ec4b116dae58ad9dd9521b7f00097ace8df95960b580f2a",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:16:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T21:45:24+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -322,7 +322,7 @@
         "id": "e7bf22791e5cc4c711e65c6a075d9481c8da7424ff06e7e038f564adc0abaebd",
         "path": "data/variable-documentation/e7bf22791e5cc4c711e65c6a075d9481c8da7424ff06e7e038f564adc0abaebd.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:16:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T21:45:24+00:00"
     },
     {
       "register": "Fritidshem: elever",
@@ -653,8 +653,8 @@
       "id": "60cd6802dd0e1acab6ec706c8e8ea09d4bf573ab205cf851f844bd8fa16b84b2",
       "domain_id": "591416f5ebcc561d5ec4b116dae58ad9dd9521b7f00097ace8df95960b580f2a",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:16:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T21:45:24+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -670,7 +670,7 @@
         "id": "fdedadb26a7b35047e572964cd975acec2031c73daa6f3b3bb55601d003af50d",
         "path": "data/variable-documentation/fdedadb26a7b35047e572964cd975acec2031c73daa6f3b3bb55601d003af50d.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:16:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T21:45:24+00:00"
     },
     {
       "register": "Fritidshem: elever",
@@ -885,8 +885,8 @@
       "id": "2badd4834d72de1c354b575c52497f3662b6c3fc46650f046e3f274d29c5b8b3",
       "domain_id": "7127cf8aaab46781d1349dfb796db4e671fa340f6a803105c0545ea9e8754971",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:16:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T21:45:24+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -902,7 +902,7 @@
         "id": "d382ceca6abceb1249fbb4c96a0147d7932c82f9e7081c58c6dc1001e9f78d47",
         "path": "data/variable-documentation/d382ceca6abceb1249fbb4c96a0147d7932c82f9e7081c58c6dc1001e9f78d47.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:16:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T21:45:24+00:00"
     },
     {
       "register": "Fritidshem: elever",
@@ -1117,8 +1117,8 @@
       "id": "9988d00447a90d2064886adf5ec57dbd49e2232e6836de6df0c4a34d6d39dca3",
       "domain_id": "fdd1b92d0fa6bfeb6303a84a5f5e0d90614093b3c1063f7e8856a1b911da93e4",
       "status": "enumerated",
-      "source_updated": "2026-11-15",
-      "retrieved_at": "2026-11-21T06:16:37+00:00",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T21:45:24+00:00",
       "definition_only_verified": false,
       "orders": [
         {
@@ -1134,7 +1134,7 @@
         "id": "b79ab65810662a21da1a47bdd5cba246871a8dc59512bbd165be393e0204a36a",
         "path": "data/variable-documentation/b79ab65810662a21da1a47bdd5cba246871a8dc59512bbd165be393e0204a36a.json"
       },
-      "documentation_retrieved_at": "2026-11-21T06:16:37+00:00"
+      "documentation_retrieved_at": "2026-12-01T21:45:24+00:00"
     }
   ],
   "domains": [
@@ -1294,15 +1294,15 @@
   "coverage": {
     "complete": true,
     "collector_sha256": "18619d1609f3158080146fa6989e28fcf125d53038a5084f1debaefbb5891f27",
-    "passes": 3,
+    "passes": 4,
     "metadata_sha256": "f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be",
     "task_sha256": "1851e67a2365dc82c0e679b1f75afe2b3cb8152a078d0780883b3d065f122cb9",
-    "source_updated": "2026-11-15",
-    "retrieved_at": "2026-11-21T11:14:44+00:00",
+    "source_updated": "2026-11-29",
+    "retrieved_at": "2026-12-01T21:45:24+00:00",
     "task_count": 4,
     "expected_bindings": 39,
     "documented_bindings": 39,
     "errors": [],
-    "stalled_passes": 1
+    "stalled_passes": 2
   }
 }
