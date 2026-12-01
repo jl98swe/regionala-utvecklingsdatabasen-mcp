@@ -1,15 +1,15 @@
 {
-  "checked_at": "2026-12-01T22:48:24+00:00",
+  "checked_at": "2026-12-01T23:17:48+00:00",
   "metadata_sha256": "f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be",
   "totals": {
-    "bindings": 18696,
-    "documentation": 18696,
-    "nonempty_definition": 18696,
-    "nonempty_method": 18696,
-    "verified_domains": 18611,
-    "enumerated": 8809,
-    "not_enumerated": 9802,
-    "complete_groups": 40,
+    "bindings": 19095,
+    "documentation": 19095,
+    "nonempty_definition": 19095,
+    "nonempty_method": 19095,
+    "verified_domains": 19010,
+    "enumerated": 9122,
+    "not_enumerated": 9888,
+    "complete_groups": 41,
     "groups_with_source_errors": 9,
     "documentation_only": 85,
     "groups": 51,
@@ -116,15 +116,15 @@
       "views": [
         "bas_slutmanad"
       ],
-      "complete": false,
+      "complete": true,
       "expected_bindings": 280,
-      "bindings": 477,
-      "documentation": 477,
-      "nonempty_definition": 477,
-      "nonempty_method": 477,
-      "verified_domains": 477,
-      "enumerated": 197,
-      "not_enumerated": 280,
+      "bindings": 552,
+      "documentation": 552,
+      "nonempty_definition": 552,
+      "nonempty_method": 552,
+      "verified_domains": 552,
+      "enumerated": 223,
+      "not_enumerated": 329,
       "source_errors": 0,
       "source_error_examples": []
     },
@@ -301,7 +301,7 @@
       "documentation_only": 1,
       "source_errors": 1,
       "source_error_examples": [
-        "V7600 2017: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []"
+        "V7600 2017: Exportens värdemängdsnivå matchar inte vald nivå: []"
       ]
     },
     {
@@ -430,8 +430,8 @@
       "documentation_only": 15,
       "source_errors": 15,
       "source_error_examples": [
-        "Ng1 2007: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []",
-        "Ng 2007: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []"
+        "Ng1 2007: Exportens värdemängdsnivå matchar inte vald nivå: []",
+        "Ng 2007: Exportens värdemängdsnivå matchar inte vald nivå: []"
       ]
     },
     {
@@ -580,15 +580,15 @@
       "views": [
         "avggymn"
       ],
-      "complete": false,
+      "complete": true,
       "expected_bindings": 354,
-      "bindings": 552,
-      "documentation": 552,
-      "nonempty_definition": 552,
-      "nonempty_method": 552,
-      "verified_domains": 552,
-      "not_enumerated": 155,
-      "enumerated": 397,
+      "bindings": 690,
+      "documentation": 690,
+      "nonempty_definition": 690,
+      "nonempty_method": 690,
+      "verified_domains": 690,
+      "not_enumerated": 192,
+      "enumerated": 498,
       "source_errors": 0,
       "source_error_examples": []
     },
@@ -682,14 +682,14 @@
         "sfi_kursdelt_ht",
         "sfi_kursdelt_vt"
       ],
-      "complete": true,
-      "expected_bindings": 998,
-      "bindings": 998,
-      "documentation": 998,
-      "nonempty_definition": 998,
-      "nonempty_method": 998,
-      "verified_domains": 998,
-      "enumerated": 795,
+      "complete": false,
+      "expected_bindings": 982,
+      "bindings": 1184,
+      "documentation": 1184,
+      "nonempty_definition": 1184,
+      "nonempty_method": 1184,
+      "verified_domains": 1184,
+      "enumerated": 981,
       "not_enumerated": 203,
       "source_errors": 0,
       "source_error_examples": []
@@ -711,8 +711,8 @@
       "documentation_only": 9,
       "source_errors": 9,
       "source_error_examples": [
-        "Ast_Sni2002 2010: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []",
-        "Ast_Sni2002 2009: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []"
+        "Ast_Sni2002 2010: Exportens värdemängdsnivå matchar inte vald nivå: []",
+        "Ast_Sni2002 2009: Exportens värdemängdsnivå matchar inte vald nivå: []"
       ]
     },
     {
