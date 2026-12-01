@@ -10796,6 +10796,1122 @@
       "variant": "Kursdeltagare och resultat",
       "column": "Hemkommun",
       "variable": "Kommun",
+      "register_version": "1996/1997",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "9c8b646d19af3b9c8346320043bfc1397a062d7638da7b065eeffe84deb6c5fa",
+      "domain_id": "3ec5508833653cd9f7ca2aa00d0c25aa9f8bcee5267f117506b2d3bf0a916e54",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "4646478e31f16f8e637a672fb9f6adda7c9ffca522e8e7ea3b6bd0f745564d54",
+        "path": "data/variable-documentation/4646478e31f16f8e637a672fb9f6adda7c9ffca522e8e7ea3b6bd0f745564d54.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "1997",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "7f12cd7f8f72cac3ec5f191b38bbbfe22eac3d4f6406ca92f882f4b7f5ea47f0",
+      "domain_id": "5258fb1146c8753af83a3597d67512067ed9d85811735828e772adf24f5e3868",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "8defe7898334018d0fddc1e2369dd8d5e3574f7f150f1d626c930b714a5ac38e",
+        "path": "data/variable-documentation/8defe7898334018d0fddc1e2369dd8d5e3574f7f150f1d626c930b714a5ac38e.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "1997 höstterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "fc3cb750ef6915eee0f147a859b11b703cd1199d16fe14b3b6e04ca2c02cdb27",
+      "domain_id": "0157bb1bee9438e010c210710debacdba3277bfa34656ed42455ed84ba6f6507",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "09fe32511edd3b156067175429ae7af77f220690a1e2e3f71e13c46c991fc706",
+        "path": "data/variable-documentation/09fe32511edd3b156067175429ae7af77f220690a1e2e3f71e13c46c991fc706.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "1997 vårterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "a7754d195bd73f7a0bc7bccda2528310c0fccfb4ded6da6d071738c5fd3a47b7",
+      "domain_id": "fb628d0da9fc7cc98fac21dae26e0c302b0481775b64183da3d49796706ca49e",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "964072ff7aadbb093073d74a05078b8c500b36622b81b2b7aac2e45aaa4411d4",
+        "path": "data/variable-documentation/964072ff7aadbb093073d74a05078b8c500b36622b81b2b7aac2e45aaa4411d4.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "1997/1998",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "e940ad1d2d4c23506c1f98216d67beec1208c8c8470a2dcb2552e70802931e2d",
+      "domain_id": "9b09da1bf5afd6817817219fb166b4b64c4faa7ce45fb526943f6d1352c0eaad",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "f8ff777a519b556cd587ad79a10b2d9562b99822cd5f3b12104c22d8c46a84c3",
+        "path": "data/variable-documentation/f8ff777a519b556cd587ad79a10b2d9562b99822cd5f3b12104c22d8c46a84c3.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "1998",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "e40d8a2825b866104723fba91c10c77e4eafd713932de1feaf95801ab5c419e9",
+      "domain_id": "ebff61ca4db053a77ce43834f4f39577654af31bff8434a9cd8312182bcc02d2",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "de38a298bcd9f86350078426dafdc9226c1104001c01296abd379d8965f773b5",
+        "path": "data/variable-documentation/de38a298bcd9f86350078426dafdc9226c1104001c01296abd379d8965f773b5.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "1998 höstterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "d36b2b0adfe538d70eab5788b1be93abdc21f027a6fdbffbcca398aae072432a",
+      "domain_id": "58d40a6252b7ee81494a726bb5de51d77f4d7332a0a6ba006ea28dd128497ab6",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "c9dfa13ebca8795ea31f09baadeb14f5412ee86bfee26083add9eaa4df299761",
+        "path": "data/variable-documentation/c9dfa13ebca8795ea31f09baadeb14f5412ee86bfee26083add9eaa4df299761.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "1998 vårterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "c3a61f1937936e68da4d982f93b4ebdda541c2bcc67aba99fd4fdd21b9095992",
+      "domain_id": "58d40a6252b7ee81494a726bb5de51d77f4d7332a0a6ba006ea28dd128497ab6",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "761a6781b7d615f9db6cb3ed63fadc7cae992cb807a887602cab27ea63a0d505",
+        "path": "data/variable-documentation/761a6781b7d615f9db6cb3ed63fadc7cae992cb807a887602cab27ea63a0d505.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "1998/1999",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "04731888e53ca1e415b6678542d3a16ff1cbf0b5b3e1c155f180c4c5b931b2d0",
+      "domain_id": "9b09da1bf5afd6817817219fb166b4b64c4faa7ce45fb526943f6d1352c0eaad",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "036a5366635065cba52cceff6f5b1b6f9486265029cd73f23e03c68f1121a480",
+        "path": "data/variable-documentation/036a5366635065cba52cceff6f5b1b6f9486265029cd73f23e03c68f1121a480.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "1999",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "66a737865b9dfb23d1eef9a154d1997d11f173a6b9f02554cda3566ff00a7c62",
+      "domain_id": "0f5065033ebf9fc23679da4d7c9dd138d799e9c1c5cc57613eab47babb0c2796",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "00bd255e4c02c4d1297d5eb4fc80e92264b0f10ac2f6437d768ed6039577c616",
+        "path": "data/variable-documentation/00bd255e4c02c4d1297d5eb4fc80e92264b0f10ac2f6437d768ed6039577c616.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "1999 höstterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "965b73e372e2b67d3fa9d0a08a33ef0bb19fff54a4835112122db9b760a32236",
+      "domain_id": "1d814b0f097ccf0b1459a7145578297eb43e1a6432353392b37df420cac3ee98",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "3d2eb18606982c0ae941a29b078f666433fed681e331c7245cea64a468503d7b",
+        "path": "data/variable-documentation/3d2eb18606982c0ae941a29b078f666433fed681e331c7245cea64a468503d7b.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "1999 vårterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "ad4537d308ef44a90cbc3ff1b2e3d9f9a2485320eee532fa1b7f2ea1da4bdcfe",
+      "domain_id": "1d814b0f097ccf0b1459a7145578297eb43e1a6432353392b37df420cac3ee98",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "68764be9cc7331d89799f43ba029d0888f0c9de26327cdb0910f7901bb580e39",
+        "path": "data/variable-documentation/68764be9cc7331d89799f43ba029d0888f0c9de26327cdb0910f7901bb580e39.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "1999/2000",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "12ba75694623eb779a259cd7845c6a7e6b0383b15cc2a0e12aee00b55d7679fe",
+      "domain_id": "2b953f7e4d2a5e5637b5187063ad6a403b59f9ec91a74b80e8f9be630b67f254",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "56f0053136bfefa666129eb212af8cb307d6734f20c7ae16bf413cf69f0f7e51",
+        "path": "data/variable-documentation/56f0053136bfefa666129eb212af8cb307d6734f20c7ae16bf413cf69f0f7e51.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2000",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "5635bb48f58ad31a73845e83ea507430be2a6a04f3fe56b26bfa50e9d6dc8904",
+      "domain_id": "5c969ae63854011d06400c4f12b465102c7055e7c6c6e9ec523735a3724a27c4",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "d234936d14fe0bf0724d382b3b0e28c65188ac8dffaa5fa84fb298df7883688a",
+        "path": "data/variable-documentation/d234936d14fe0bf0724d382b3b0e28c65188ac8dffaa5fa84fb298df7883688a.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2000 höstterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "52c1d9b74795208cc0a9e5d8ac7d017688f37ff4d6bf50c465a893a5563dce17",
+      "domain_id": "c8dd50518d2c891c6a0178ac5af02162c746fc558bedbfde713fd097eecf7352",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "349fddf8c08686e540e888869490d771a71ed705f4665fe80a7b00030ff30f7c",
+        "path": "data/variable-documentation/349fddf8c08686e540e888869490d771a71ed705f4665fe80a7b00030ff30f7c.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2000 vårterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "8060790bb0a5da1718607b6f94d11ff6fa430a616c241e1b3a342e8666641c95",
+      "domain_id": "c8dd50518d2c891c6a0178ac5af02162c746fc558bedbfde713fd097eecf7352",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "abcbf3fe0ebba6bacb6ef3c62d301662dda33860f004bb270ed9b70e3df66359",
+        "path": "data/variable-documentation/abcbf3fe0ebba6bacb6ef3c62d301662dda33860f004bb270ed9b70e3df66359.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2000/2001",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "020216188df5fac83935b71a916e4ecde99182aa7a15f21c6ada93389c6c267a",
+      "domain_id": "2b953f7e4d2a5e5637b5187063ad6a403b59f9ec91a74b80e8f9be630b67f254",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "8b70af240abd2e94dd9a789dd42daec8649efa76129ad80a920b2217a0f92ca2",
+        "path": "data/variable-documentation/8b70af240abd2e94dd9a789dd42daec8649efa76129ad80a920b2217a0f92ca2.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2001",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "5246c6d4b1280a48e64f0a613286ade86f8e9c0a141b3647dde65cd572efe706",
+      "domain_id": "3712dc7f1a119a475711ec6feaa20db249cc9578764de447229b763b4ba79e4c",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "1bccd86dee08e4eec879bdde02b9aafa3b636fca1903f757048c59fe33a05ec1",
+        "path": "data/variable-documentation/1bccd86dee08e4eec879bdde02b9aafa3b636fca1903f757048c59fe33a05ec1.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2001 höstterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "99512b3a15539b57763e7c50fafa707ec476b57098f7c6338f1447cb94d8905f",
+      "domain_id": "657f48056283f6ca8be9505543de71a2788de4b3fb6c54924c0299d86f60ec73",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "ac43daec21dd4f58638e5d8da3e63c8220df5a962385276cd862014e6eefa2c5",
+        "path": "data/variable-documentation/ac43daec21dd4f58638e5d8da3e63c8220df5a962385276cd862014e6eefa2c5.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2001 vårterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "66e67b8552940c2e542d41b11f029c7c186c44fe306b9167771e3f00d078cc4b",
+      "domain_id": "657f48056283f6ca8be9505543de71a2788de4b3fb6c54924c0299d86f60ec73",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "d0b9f59e7e13319b79949f6cf8337f59c2d491faeea874bc3b6c528d9ebecddb",
+        "path": "data/variable-documentation/d0b9f59e7e13319b79949f6cf8337f59c2d491faeea874bc3b6c528d9ebecddb.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2001/2002",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "b312a74cef86e98816712134c5a6f1c6503750a948ff4a28116b1f712e595365",
+      "domain_id": "d56dc39b4a7ea716bedbdfdbda527dad54c151656b00d8cf2e4553e2143ced24",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "87b6a4463784452be3c83e654ff36e7960b4f0921d045131f3cf81f62ecb93dd",
+        "path": "data/variable-documentation/87b6a4463784452be3c83e654ff36e7960b4f0921d045131f3cf81f62ecb93dd.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2002",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "a3c09827c044a3f2187595102ac0ea2329a72de38d0627e0ca8b1e18d445a0b5",
+      "domain_id": "1fc871227963bc4b6f32d8885599533fdee1e8dcd158d5fa01126c4d5ad4baad",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "3868d75f93b8c55f509901167621ae79ccf8a874a9b60d5c435e403e3c98758b",
+        "path": "data/variable-documentation/3868d75f93b8c55f509901167621ae79ccf8a874a9b60d5c435e403e3c98758b.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2002 höstterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "a9d325afbd072040780a0b5c9a6310f8044aead5eb542fcbb7d787e61be62336",
+      "domain_id": "5f1e5bd01d62d7e2aabdcbaca8653ca74e939778a7cb972fa2d8b361f068bb65",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "4faeb78539546b031bc3b9e9ed6665b8afb416ea55a8dfc03abbeb47a0dc6bb9",
+        "path": "data/variable-documentation/4faeb78539546b031bc3b9e9ed6665b8afb416ea55a8dfc03abbeb47a0dc6bb9.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2002 vårterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "1c740f60cf26c0cb41af3757e4777b47826a3740ef26837bfe2ef31b45f2f84c",
+      "domain_id": "5f1e5bd01d62d7e2aabdcbaca8653ca74e939778a7cb972fa2d8b361f068bb65",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "ccc1122f93c1560c72668ca99d45ee17269c087b93d34ebdb406e8d905122dfc",
+        "path": "data/variable-documentation/ccc1122f93c1560c72668ca99d45ee17269c087b93d34ebdb406e8d905122dfc.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2002/2003",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "29a6992bcc0a56f88bcd52f45bdf41bfaa6722cfacbedfcd42c4496cd8b755d1",
+      "domain_id": "d56dc39b4a7ea716bedbdfdbda527dad54c151656b00d8cf2e4553e2143ced24",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "181bd6e138d5ce55d3f7346046fcae3bd46e523e93924d2c1717ef92bf423291",
+        "path": "data/variable-documentation/181bd6e138d5ce55d3f7346046fcae3bd46e523e93924d2c1717ef92bf423291.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2003",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "2b3ee77782b1fcf57793b83396354c582b3f1b24b273c549e62a242e71cd9b20",
+      "domain_id": "2d43d0b6d9d76f85107d6af4c05117004d5af924848be78648af4d974bf8bcf3",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "e7e17dc5b241f524a44030d4f6a579b25fc31a14750dbd5d71eb71f18051bb0f",
+        "path": "data/variable-documentation/e7e17dc5b241f524a44030d4f6a579b25fc31a14750dbd5d71eb71f18051bb0f.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2003 höstterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "5c211dae4e646958e59f21f0ac80523f0f45a663cd0859e5601b997e6d9cfc40",
+      "domain_id": "39ce4c5f2d63b79842ac6ff05ac842ed8834b92d44eaf21b9039a24737028f33",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "baf83dcff955addf1ecbcfadc9b55a953c0b02397f0a240fb698da890e235a40",
+        "path": "data/variable-documentation/baf83dcff955addf1ecbcfadc9b55a953c0b02397f0a240fb698da890e235a40.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2003 vårterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "819162ffca5a594dce38c711882cc652ac6830f6e617451b30a3663505bd9d44",
+      "domain_id": "39ce4c5f2d63b79842ac6ff05ac842ed8834b92d44eaf21b9039a24737028f33",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "949c0ba21072ef1fa09b3a3bcd2b9df407c162bb8c0f1c5aa0c4fc0f4f8fdb7c",
+        "path": "data/variable-documentation/949c0ba21072ef1fa09b3a3bcd2b9df407c162bb8c0f1c5aa0c4fc0f4f8fdb7c.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2003/2004",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "bd381a8f49245beca3fd884541a1307c187db7609ca2da2599eccb515d8b674b",
+      "domain_id": "1fdcba984b3f1ddc8ba8e510ca4c91acb68a3a82b0c9e8ec87acbb08f7e42ae7",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "fba9bb5a0691a8373a743568ff33d0e0ffac2ebed4fbb4b3c56e20e7c1f954a7",
+        "path": "data/variable-documentation/fba9bb5a0691a8373a743568ff33d0e0ffac2ebed4fbb4b3c56e20e7c1f954a7.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2004",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "458a147daccc3da3c7b4eeb04930ebc22fe60131f20ea149129ed32b96f13b74",
+      "domain_id": "0b0e733d0b69dd3f22075309836aa5c0a87924a9bcfdc89b0ca3fc664ae35ff2",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "24d4aa48173870eac6626cb24f39a1bb8596684d73447d49da5f9cf123c96cdb",
+        "path": "data/variable-documentation/24d4aa48173870eac6626cb24f39a1bb8596684d73447d49da5f9cf123c96cdb.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
+      "register_version": "2004 höstterminen",
+      "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
+      "id": "4a689557102683b795162d9c82ba1738c791678e539b5d7a4d4dc51b0fd9456f",
+      "domain_id": "5a3fd9de63ef64160409ce8a5ffd7a90770cbde2ee3c2e525fe4062226aaee38",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3719,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Hemkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3737,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "6ee23dc34a40c187f3c8364a1e83fe105278149ba2369b998f19af731cfb2623",
+        "path": "data/variable-documentation/6ee23dc34a40c187f3c8364a1e83fe105278149ba2369b998f19af731cfb2623.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Hemkommun",
+      "variable": "Kommun",
       "register_version": "2004 vårterminen",
       "source_task_id": "71c63635b3dd54d60409db8d7abf6c88b854e9facc87fa9192a44279db7d349b",
       "id": "ede2196f657c0e9ccb35461ca1a2bf4a4051bcd752a35403ce1d22ec0ee44284",
@@ -16392,6 +17508,1338 @@
         "path": "data/variable-documentation/2c5b73a39fa75583ea443de795c0d5c1962af83549cd0a178b794073219c95ba.json"
       },
       "documentation_retrieved_at": "2026-12-01T23:01:39+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "1996/1997",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "c0235748a7d46cbf152b4365810681595f9356dcadfe0a946e4a407a4ba957ba",
+      "domain_id": "470d6eff9503577765dd943689ec01a1466489f0e60e42be5d3fc6b625fb7d2c",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "9b34f1605272c095f3b79d0f2778f54f880886c42690309e61e1e29d475251cc",
+        "path": "data/variable-documentation/9b34f1605272c095f3b79d0f2778f54f880886c42690309e61e1e29d475251cc.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "1997",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "4467987e4b82e15ca21dc333324dc9e07544aaec846931442f2012dc40115555",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "53c8efda97ed175b31f00e20381955b672f135d84a0f0679abcf15bf98057f80",
+        "path": "data/variable-documentation/53c8efda97ed175b31f00e20381955b672f135d84a0f0679abcf15bf98057f80.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "1997 höstterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "27ca3bc7d22c37c1b20427d5782b34f9adf13b62ebd35e48e94b8c1449bd07f0",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "4e5749e1b01bd992499645d55aae0666b82d6b73807c0dcfd597677960fcd257",
+        "path": "data/variable-documentation/4e5749e1b01bd992499645d55aae0666b82d6b73807c0dcfd597677960fcd257.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "1997 vårterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "722264de519a927fd24248fd9e32e480debb4586a5c0964fb0fa345203016987",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "5c1cf34853d36b7122d82d9c9bad7d9403d80b5ddffaee87263bb1b61ebbdc5a",
+        "path": "data/variable-documentation/5c1cf34853d36b7122d82d9c9bad7d9403d80b5ddffaee87263bb1b61ebbdc5a.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "1997/1998",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "f018465cb1dc2016d056e842f9afb13caf182de1229c4fc80e43ca6404676134",
+      "domain_id": "1c7aedeb54546d03be36ae232700194434ae5cdc5baa2f2ff6732cee10dea3cb",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "bbbbd37e769ecee5806e0d3a8c4e3f85a0e26d5cbfe0a93b34ead24cf6930768",
+        "path": "data/variable-documentation/bbbbd37e769ecee5806e0d3a8c4e3f85a0e26d5cbfe0a93b34ead24cf6930768.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "1998",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "0a60918792ede2700f4323e5e8774f64c4aa3d4cbffae17eb8011926316e6840",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "a777f3e9be4f11ca6cf674f00b26fb298185dff92ba1a676343ecb902692f79b",
+        "path": "data/variable-documentation/a777f3e9be4f11ca6cf674f00b26fb298185dff92ba1a676343ecb902692f79b.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "1998 höstterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "bbd3fe3ffaeb8987b4e5cbc98a779accb6c780026c7227f5ad4b9bd9aa0f94d4",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "0da69def031783d9b4a66a787a9bb17d34a86717056d5ef990d3469ffd4582af",
+        "path": "data/variable-documentation/0da69def031783d9b4a66a787a9bb17d34a86717056d5ef990d3469ffd4582af.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "1998 vårterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "2452d5181a560f7a3be55bba26563e2fa4df536995f49c75e37a5d075d9ab0f5",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "cba924a513b75d94b55caad5c65887fe08118775af70a8690b3f5e369a9aa3f8",
+        "path": "data/variable-documentation/cba924a513b75d94b55caad5c65887fe08118775af70a8690b3f5e369a9aa3f8.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "1998/1999",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "806b3d19e5382ffb6169ada7299f97434c3522ebacb923264dc9921f357c1461",
+      "domain_id": "1c7aedeb54546d03be36ae232700194434ae5cdc5baa2f2ff6732cee10dea3cb",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "13ff5e6eb4f4c902d4005b142b68a4a9c12b36cb82396e9202020a22165448d3",
+        "path": "data/variable-documentation/13ff5e6eb4f4c902d4005b142b68a4a9c12b36cb82396e9202020a22165448d3.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "1999",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "0ee7df4e55c99df698f3bee9caf433d21569e152c6ca646743fbfc361fb1465f",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "f1e4d2e03c551a73c4cd95f8a607bc2da190fecf75b7e2e4276c63bbca6c12f1",
+        "path": "data/variable-documentation/f1e4d2e03c551a73c4cd95f8a607bc2da190fecf75b7e2e4276c63bbca6c12f1.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "1999 höstterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "4038e6ccac34a90560834e2b898cf6eb2c1ffc67fa595e76200458d92d3e3391",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "cb70c5460e2b7486ac04bfa2e56ed01c609f0933cdea754a8bce24dbce3cd7e9",
+        "path": "data/variable-documentation/cb70c5460e2b7486ac04bfa2e56ed01c609f0933cdea754a8bce24dbce3cd7e9.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "1999 vårterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "452045feacf9cb343e83ac2e7c07397cb225f9aae2ac75fed6ff457fda31da83",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "c29c3a06cc7f5fd47b182e488ed88bbdcd02479ab557736cd3660323fc2a8cc9",
+        "path": "data/variable-documentation/c29c3a06cc7f5fd47b182e488ed88bbdcd02479ab557736cd3660323fc2a8cc9.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "1999/2000",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "f6031f79e65005201223fb85df78ba87eaf2d53de1166943a09a956aa2735db2",
+      "domain_id": "1c7aedeb54546d03be36ae232700194434ae5cdc5baa2f2ff6732cee10dea3cb",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "3ce5742140676ac5c6694aabbe1f8f9afcfbaee3cb230858325b2d9468ab0477",
+        "path": "data/variable-documentation/3ce5742140676ac5c6694aabbe1f8f9afcfbaee3cb230858325b2d9468ab0477.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2000",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "673d1be636206957d2377372d7b04f1066e899334f46e4ca83f9320e27d3bb39",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "6d32bc5f7daa38fe1a534cf7f04fb49eef9cf934ac2295cea9a492a311a521d8",
+        "path": "data/variable-documentation/6d32bc5f7daa38fe1a534cf7f04fb49eef9cf934ac2295cea9a492a311a521d8.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2000 höstterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "bb64142acc90c87d465084de9188ca18231e1904ee6fef9271444487773e65f7",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "b36410ba7c66806edf4b063094c69103501a34d0d82ccc885bca70f8b5dae9ae",
+        "path": "data/variable-documentation/b36410ba7c66806edf4b063094c69103501a34d0d82ccc885bca70f8b5dae9ae.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2000 vårterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "14fa227d79ba492000d0fca598c484e2448f63e6205ba6cad1140fe1bc243a60",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "9d34d782d3f0489f9a85906e3c72dd7d363f01a69ef4964bc47709618ad2d0ad",
+        "path": "data/variable-documentation/9d34d782d3f0489f9a85906e3c72dd7d363f01a69ef4964bc47709618ad2d0ad.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2000/2001",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "47abecc385c3397b4a0920c9060c747f65ce1618f855c84cd6051a7a7696e2c4",
+      "domain_id": "1c7aedeb54546d03be36ae232700194434ae5cdc5baa2f2ff6732cee10dea3cb",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "ed838b7b4987747df9d3f4a73a54af88890caaa2992222237f13dc082b8861d7",
+        "path": "data/variable-documentation/ed838b7b4987747df9d3f4a73a54af88890caaa2992222237f13dc082b8861d7.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2001",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "9a08bbabad811583ca0df84e5a732cd09b7fc9c368cc7b7d16349c8afe3654cf",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "b6e654b54f6e895d2ab353ff2e6469e32e2618fdcc9e816c909a940611741f20",
+        "path": "data/variable-documentation/b6e654b54f6e895d2ab353ff2e6469e32e2618fdcc9e816c909a940611741f20.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2001 höstterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "1fba0009518d927cfd234dd832a5a9bb73628139fdb6ffa269d68d0e95c67161",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "c567ee2a93bb7716ebc2b748057f58e52ea7c1d1bee6269695e5854cf0107241",
+        "path": "data/variable-documentation/c567ee2a93bb7716ebc2b748057f58e52ea7c1d1bee6269695e5854cf0107241.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2001 vårterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "9beb50f9b1b6a7aabb79dd092dc41cde691dde8dc08fc74ab34fcdcba9146a19",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "3ed52cbc0a4f038d5191183c6969078226419e299f0d58a98b9e71539cad2f31",
+        "path": "data/variable-documentation/3ed52cbc0a4f038d5191183c6969078226419e299f0d58a98b9e71539cad2f31.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2001/2002",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "34f35635015d0159101100e136f2dd2bc052ba5d10b68f52f9cb25dcf3c550ce",
+      "domain_id": "1c7aedeb54546d03be36ae232700194434ae5cdc5baa2f2ff6732cee10dea3cb",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "6733ca07e7f204a5820f0b4a3c4df2fe8087e64a325183f863e686553acb1db5",
+        "path": "data/variable-documentation/6733ca07e7f204a5820f0b4a3c4df2fe8087e64a325183f863e686553acb1db5.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2002",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "5b95e58d4c4a88a66c09288f564442020370a76a46568990470b6d3097fc99af",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "a082b836f9b67ac285e0de8176af0a1560137fc6bafcecfdaad2dbdb513d5cb5",
+        "path": "data/variable-documentation/a082b836f9b67ac285e0de8176af0a1560137fc6bafcecfdaad2dbdb513d5cb5.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2002 höstterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "b28c50162f618fd264d776353e55f069bc40afd02448c17761af4b4f7b0d8aac",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "be096f143f1b7274f57827cac4a424a960d12373ce6945761d1f82f974984454",
+        "path": "data/variable-documentation/be096f143f1b7274f57827cac4a424a960d12373ce6945761d1f82f974984454.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2002 vårterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "853f34093b72ecc7d14d470b6eb83a4b68b04c7f8539754a0e9ec44b2eca05fb",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "9736b1046295410841566ef6ba582a833738dacfaa19f72186169987948b7bca",
+        "path": "data/variable-documentation/9736b1046295410841566ef6ba582a833738dacfaa19f72186169987948b7bca.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2002/2003",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "185a3e0ef84e2984fcb6c5d4bb1be6868c015c9ca6c82f0e195dece1d277b579",
+      "domain_id": "1c7aedeb54546d03be36ae232700194434ae5cdc5baa2f2ff6732cee10dea3cb",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "fe19e2158be39126d63e9b3f63f82241454622aa83bbc454e7a046884719c3b5",
+        "path": "data/variable-documentation/fe19e2158be39126d63e9b3f63f82241454622aa83bbc454e7a046884719c3b5.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2003",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "70f9f9179124bcc9a11611fbac2a072fb2e00eb34c03afb652aa6c8deba489d3",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "d230aad6912834dc12776d5449153de44b0bde0c011b1b233605dc17c44ac818",
+        "path": "data/variable-documentation/d230aad6912834dc12776d5449153de44b0bde0c011b1b233605dc17c44ac818.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2003 höstterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "f0d3cbb49e45009228090b85c641edc2c54685e9893ec82e746e38df6042c6b9",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "8d8bc47fa25cad57323ec97ebdc1691279ff264798621d468da3e9b5228c3fc5",
+        "path": "data/variable-documentation/8d8bc47fa25cad57323ec97ebdc1691279ff264798621d468da3e9b5228c3fc5.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2003 vårterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "225d63161d491fada2c17bf3468faa310dc7c886368dcda5e5d2df84115f9a96",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "0c5de4810bb6a277bd83123cab388f711f54ff14d827e3810602661949c38e79",
+        "path": "data/variable-documentation/0c5de4810bb6a277bd83123cab388f711f54ff14d827e3810602661949c38e79.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2003/2004",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "7e51f9d45eff6aa3fb3ec45fac7767907ad161fa1793f334aafd0c21e58606d4",
+      "domain_id": "1c7aedeb54546d03be36ae232700194434ae5cdc5baa2f2ff6732cee10dea3cb",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "0519e6ec40e042cba3f8c029e549038283dfd17e1e356503e0cec4510ed958c4",
+        "path": "data/variable-documentation/0519e6ec40e042cba3f8c029e549038283dfd17e1e356503e0cec4510ed958c4.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2004",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "409ebbcc11b55376710459abc8a9abfb7395577dd95d56ee1b72ca00f01f2b75",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "6850c1deb0db0b382f4f4548c9e2969dc38916395d019e6d403bd5da6a48f958",
+        "path": "data/variable-documentation/6850c1deb0db0b382f4f4548c9e2969dc38916395d019e6d403bd5da6a48f958.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2004 höstterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "232b0fd1d8526207d6fb742c98a81612710a12fcb3420ce38b595676940af578",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "6892170f3fc2c6c1716d56e53bb5117d0418e19cff7f57e020ae8cbc3476a511",
+        "path": "data/variable-documentation/6892170f3fc2c6c1716d56e53bb5117d0418e19cff7f57e020ae8cbc3476a511.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2004 vårterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "6cf891f24c9ebc9fa5573aa610fe218bc833c8be97eabcf78dbacf186f7c956e",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "6da1e344ca9a20aefda352fc39eafe2d1a41f2e7f151d17f72fd97fe0c95215a",
+        "path": "data/variable-documentation/6da1e344ca9a20aefda352fc39eafe2d1a41f2e7f151d17f72fd97fe0c95215a.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2004/2005",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "ae865b9ce62d73cb43be866bd235f990b08e288149f46354c474e1b7f08a2418",
+      "domain_id": "1c7aedeb54546d03be36ae232700194434ae5cdc5baa2f2ff6732cee10dea3cb",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "acf0b299318579294c26975d2ba57d3c6cba02fa994d227b97f946b282f1f725",
+        "path": "data/variable-documentation/acf0b299318579294c26975d2ba57d3c6cba02fa994d227b97f946b282f1f725.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2005",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "2e53962f42e46711aed540d3eb7bd785a8113fd655dc0a24526894615a61bf5f",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "dab647de7cd06310b1c58bbe35779b2e2248a5c1495b350ee33ef13b816610f8",
+        "path": "data/variable-documentation/dab647de7cd06310b1c58bbe35779b2e2248a5c1495b350ee33ef13b816610f8.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2005 höstterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "29e5ba83f18202f522e5e6e85e926233fdb87add28889929c84bf29720b9a32c",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "016262c7da5e1272765f00f1be22e19c4b2dc8e38c637faac34ab1b5d74aa221",
+        "path": "data/variable-documentation/016262c7da5e1272765f00f1be22e19c4b2dc8e38c637faac34ab1b5d74aa221.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2005 vårterminen",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "5eb4e259df0b1f6b15c62c31997604a6f2fc7f311805ab6ad5cb2f325bf2c5a7",
+      "domain_id": "a9b9f4a0e8fe603a535689f13fd4586eff8a1e5a579a1d6da391a65b6bdd3397",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "f053caed7c2f746a4da330deab21d325b5c6a18bcdc5352f065943263e2c1763",
+        "path": "data/variable-documentation/f053caed7c2f746a4da330deab21d325b5c6a18bcdc5352f065943263e2c1763.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Lskvux",
+      "variable": "Läs och skrivinlärning",
+      "register_version": "2005/2006",
+      "source_task_id": "a70b65e27436c564305bd909de7d2a437c87b229e18af6e2013f44b2abd8af39",
+      "id": "23f2d01fc5505ae15f49a0685c95cf99fa22a48fd5a8b6ebeaef5fe1f9913937",
+      "domain_id": "1c7aedeb54546d03be36ae232700194434ae5cdc5baa2f2ff6732cee10dea3cb",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3722,
+          "method": "case_only"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "LSKvux",
+          "ar_raw": "1997-2024",
+          "kallrad": 3740,
+          "method": "case_only"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "c3f58537837337c7fd459ea1f81324bc5087f3e0d57b84abfc0ccd5739260815",
+        "path": "data/variable-documentation/c3f58537837337c7fd459ea1f81324bc5087f3e0d57b84abfc0ccd5739260815.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
     },
     {
       "register": "Komvux svenska för invandrare (sfi)",
@@ -26653,6 +29101,762 @@
         "path": "data/variable-documentation/2aabaff362da405a0448eab1978ce3338382d8af8f52ac35f70d3c452c59d2ea.json"
       },
       "documentation_retrieved_at": "2026-11-21T12:26:38+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "1996/1997",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "2f18a13af21c2a7c011215beea2aed1e147a317ce1bf8b122fcd0b586c672882",
+      "domain_id": "e8dbb436f8efdda00538538ca6011e288cc7137525e5d50115c9d6f7ea159d34",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "2d7a1e830b38ec36524b51c96f49a60d28515611384b541b12d8d03e4009f122",
+        "path": "data/variable-documentation/2d7a1e830b38ec36524b51c96f49a60d28515611384b541b12d8d03e4009f122.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "1997",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "feb42533013fefd192db54146343bd89ac4451d06dc50b99fba58efbbcb8a70d",
+      "domain_id": "5258fb1146c8753af83a3597d67512067ed9d85811735828e772adf24f5e3868",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "010f2b92bd63c71b66f63b8663a71383cb08b6b4d959ad37aca9aab09baa239d",
+        "path": "data/variable-documentation/010f2b92bd63c71b66f63b8663a71383cb08b6b4d959ad37aca9aab09baa239d.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "1997 höstterminen",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "3dec75a0124bf19b933383f1202800214a3667208241e06aaa18db3239fe0e35",
+      "domain_id": "0157bb1bee9438e010c210710debacdba3277bfa34656ed42455ed84ba6f6507",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "4348a3f325e94e413d174d13326f42a9e006d6368d7842521781491577274b11",
+        "path": "data/variable-documentation/4348a3f325e94e413d174d13326f42a9e006d6368d7842521781491577274b11.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "1997 vårterminen",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "ddcbb1d15e4da240571d6f3a474431c911d8d50536cd270e1ca4314e277ef28f",
+      "domain_id": "fb628d0da9fc7cc98fac21dae26e0c302b0481775b64183da3d49796706ca49e",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "e62435f4ffc6c04cd36a33212cdbc1a56729a71bc3effd537c3926f86a8f0a20",
+        "path": "data/variable-documentation/e62435f4ffc6c04cd36a33212cdbc1a56729a71bc3effd537c3926f86a8f0a20.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "1997/1998",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "1a247c1144aed8a477cc2235920232197d19984837dbb7fdf197253410a29836",
+      "domain_id": "9b09da1bf5afd6817817219fb166b4b64c4faa7ce45fb526943f6d1352c0eaad",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "74a72f01dda32c81793750d045284c0a7ac7340f1000f15eebbacf8e79fd0e8d",
+        "path": "data/variable-documentation/74a72f01dda32c81793750d045284c0a7ac7340f1000f15eebbacf8e79fd0e8d.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "1998",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "d2104de0732d113146115cb1658be34c723ddf0493aa04e323790ff8f7a18dba",
+      "domain_id": "ebff61ca4db053a77ce43834f4f39577654af31bff8434a9cd8312182bcc02d2",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "c82db311c8aac2974ec4fba1884c7c6e0b52855d19c71b65040ed11557b159bc",
+        "path": "data/variable-documentation/c82db311c8aac2974ec4fba1884c7c6e0b52855d19c71b65040ed11557b159bc.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "1998 höstterminen",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "b47d8d2a0436a45cb3313f27d523d467f0adc8a30618e40fde19013d4e1f5f63",
+      "domain_id": "0157bb1bee9438e010c210710debacdba3277bfa34656ed42455ed84ba6f6507",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "1053fad93dac858f721ebfbc33d91434fd1c0ee86d54d377cfda16cf814d22bc",
+        "path": "data/variable-documentation/1053fad93dac858f721ebfbc33d91434fd1c0ee86d54d377cfda16cf814d22bc.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "1998 vårterminen",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "69846e55d7449a653b0bbca64544eb681b9c781675ce3fb2603414ef8f7eae95",
+      "domain_id": "0157bb1bee9438e010c210710debacdba3277bfa34656ed42455ed84ba6f6507",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "db7588485479a6a153217bef682451ca426962fc0f8bdf07a26e642da72fa664",
+        "path": "data/variable-documentation/db7588485479a6a153217bef682451ca426962fc0f8bdf07a26e642da72fa664.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "1998/1999",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "deb5414c6092489e6952198bb90dd732406447797544f97714c88c99acecab6d",
+      "domain_id": "9b09da1bf5afd6817817219fb166b4b64c4faa7ce45fb526943f6d1352c0eaad",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "ce435ac72a632321e25409a07d8fd288b9df4c96e2c2405902e9887a9060f7b7",
+        "path": "data/variable-documentation/ce435ac72a632321e25409a07d8fd288b9df4c96e2c2405902e9887a9060f7b7.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "1999",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "93716a8cd99a6b7dcc2a8b974cce75596d8ec6fa1150bdd76eea147d1eaba6e4",
+      "domain_id": "0f5065033ebf9fc23679da4d7c9dd138d799e9c1c5cc57613eab47babb0c2796",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "f694f643a69bdcfc6338a6e6ba28e807fd27ad27d0303ba8baa9b37b5c813a0a",
+        "path": "data/variable-documentation/f694f643a69bdcfc6338a6e6ba28e807fd27ad27d0303ba8baa9b37b5c813a0a.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "1999 höstterminen",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "104da74a51e4176f61c464c2399305f1b84c57e41e2fc790756b2ba3e7f8481a",
+      "domain_id": "ebff61ca4db053a77ce43834f4f39577654af31bff8434a9cd8312182bcc02d2",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "59b98e203001f7a92c70311a2bd56cfc029c862725586d3793ecb5bc8530d7aa",
+        "path": "data/variable-documentation/59b98e203001f7a92c70311a2bd56cfc029c862725586d3793ecb5bc8530d7aa.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "1999 vårterminen",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "5c4f74d304bed87fffd4d01e59b081d86b1b77416148bd140c5d5d63ffef895b",
+      "domain_id": "ebff61ca4db053a77ce43834f4f39577654af31bff8434a9cd8312182bcc02d2",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "e56cd29e6d1e2dd96086f5ea445bc86b7cfad157ac11103ed22ea90b116fba53",
+        "path": "data/variable-documentation/e56cd29e6d1e2dd96086f5ea445bc86b7cfad157ac11103ed22ea90b116fba53.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "1999/2000",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "06b2301a8a5f32c43807ac9cbf67bb3380267650bb5c9f408dd38ad642f349fa",
+      "domain_id": "2b953f7e4d2a5e5637b5187063ad6a403b59f9ec91a74b80e8f9be630b67f254",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "d856d961d927f57f851e485e06650427b94f5e8e4d0ea20d14dc21a615cf5562",
+        "path": "data/variable-documentation/d856d961d927f57f851e485e06650427b94f5e8e4d0ea20d14dc21a615cf5562.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "2000",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "1441e820d19b76c619602b2267871cd0414e213374ba58fc2117be9b673b958f",
+      "domain_id": "5c969ae63854011d06400c4f12b465102c7055e7c6c6e9ec523735a3724a27c4",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "8d52fb1463ae459e373520fdc0bb4fcb5c96d081c75b8f34f50a9cf46be1a06d",
+        "path": "data/variable-documentation/8d52fb1463ae459e373520fdc0bb4fcb5c96d081c75b8f34f50a9cf46be1a06d.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "2000 höstterminen",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "9c28dfa2fd7a1f32f3b2f95135d1f277812131f38f9eef6593d247282aa8db65",
+      "domain_id": "0f5065033ebf9fc23679da4d7c9dd138d799e9c1c5cc57613eab47babb0c2796",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "ff478ca56615af1a60864d0a95f651c906032960e4ab83c6519ca59acf3ab2d8",
+        "path": "data/variable-documentation/ff478ca56615af1a60864d0a95f651c906032960e4ab83c6519ca59acf3ab2d8.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "2000 vårterminen",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "f55e544449314ceca8a7092d72264fa54c9054cce2e853f965cc183d7b6f7752",
+      "domain_id": "0f5065033ebf9fc23679da4d7c9dd138d799e9c1c5cc57613eab47babb0c2796",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "2f8199b8374982fc8ee269b4b6e82a0980da92f022b17496a65a62ce19f98a89",
+        "path": "data/variable-documentation/2f8199b8374982fc8ee269b4b6e82a0980da92f022b17496a65a62ce19f98a89.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "2000/2001",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "fd1d3d405b189ed2903aafd4b5edd710d1ba6ee2a7a74c47b28419ef2a2a9463",
+      "domain_id": "2b953f7e4d2a5e5637b5187063ad6a403b59f9ec91a74b80e8f9be630b67f254",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "92a5ba40ed89ebea59dbfe391fa231eee9f6da52b0f1cf6031859da0e8f33eb9",
+        "path": "data/variable-documentation/92a5ba40ed89ebea59dbfe391fa231eee9f6da52b0f1cf6031859da0e8f33eb9.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "2001",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "a668d1ae5a70db64088e248a0d492302eea4d2a16a37ee5f8324ed80f94ef6f3",
+      "domain_id": "3712dc7f1a119a475711ec6feaa20db249cc9578764de447229b763b4ba79e4c",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "2d82442c37609d029c8a8a24734290ccf4f15fa0b9d04acb0db06115eb453606",
+        "path": "data/variable-documentation/2d82442c37609d029c8a8a24734290ccf4f15fa0b9d04acb0db06115eb453606.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "2001 höstterminen",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "d94562654a2818091f8b859734aa7fff5a00c070126f222b16f74fea1c9a406d",
+      "domain_id": "5c969ae63854011d06400c4f12b465102c7055e7c6c6e9ec523735a3724a27c4",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "68f71b8cf75bb44cde8933384e8097d4b6f1488768cfa50e5ef77daa2c484c34",
+        "path": "data/variable-documentation/68f71b8cf75bb44cde8933384e8097d4b6f1488768cfa50e5ef77daa2c484c34.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "2001 vårterminen",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "ca0a901482978184879168635a4772c1362661493903007f994771bdec991b0d",
+      "domain_id": "5c969ae63854011d06400c4f12b465102c7055e7c6c6e9ec523735a3724a27c4",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "72df5bfa6e83d858520ae23394864802f8cb5e91e80d90a07be20643c0693c58",
+        "path": "data/variable-documentation/72df5bfa6e83d858520ae23394864802f8cb5e91e80d90a07be20643c0693c58.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
+    },
+    {
+      "register": "Komvux svenska för invandrare (sfi)",
+      "variant": "Kursdeltagare och resultat",
+      "column": "Skolkommun",
+      "variable": "Kommun",
+      "register_version": "2001/2002",
+      "source_task_id": "045573fd719f493502c461ce609f1152faa82be1c68dbb7fbc2439e08b0768f6",
+      "id": "092be107667e11fd2aefeb09cc64f1c84474a9b89cca3a4901261d331a029bba",
+      "domain_id": "09c01f17ce931ff99e81e683fea3796bd7389b49fbe635fdbdd853581b863622",
+      "status": "enumerated",
+      "source_updated": "2026-11-29",
+      "retrieved_at": "2026-12-01T23:21:37+00:00",
+      "definition_only_verified": false,
+      "orders": [
+        {
+          "databasvy": "sfi_kursdelt_ht",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3728,
+          "method": "exact"
+        },
+        {
+          "databasvy": "sfi_kursdelt_vt",
+          "variabel": "Skolkommun",
+          "ar_raw": "1997-2024",
+          "kallrad": 3746,
+          "method": "exact"
+        }
+      ],
+      "order_years_unknown": false,
+      "documentation": {
+        "id": "ce210186b123361b340d2db0c1f9404eacc0c249d5b86c0d38197d674d66c3e9",
+        "path": "data/variable-documentation/ce210186b123361b340d2db0c1f9404eacc0c249d5b86c0d38197d674d66c3e9.json"
+      },
+      "documentation_retrieved_at": "2026-12-01T23:21:37+00:00"
     },
     {
       "register": "Komvux svenska för invandrare (sfi)",
@@ -43301,16 +46505,16 @@
     }
   ],
   "coverage": {
-    "complete": false,
+    "complete": true,
     "collector_sha256": "18619d1609f3158080146fa6989e28fcf125d53038a5084f1debaefbb5891f27",
-    "passes": 7,
+    "passes": 8,
     "metadata_sha256": "f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be",
     "task_sha256": "9e5ad97a4b8e3543b5680c49d2aa6353a2a42121c28e9e6e45e906e824eaf869",
     "source_updated": "2026-11-29",
-    "retrieved_at": "2026-12-01T23:01:39+00:00",
+    "retrieved_at": "2026-12-01T23:21:37+00:00",
     "task_count": 18,
     "expected_bindings": 982,
-    "documented_bindings": 893,
+    "documented_bindings": 982,
     "errors": [],
     "stalled_passes": 0
   }
