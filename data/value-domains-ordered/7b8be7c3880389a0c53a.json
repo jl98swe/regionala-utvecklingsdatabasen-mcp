@@ -149594,11 +149594,11 @@
   "coverage": {
     "complete": false,
     "collector_sha256": "18619d1609f3158080146fa6989e28fcf125d53038a5084f1debaefbb5891f27",
-    "passes": 32,
+    "passes": 33,
     "metadata_sha256": "f3d3b2b7713121cf533e73621602f76f6c9b549aad9b044dd8bff05a414f68be",
     "task_sha256": "17217b69c283c411b6753476af7a8b9f98a3eda22d14af1789b6d31e955321b8",
     "source_updated": "2026-11-29",
-    "retrieved_at": "2026-12-02T00:13:39+00:00",
+    "retrieved_at": "2026-12-02T00:20:27+00:00",
     "task_count": 335,
     "expected_bindings": 4897,
     "documented_bindings": 4897,
@@ -149615,6 +149615,6 @@
       "AstSNI2002 2003: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []",
       "AstSNI2002 2002: tidigare verifierat exporthinder: Exportens värdemängdsnivå matchar inte vald nivå: []"
     ],
-    "stalled_passes": 1
+    "stalled_passes": 2
   }
 }
