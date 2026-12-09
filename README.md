@@ -187,7 +187,7 @@ Mallarna bevarar namnen, använder `uppkoppling_db()` och `hamta_korrekt_vynamn(
 
 Kopplingsmallen kräver en rad per person i varje uttag. Identiska dubblettrader får tas bort uttryckligen; andra dubbletter stoppar körningen. Händelseregister behöver en motiverad aggregering innan koppling. Ingen godtycklig ”första rad” väljs.
 
-**Anpassade mallar är metadata- och syntaxkontrollerade genom tester, men har inte provkörts i MONA.** mikrodataR 0.1.0:s funktionsförteckning och tidigare användningsmönster finns i metodunderlaget; tillhandahållna Rd-filer beskriver argumenten men ingen MONA-miljö finns här. Kontrollera därför aktuell paketversion/signatur vid första körning. HREG- och migrationsmallarna kan inte få bekräftad årstillgänglighet från den här metadatafilen.
+**Anpassade mallar är metadata- och syntaxkontrollerade genom tester, men har inte provkörts i MONA.** Projektstödet beskriver mikrodataR 0.1.5 utifrån paketindexet och tillhandahållna Rd-filer. Kontrollera installerad version med `packageVersion("mikrodataR")` och funktionsargument med `args()` vid avvikelse. HREG- och migrationsmallarna kan inte få bekräftad årstillgänglighet från den här metadatafilen.
 
 ## Uppdatera metadata
 
@@ -215,7 +215,7 @@ Användning av servern är gratis. Kostnader och tillgång till ChatGPT, Claude 
 
 * Tillhandahållen metadataexport: styrande för namn och tillgänglighet.
 * `Analys_examinerade_LTU_v17.R` och `Analys_invandring_Nederlanderna_Norrbotten_v7.R`: metodstöd; personliga författaruppgifter, sökvägar och beroenden återpubliceras inte.
-* `mikrodataR_description.txt` och tillhandahållna Rd-filer: dokumenterade signaturer, inte verifiering av installerat paket.
+* Paketindex och Rd-filer för mikrodataR 0.1.5, daterade 9 december 2026.
 * [MCP TypeScript SDK](https://ts.sdk.modelcontextprotocol.io/server)
 * [Cloudflare Workers-gränser](https://developers.cloudflare.com/workers/platform/limits/)
 * [Cloudflare remote MCP](https://developers.cloudflare.com/agents/model-context-protocol/guides/remote-mcp-server/)
@@ -224,9 +224,13 @@ Användning av servern är gratis. Kostnader och tillgång till ChatGPT, Claude 
 
 DeSO-skriptet och de två uttryckligen undantagna kodrepositorierna används inte. Servern beskriver denna beställning, inte alla SCB:s register. MIT-licens för projektets kod; metadata publiceras med beställarens uttryckliga tillstånd. Ingen SCB-anslutning eller officiell SCB-produkt görs gällande.
 
-## Projektstöd och mallversion 1.1
+## Projektstöd och mikrodataR
 
-Anropa `hamta_kodmall` med `mall: "projektstod"` för källprioritering, MONA-regler och de dokumenterade mikrodataR-signaturerna. Samma projektstöd ingår vid listning av register och kodmallar och när kod lämnas. Projektstödet använder de fyra ursprungliga verktygen. Version 0.4.0 kompletterar dem med tre verktyg för nyckelregistret. Klientens systeminstruktioner uppmanar den att läsa stödet innan kod skapas eller ändras.
+Anropa `hamta_kodmall` med `mall: "projektstod"` för källprioritering, MONA-regler och de dokumenterade mikrodataR-signaturerna. Samma projektstöd ingår vid listning av register och kodmallar och när kod lämnas.
+
+Funktionsreferensen omfattar de 19 posterna i paketindexet för **mikrodataR 0.1.5**. `hamta_variabler()` använder `valda_vyer` och kan ta flera vyer och år. `hamta_vylista()` har argumentet `uppdatera` för vyer som tillkommit under sessionen. `hamta_kommunkoder()` hämtar alla kommunkoder när `kod` utelämnas. Paketindexet beskriver även `.md5`, vars anropssignatur saknas i underlaget.
+
+Klientens systeminstruktioner uppmanar den att läsa stödet innan R-kod skapas eller ändras.
 
 Mallarna i `templates/*_v1.3.R` har tydliga avsnitt, `%>%` och stöd för skriptens beskrivning, skapare, version och datum. Tidigare versioner ligger oförändrade i `templates/archive/`. Om skaparen inte är känd används en tydlig platshållare. Genererad kod levereras i sin helhet och föreslår ett versionsmärkt filnamn. Vid ändring av användarens skript ska dess senaste version och skapare bevaras i stället för mallens uppgifter.
 

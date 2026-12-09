@@ -1,8 +1,9 @@
 import {registerKnowledge,timeMethods} from './knowledge.js';
 import api from '../data/mikrodataR-api.json' with {type:'json'};
+export const mikrodataRVersion = '0.1.5';
 export const projectSupport = {
- version:'1.4',
- source_priority:['Beställningens aktuella metadata: exakta vyer, variabler och variabelns egna år/månader.','Tillhandahållen mikrodataR-dokumentation: funktioner och argument.','SCB Mikrometadata: definitioner och innehåll.','Befintliga MONA-skript: struktur, metod och tidigare beslut.','Tidigare chattar/minne: endast bakgrund.'],
+ version:'1.5',
+ source_priority:['Beställningens aktuella metadata: exakta vyer, variabler och variabelns egna år/månader.','Tillhandahållen dokumentation för mikrodataR 0.1.5: funktioner och argument.','SCB Mikrometadata: definitioner och innehåll.','Befintliga MONA-skript: struktur, metod och tidigare beslut.','Tidigare chattar/minne: endast bakgrund.'],
  definitions_url:'https://mikrometadata.scb.se/',
  usage_scope:'Använd denna MCP före förslag på R-kod för MONA och Regionala utvecklingsdatabasen, även korta kontrollskript, felsökning, basprel/BAS preliminär månadsstatistik och frågor om hur månader skrivs ut. Användaren behöver inte nämna MCP. Begäran att inte spara något gäller filskrivning och export; metadata ska fortfarande kontrolleras.',
  troubleshooting:{
@@ -79,8 +80,9 @@ export const projectSupport = {
   'Följ script_style och small_counts i projektstödet: utförligt intro, tydliga avsnitt, %>% som pipe och under_5 som standard utan att blockera generering.',
   'Redovisa antaganden, möjliga motargument, okända definitioner och kontrollbehov. Skilj metadata-/syntaxkontroll från faktisk MONA-körning. Servern kan aldrig ansluta till MONA eller köra R/SQL.'
  ],
+ mikrodataR_version:mikrodataRVersion,
  mikrodataR:api,
- documentation_caveats:['Rd beskriver inte alla returformat eller månads-/NULL-beteenden. Anta inte dessa utan kontroll i MONA.','fjoin_klartext har ett argumentlöst exempel som avviker från usage med tab. Följ usage och kontrollera installerad version. Kodlistors betydelse måste verifieras.'],
+ documentation_caveats:['Rd beskriver inte alla returformat eller månads-/NULL-beteenden. Anta inte dessa utan kontroll i MONA.','fjoin_klartext kräver tab. Kontrollera kodlistors betydelse inför koppling. Signaturer med platshållare beskriver paketets standardvärden. Utelämna argumentet för att använda standardvärdet.'],
  template_version:'1.3',mona_execution:'not_run'
 };
 export const serverInstructions = projectSupport.analysis_rules.join(' ')+' '+projectSupport.small_counts.user_notice+' '+projectSupport.script_style.rules.join(' ')+' '+projectSupport.small_counts.rules.join(' ')+' '+projectSupport.usage_scope+' Använd projektstödet i hamta_kodmall(mall="projektstod") innan R-kod skapas eller ändras. '+projectSupport.rules.join(' ')+ ' Källprioritering: metadata, mikrodataR-dokumentation, https://mikrometadata.scb.se/, befintliga skript, tidigare chattar. Ange metadata_sha256 med kod. Alla användare delar samma metadata; användarens privata filer ändrar inte servern.';

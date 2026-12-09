@@ -1,36 +1,12 @@
 [
   {
-    "name": "uppkoppling_db",
-    "usage": "uppkoppling_db(\n  projektnr = NA,\n  driver = \"ODBC Driver 17 for SQL Server\",\n  server = \"MONASQL\",\n  trust_conn = \"yes\",\n  big_int = \"numeric\",\n  encoding = \"UTF-8\"\n)",
-    "source": "uppkoppling_db.Rd",
-    "verification": "supplied_Rd_not_installed_package",
-    "notes": "Kontrollera installerad signatur vid avvikelse; anta inte nya argument.",
-    "description": "Funktion för att koppla upp mot en databas i SQL med R",
-    "arguments": {
-      "projektnr": "= det projektnr som ska kopplas mot. Om NA blir det det projektnr som är i Sys.getenv",
-      "driver": "= vilken drivrutin",
-      "server": "= specificera server.",
-      "trust_conn": "= trusted connection. Default yes",
-      "big_int": "= ... default numeric",
-      "encoding": "= vilken encoding ska vara. Default är UTF-8"
-    }
-  },
-  {
-    "name": "fjoin_klartext",
-    "usage": "fjoin_klartext(\n  tab,\n  enbart_namn = FALSE,\n  urval_cols = NULL,\n  path = \"<paketets standardmapp; kontrollera installerad version>\",\n  shiftlagesokanslig = TRUE,\n  trimma_data = TRUE,\n  trunc_for_langa_kolumnnamn = FALSE\n)",
-    "source": "fjoin_klartext.Rd",
-    "verification": "supplied_Rd_not_installed_package",
-    "notes": "Kontrollera installerad signatur vid avvikelse; anta inte nya argument.",
-    "description": "Bygger på att det finns en mapp med excelfiler med klartext som hämtas via metadata. Behöver inte justeras i inputs",
-    "arguments": {
-      "tab": "kontroll som tar bort grupperade dataframes",
-      "enbart_namn": "default FALSE",
-      "urval_cols": "default NULL",
-      "path": "= sökväg till nyckelmapp",
-      "shiftlagesokanslig": "= TRUE default",
-      "trimma_data": "= TRUE på default",
-      "trunc_for_langa_kolumnnamn": "= FALSE på default"
-    }
+    "name": ".md5",
+    "usage": null,
+    "source": "dot-md5.Rd",
+    "verification": "supplied_package_index_only",
+    "notes": "Endast paketindexet beskriver funktionen. Signatur och argument saknas i underlaget. Kontrollera installerad hjälp före användning.",
+    "description": "Funktion för att publicera en fil man är klar med. Den skapar automatiskt en backup i den output_root som skickas in. Används för att spara produktionsskript samtidigt som man får en backup, och slippa klicka.",
+    "arguments": {}
   },
   {
     "name": "alla_ar",
@@ -44,59 +20,42 @@
     }
   },
   {
-    "name": "hamta_vylista",
-    "usage": "hamta_vylista(projektnr = NA)",
-    "source": "hamta_vylista.Rd",
+    "name": "fjoin_klartext",
+    "usage": "fjoin_klartext(\n  tab,\n  enbart_namn = FALSE,\n  urval_cols = NULL,\n  path = \"<paketets standardmapp; utelämna argumentet>\",\n  shiftlagesokanslig = TRUE,\n  trimma_data = TRUE,\n  trunc_for_langa_kolumnnamn = FALSE\n)",
+    "source": "fjoin_klartext.Rd",
     "verification": "supplied_Rd_not_installed_package",
-    "notes": "Dokumentationen anger inte returformat. Kontrollera class(), str() och vid behov names() i MONA före filtrering/indexering. Gissa inte kolumnnamn och använd inte unlist() som generell rättning.",
-    "description": "Funktionsskript för att hämta de vyer som finns registrerat i projektnumret.",
+    "notes": "Sökvägen visas som platshållare i den publika referensen. Utelämna path för att använda paketets standardmapp. Kontrollera att kopplingen bevarar avsedd analysenhet och ursprungliga nycklar.",
+    "description": "Bygger på att det finns en mapp med excelfiler med klartext som hämtas via metadata. Behöver inte justeras i inputs",
     "arguments": {
-      "projektnr": "behöver inte fyllas i då den hämtar aktivt projektID via Sys"
+      "tab": "kontroll som tar bort grupperade dataframes",
+      "enbart_namn": "default FALSE",
+      "urval_cols": "default NULL",
+      "path": "= sökväg till nyckelmapp",
+      "shiftlagesokanslig": "= TRUE default",
+      "trimma_data": "= TRUE på default",
+      "trunc_for_langa_kolumnnamn": "= FALSE på default"
     }
   },
   {
-    "name": "senaste_ar",
-    "usage": "senaste_ar(vy = NULL)",
-    "source": "senaste_ar.Rd",
+    "name": "forsta_ar",
+    "usage": "forsta_ar(vy = NULL)",
+    "source": "forsta_ar.Rd",
     "verification": "supplied_Rd_not_installed_package",
     "notes": "Dokumentationen anger inte returformat. Kontrollera class(), str() och vid behov names() i MONA före filtrering/indexering. Gissa inte kolumnnamn och använd inte unlist() som generell rättning.",
-    "description": "Funktion för att hämta senaste året i en viss databasvy",
+    "description": "Funktion för att hämta första året i en viss databasvy",
     "arguments": {
-      "vy": "välj vilken vy som du ska hämta senaste året för. Default NULL men en vy måste väljas"
-    }
-  },
-  {
-    "name": "sok_klartext",
-    "usage": "sok_klartext(var)",
-    "source": "sok_klartext.Rd",
-    "verification": "supplied_Rd_not_installed_package",
-    "notes": "Kontrollera installerad signatur vid avvikelse; anta inte nya argument.",
-    "description": "Funktion för att söka efter klartext på en variabel",
-    "arguments": {
-      "var": "välj vilken variabel du vill söka klartext info om"
-    }
-  },
-  {
-    "name": "hamta_variabler",
-    "usage": "hamta_variabler(databasvy, years = NULL)",
-    "source": "hamta_variabler.Rd",
-    "verification": "supplied_Rd_not_installed_package",
-    "notes": "Dokumentationen anger inte returformat. Kontrollera class(), str() och vid behov names() i MONA före filtrering/indexering. Gissa inte kolumnnamn och använd inte unlist() som generell rättning.",
-    "description": "Funktion för att hämta vilka variabler som finns i de olika vyerna",
-    "arguments": {
-      "databasvy": "= vilken vy som ska hämtas från",
-      "years": "= vilket år som ska hämtas. Default är NULL, då hämtas alla år"
+      "vy": "välj vilken vy som du ska hämta första året för. Default NULL men en vy måste väljas"
     }
   },
   {
     "name": "hamta_kommunkoder",
-    "usage": "hamta_kommunkoder(kod)",
+    "usage": "hamta_kommunkoder(kod = NULL)",
     "source": "hamta_kommunkoder.Rd",
     "verification": "supplied_Rd_not_installed_package",
     "notes": "Kontrollera installerad signatur vid avvikelse; anta inte nya argument.",
     "description": "Funktion för att hämta kommunkoder för en länskod",
     "arguments": {
-      "kod": "regionkod som ska skikcas"
+      "kod": "regionkod som ska skickas. Om blank hämtas alla kommunkoder"
     }
   },
   {
@@ -112,25 +71,158 @@
     }
   },
   {
+    "name": "hamta_regionkoder",
+    "usage": "hamta_regionkoder()",
+    "source": "hamta_regionkoder.Rd",
+    "verification": "supplied_Rd_not_installed_package",
+    "notes": "Kontrollera installerad signatur vid avvikelse; anta inte nya argument.",
+    "description": "Funktion för att hämta alla regionkoder",
+    "arguments": {}
+  },
+  {
+    "name": "hamta_variabler",
+    "usage": "hamta_variabler(valda_vyer, years = NULL)",
+    "source": "hamta_variabler.Rd",
+    "verification": "supplied_Rd_not_installed_package",
+    "notes": "Dokumentationen anger inte returformat. Kontrollera class(), str() och vid behov names() i MONA före filtrering/indexering. Gissa inte kolumnnamn och använd inte unlist() som generell rättning.",
+    "description": "Funktion för att hämta vilka variabler som finns i de olika vyerna",
+    "arguments": {
+      "valda_vyer": "= vilka vyer som ska hämtas från. För flera databasvyer använd c()",
+      "years": "= vilket år som ska hämtas. Default är NULL, då hämtas alla år. För flera år använd c() eller :"
+    }
+  },
+  {
+    "name": "hamta_vylista",
+    "usage": "hamta_vylista(projektnr = NA, uppdatera = FALSE)",
+    "source": "hamta_vylista.Rd",
+    "verification": "supplied_Rd_not_installed_package",
+    "notes": "Dokumentationen anger inte returformat. Kontrollera class(), str() och vid behov names() i MONA före filtrering/indexering. Gissa inte kolumnnamn och använd inte unlist() som generell rättning.",
+    "description": "Funktionsskript för att hämta de vyer som finns registrerat i projektnumret.",
+    "arguments": {
+      "projektnr": "behöver inte fyllas i då den hämtar aktivt projektID via Sys.getenv()",
+      "uppdatera": "default är FALSE. Används om nya vyer har kommit till under sessionen, vilket det normalt sett inte gör"
+    }
+  },
+  {
+    "name": "las_nyckel",
+    "usage": "las_nyckel(var)",
+    "source": "las_nyckel.Rd",
+    "verification": "supplied_Rd_not_installed_package",
+    "notes": "Kontrollera installerad signatur vid avvikelse; anta inte nya argument.",
+    "description": "Funktion för att läsa in en nyckel från excel som kan kopplas på manuellt",
+    "arguments": {
+      "var": "välj vilken variabel du vill läsa in en nyckel om"
+    }
+  },
+  {
+    "name": "lista_egna_tabeller_och_vyer",
+    "usage": "lista_egna_tabeller_och_vyer(projektnummer = NA)",
+    "source": "lista_egna_tabeller_och_vyer.Rd",
+    "verification": "supplied_Rd_not_installed_package",
+    "notes": "Kontrollera returformatet i MONA innan resultatet används för filtrering eller indexering.",
+    "description": "Funktioner för att lista de egenskapade tabellerna och vyerna i ett projekt",
+    "arguments": {
+      "projektnummer": "= vilket projektnummer som används. Om inget värde ges sätts det till aktivt projektnummer"
+    }
+  },
+  {
+    "name": "senaste_ar",
+    "usage": "senaste_ar(vy = NULL)",
+    "source": "senaste_ar.Rd",
+    "verification": "supplied_Rd_not_installed_package",
+    "notes": "Dokumentationen anger inte returformat. Kontrollera class(), str() och vid behov names() i MONA före filtrering/indexering. Gissa inte kolumnnamn och använd inte unlist() som generell rättning.",
+    "description": "Funktion för att hämta senaste året i en viss databasvy",
+    "arguments": {
+      "vy": "välj vilken vy som du ska hämta senaste året för. Default NULL men en vy måste väljas"
+    }
+  },
+  {
+    "name": "skapa_aldersgrupper",
+    "usage": "skapa_aldersgrupper(alder, aldergrupp_vekt, konv_fran_txt = TRUE)",
+    "source": "skapa_aldersgrupper.Rd",
+    "verification": "supplied_Rd_not_installed_package",
+    "notes": "Använd den dokumenterade pipe-formen. Kontrollera klassgränser och hantering av bortfall före aggregering.",
+    "description": "Funktion för att skapa åldersgrupper direkt i en datafil",
+    "arguments": {
+      "alder": "= åldersvariabeln i datasetet",
+      "aldergrupp_vekt": "= vilka åldersgrupper ska skapas. sätts som övre gränser. Ex 19 skapar 0-18 år.",
+      "konv_fran_txt": "= TRUE default"
+    }
+  },
+  {
+    "name": "sok_klartext",
+    "usage": "sok_klartext(var)",
+    "source": "sok_klartext.Rd",
+    "verification": "supplied_Rd_not_installed_package",
+    "notes": "Kontrollera installerad signatur vid avvikelse; anta inte nya argument.",
+    "description": "Funktion för att söka efter klartext på en variabel",
+    "arguments": {
+      "var": "välj vilken variabel du vill söka klartext info om"
+    }
+  },
+  {
     "name": "sok_variabler",
     "usage": "sok_variabler(var)",
     "source": "sok_variabler.Rd",
     "verification": "supplied_Rd_not_installed_package",
     "notes": "Kontrollera installerad signatur vid avvikelse; anta inte nya argument.",
-    "description": "Funktion för att söka vilka vyer variabler finns i",
+    "description": "Funktion för att söka vilka vyer variabler finns i. Funktionen är inte case sensitive men kräver att rätt namn skickas.",
     "arguments": {
       "var": "är variabelnamn man ska söka efter"
     }
   },
   {
-    "name": "forsta_ar",
-    "usage": "forsta_ar(vy = NULL)",
-    "source": "forsta_ar.Rd",
+    "name": "spara_som_csv_i_zip",
+    "usage": "spara_som_csv_i_zip(\n  df_list,\n  utmapp,\n  zipfilnamn = NA,\n  pre_namn_csv_fil_utan_namn = \"df_\",\n  max_mb = 5,\n  sakerhetsmarginal = 0.05\n)",
+    "source": "spara_som_csv_i_zip.Rd",
     "verification": "supplied_Rd_not_installed_package",
-    "notes": "Dokumentationen anger inte returformat. Kontrollera class(), str() och vid behov names() i MONA före filtrering/indexering. Gissa inte kolumnnamn och använd inte unlist() som generell rättning.",
-    "description": "Funktion för att hämta första året i en viss databasvy",
+    "notes": "Använd en lista med dataframes enligt hjälpens rekommendation. Funktionen delar upp arkivet när den uppskattade storleken överskrider max_mb. Exportera endast granskade resultat när en export har begärts.",
+    "description": "Sparar en eller flera dataframes som CSV i ett eller flera ZIP-arkiv. Standardvärdet för max_mb är 5. Ange Inf för att stänga av automatisk uppdelning.",
     "arguments": {
-      "vy": "välj vilken vy som du ska hämta första året för. Default NULL men en vy måste väljas"
+      "df_list": "En lista med flera dataframes eller en dataframe. Måste anges.",
+      "utmapp": "Sökväg till mappen där zip-filen ska sparas. Måste anges.",
+      "zipfilnamn": "NA default. Namn på zipfilen.",
+      "pre_namn_csv_fil_utan_namn": "Prefix för dataframes utan namn.",
+      "max_mb": "Maximal storlek per zip-fil. Ange Inf för att stänga av uppdelning. Standardvärde är 5 Mb. T.ex. 5 för 5 MB eller 3.5 för 3.5 Mb",
+      "sakerhetsmarginal": "Säkerhetsmarginal i procent av maxstorleken. T.ex. 0.05 för 5 procent säkerhetsmarginal."
+    }
+  },
+  {
+    "name": "trimma_data",
+    "usage": "trimma_data(df)",
+    "source": "trimma_data.Rd",
+    "verification": "supplied_Rd_not_installed_package",
+    "notes": "Funktionen bearbetar alla textkolumner. Kontrollera att trimning är avsedd även för eventuella identifierare och kopplingsnycklar i datan.",
+    "description": "Tar bort blanksteg i början och slutet av alla textkolumner (med datatypen character) i en dataframe. Används främst på data som hämtats från databasen, där textvariabler ibland har utfyllnadsblanksteg (t.ex. kolumner av typen char i SQL Server). Övriga kolumner lämnas oförändrade. Skriver också ut hur lång tid trimningen tog.",
+    "arguments": {
+      "df": "en dataframe (data.frame eller tibble) som ska trimmas"
+    }
+  },
+  {
+    "name": "uppdatera_version",
+    "usage": "uppdatera_version(tvinga_uppdatering = FALSE)",
+    "source": "uppdatera_version.Rd",
+    "verification": "supplied_Rd_not_installed_package",
+    "notes": "Använd packageVersion(\"mikrodataR\") för att kontrollera versionen. Anropa uppdateringsfunktionen när paketet ska uppdateras.",
+    "description": "Funktion för att uppdatera till senaste versionen av mikrodataR om det finns en senare version än den som är installerad redan",
+    "arguments": {
+      "tvinga_uppdatering": "= FALSE default. Om man vill installera om paketet trots att tillgänglig version inte är nyare än den installerade"
+    }
+  },
+  {
+    "name": "uppkoppling_db",
+    "usage": "uppkoppling_db(\n  projektnr = NA,\n  driver = \"ODBC Driver 18 for SQL Server\",\n  server = \"<paketets standardserver; utelämna argumentet>\",\n  trust_conn = \"yes\",\n  big_int = \"numeric\",\n  encoding = \"UTF-8\"\n)",
+    "source": "uppkoppling_db.Rd",
+    "verification": "supplied_Rd_not_installed_package",
+    "notes": "Den interna standardservern visas som platshållare i den publika referensen. Använd uppkoppling_db() med paketets standardinställningar om ingen anpassning behövs.",
+    "description": "Funktion för att koppla upp mot en databas i SQL med R",
+    "arguments": {
+      "projektnr": "= det projektnr som ska kopplas mot. Om NA blir det det projektnr som är i Sys.getenv",
+      "driver": "= vilken drivrutin",
+      "server": "= specificera server.",
+      "trust_conn": "= trusted connection. Default yes",
+      "big_int": "= ... default numeric",
+      "encoding": "= vilken encoding ska vara. Default är UTF-8"
     }
   }
 ]
