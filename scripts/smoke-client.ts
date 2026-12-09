@@ -10,7 +10,9 @@ try{
  for(const name of ['sok_variabler','hamta_kodmall'])assert.match(tools.tools.find(t=>t.name===name)!.description!,/inget ska sparas/);
  const support=await c.callTool({name:'hamta_kodmall',arguments:{mall:'projektstod'}});
  assert.notEqual(support.isError,true);
- assert.equal((support.structuredContent as {project_support:{version:string}}).project_support.version,'1.4');
+ const projectSupport=(support.structuredContent as {project_support:{version:string;mikrodataR_version:string}}).project_support;
+ assert.equal(projectSupport.version,'1.5');
+ assert.equal(projectSupport.mikrodataR_version,'0.1.5');
  console.log(JSON.stringify({tool:'hamta_kodmall',case:'updated_project_support',status:'PASS'}));
  for(const [name,args] of [
   ['sok_variabler',{sokterm:'personnummer',databasvy:'rtb'}],
@@ -38,9 +40,10 @@ try{
  }
  const ordered=await c.callTool({name:'sok_vardemangder',arguments:{databasvy:'fodelseuppg',kolumn:'FodelseLan',registerversion:'2024-12-31'}});
  assert.notEqual(ordered.isError,true,JSON.stringify(ordered));
- const os=ordered.structuredContent as {total:number;results:{id:string}[]};
- assert.equal(os.total,1,JSON.stringify(ordered));
- const ov=await c.callTool({name:'hamta_vardemangd',arguments:{kopplings_id:os.results[0]!.id,limit:100}});
+ const os=ordered.structuredContent as {results:{id:string;column:string;orders:{databasvy:string;method:string}[]}[]};
+ const exactBirthColumn=os.results.filter(result=>result.column==='FodelseLan'&&result.orders.some(order=>order.databasvy==='fodelseuppg'&&order.method==='exact'));
+ assert.equal(exactBirthColumn.length,1,JSON.stringify(os.results));
+ const ov=await c.callTool({name:'hamta_vardemangd',arguments:{kopplings_id:exactBirthColumn[0]!.id,limit:100}});
  assert.notEqual(ov.isError,true,JSON.stringify(ov));
  const od=ov.structuredContent as {total:number;results:{code:string;label:string}[];binding:{orders:{databasvy:string}[]}};
  assert.ok(od.total>0);assert.ok(od.results.every(v=>typeof v.code==='string'));

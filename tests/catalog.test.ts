@@ -1,3 +1,4 @@
+import {projectSupport} from '../src/guidance.js';
 import {test} from 'node:test';import assert from 'node:assert/strict';
 import {metadata,parsePeriod,check,search,structure} from '../src/catalog.js';
 import {codeTemplate} from '../src/code.js';
@@ -73,10 +74,19 @@ test('LTU first-year view uses the chosen cohort year as in the source method',(
 
 test('project support exposes supplied APIs, source priority and editing rules',()=>{
  const r=codeTemplate('projektstod');
- const p=r.project_support as {source_priority:string[];rules:string[];mikrodataR:{name:string;usage:string}[]};
+ const p=r.project_support as typeof projectSupport;
  assert.equal(p.source_priority.length,5);
- assert.ok(p.mikrodataR.some(f=>f.name==='hamta_korrekt_vynamn'&&f.usage.includes('valt_ar, databasvy')));
- for(const name of ['uppkoppling_db','alla_ar','forsta_ar','senaste_ar','hamta_vylista','hamta_variabler','sok_variabler','fjoin_klartext'])assert.ok(p.mikrodataR.some(f=>f.name===name));
+ assert.equal(p.mikrodataR_version,'0.1.5');
+ assert.equal(p.mikrodataR.length,19);
+ const functions=new Map(p.mikrodataR.map(f=>[f.name,f]));
+ assert.equal(functions.get('hamta_korrekt_vynamn')?.usage,'hamta_korrekt_vynamn(valt_ar, databasvy)');
+ assert.equal(functions.get('hamta_variabler')?.usage,'hamta_variabler(valda_vyer, years = NULL)');
+ assert.equal(functions.get('hamta_vylista')?.usage,'hamta_vylista(projektnr = NA, uppdatera = FALSE)');
+ assert.equal(functions.get('hamta_kommunkoder')?.usage,'hamta_kommunkoder(kod = NULL)');
+ assert.match(functions.get('uppkoppling_db')?.usage ?? '',/ODBC Driver 18/);
+ assert.equal(functions.get('.md5')?.usage,null);
+ assert.equal(functions.get('.md5')?.verification,'supplied_package_index_only');
+ assert.ok([...functions.keys()].every(name=>!/lookup/i.test(name)));
  assert.ok(p.rules.some(s=>s.includes('iconv')));assert.ok(p.rules.some(s=>s.includes('hela skriptet')));
  assert.ok(p.rules.some(s=>s.includes('examen')));
  assert.ok('project_support' in structure());
