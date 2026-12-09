@@ -40,9 +40,10 @@ try{
  }
  const ordered=await c.callTool({name:'sok_vardemangder',arguments:{databasvy:'fodelseuppg',kolumn:'FodelseLan',registerversion:'2024-12-31'}});
  assert.notEqual(ordered.isError,true,JSON.stringify(ordered));
- const os=ordered.structuredContent as {total:number;results:{id:string}[]};
- assert.equal(os.total,1,JSON.stringify(ordered));
- const ov=await c.callTool({name:'hamta_vardemangd',arguments:{kopplings_id:os.results[0]!.id,limit:100}});
+ const os=ordered.structuredContent as {results:{id:string;column:string;orders:{databasvy:string;method:string}[]}[]};
+ const exactBirthColumn=os.results.filter(result=>result.column==='FodelseLan'&&result.orders.some(order=>order.databasvy==='fodelseuppg'&&order.method==='exact'));
+ assert.equal(exactBirthColumn.length,1,JSON.stringify(os.results));
+ const ov=await c.callTool({name:'hamta_vardemangd',arguments:{kopplings_id:exactBirthColumn[0]!.id,limit:100}});
  assert.notEqual(ov.isError,true,JSON.stringify(ov));
  const od=ov.structuredContent as {total:number;results:{code:string;label:string}[];binding:{orders:{databasvy:string}[]}};
  assert.ok(od.total>0);assert.ok(od.results.every(v=>typeof v.code==='string'));
