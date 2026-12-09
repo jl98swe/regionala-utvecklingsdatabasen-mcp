@@ -228,7 +228,9 @@ DeSO-skriptet och de två uttryckligen undantagna kodrepositorierna används int
 
 Anropa `hamta_kodmall` med `mall: "projektstod"` för källprioritering, MONA-regler och de dokumenterade mikrodataR-signaturerna. Samma projektstöd ingår vid listning av register och kodmallar och när kod lämnas.
 
-Funktionsreferensen omfattar de 19 posterna i paketindexet för **mikrodataR 0.1.5**. `hamta_variabler()` använder `valda_vyer` och kan ta flera vyer och år. `hamta_vylista()` har argumentet `uppdatera` för vyer som tillkommit under sessionen. `hamta_kommunkoder()` hämtar alla kommunkoder när `kod` utelämnas. Paketindexet beskriver även `.md5`, vars anropssignatur saknas i underlaget.
+Funktionsreferensen omfattar de 19 posterna i paketindexet för **mikrodataR 0.1.5**. `hamta_variabler()` använder `valda_vyer` och kan ta flera vyer och år. `hamta_vylista()` har argumentet `uppdatera` för vyer som tillkommit under sessionen. `hamta_kommunkoder()` hämtar alla kommunkoder när `kod` utelämnas. Paketet kräver R 4.1.0 eller senare och använder UTF-8.
+
+Hjälpsidans avsnitt Usage visar `.md5(path)`. Argumentlistan beskriver filpublicering och exemplet anropar `publicera_file()`. Kontrollera funktionerna i det installerade paketet före användning.
 
 Klientens systeminstruktioner uppmanar den att läsa stödet innan R-kod skapas eller ändras.
 

@@ -81,6 +81,14 @@ export const projectSupport = {
   'Redovisa antaganden, möjliga motargument, okända definitioner och kontrollbehov. Skilj metadata-/syntaxkontroll från faktisk MONA-körning. Servern kan aldrig ansluta till MONA eller köra R/SQL.'
  ],
  mikrodataR_version:mikrodataRVersion,
+ mikrodataR_package:{
+  description:'Samlar R-funktioner för arbete i SCB:s mikrodatabaser.',
+  depends:'R (>= 4.1.0)',
+  encoding:'UTF-8',
+  license:'MIT + file LICENSE',
+  needs_compilation:false,
+  source:'Paketbeskrivningen för mikrodataR 0.1.5'
+ },
  mikrodataR:api,
  documentation_caveats:['Rd beskriver inte alla returformat eller månads-/NULL-beteenden. Anta inte dessa utan kontroll i MONA.','fjoin_klartext kräver tab. Kontrollera kodlistors betydelse inför koppling. Signaturer med platshållare beskriver paketets standardvärden. Utelämna argumentet för att använda standardvärdet.'],
  template_version:'1.3',mona_execution:'not_run'

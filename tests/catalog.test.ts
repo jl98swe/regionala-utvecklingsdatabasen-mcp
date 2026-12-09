@@ -84,8 +84,12 @@ test('project support exposes supplied APIs, source priority and editing rules',
  assert.equal(functions.get('hamta_vylista')?.usage,'hamta_vylista(projektnr = NA, uppdatera = FALSE)');
  assert.equal(functions.get('hamta_kommunkoder')?.usage,'hamta_kommunkoder(kod = NULL)');
  assert.match(functions.get('uppkoppling_db')?.usage ?? '',/ODBC Driver 18/);
- assert.equal(functions.get('.md5')?.usage,null);
- assert.equal(functions.get('.md5')?.verification,'supplied_package_index_only');
+ assert.equal(p.mikrodataR_package.depends,'R (>= 4.1.0)');
+ assert.equal(p.mikrodataR_package.encoding,'UTF-8');
+ assert.equal(functions.get('.md5')?.usage,'.md5(path)');
+ assert.equal(functions.get('.md5')?.verification,'supplied_help_conflicts_not_installed_package');
+ assert.deepEqual(functions.get('.md5')?.arguments,{});
+ assert.match(functions.get('.md5')?.notes ?? '',/publicera_file\(\)/);
  assert.ok([...functions.keys()].every(name=>!/lookup/i.test(name)));
  assert.ok(p.rules.some(s=>s.includes('iconv')));assert.ok(p.rules.some(s=>s.includes('hela skriptet')));
  assert.ok(p.rules.some(s=>s.includes('examen')));
