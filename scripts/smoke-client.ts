@@ -10,7 +10,9 @@ try{
  for(const name of ['sok_variabler','hamta_kodmall'])assert.match(tools.tools.find(t=>t.name===name)!.description!,/inget ska sparas/);
  const support=await c.callTool({name:'hamta_kodmall',arguments:{mall:'projektstod'}});
  assert.notEqual(support.isError,true);
- assert.equal((support.structuredContent as {project_support:{version:string}}).project_support.version,'1.4');
+ const projectSupport=(support.structuredContent as {project_support:{version:string;mikrodataR_version:string}}).project_support;
+ assert.equal(projectSupport.version,'1.5');
+ assert.equal(projectSupport.mikrodataR_version,'0.1.5');
  console.log(JSON.stringify({tool:'hamta_kodmall',case:'updated_project_support',status:'PASS'}));
  for(const [name,args] of [
   ['sok_variabler',{sokterm:'personnummer',databasvy:'rtb'}],
