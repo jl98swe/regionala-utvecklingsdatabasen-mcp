@@ -35,8 +35,9 @@ test('harmonization chooses exact original names at the 2004/2005 boundary and r
  assert.equal(r.can_generate,true);
  const p=r.plan as {source_variable:string;analysis_name:string}[];
  assert.deepEqual(p.map(x=>x.source_variable),['TotalPoäng','TotalPoang']);assert.ok(p.every(x=>x.analysis_name==='totalpoang'));
- assert.match(r.r_code!,/harmonisera_uttag\("TotalPoäng", "totalpoang", 2004/);
- assert.match(r.r_code!,/harmonisera_uttag\("TotalPoang", "totalpoang", 2005/);
+ assert.match(r.r_code!,/period = 2004, variabler = c\("P1481_LopNr_PersonNr", "TotalPoäng"\)/);
+ assert.match(r.r_code!,/period = 2005, variabler = c\("P1481_LopNr_PersonNr", "TotalPoang"\)/);
+ assert.match(r.r_code!,/harmonisera_uttag\(uttag\[\[2L\]\]\$variabler\[\[2L\]\], "totalpoang", uttag\[\[2L\]\]\$period/);
  assert.match(r.r_code!,/bortfallskoder <- character/);
  assert.equal(r.verification!.semantic_equivalence,'not_verified');
  assert.match(r.r_code!,/jamforbarhet_kontrollerad <- FALSE/);

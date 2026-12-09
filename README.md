@@ -234,7 +234,11 @@ Hjälpsidans avsnitt Usage visar `.md5(path)`. Argumentlistan beskriver filpubli
 
 Klientens systeminstruktioner uppmanar den att läsa stödet innan R-kod skapas eller ändras.
 
-Mallarna i `templates/*_v1.3.R` har tydliga avsnitt, `%>%` och stöd för skriptens beskrivning, skapare, version och datum. Tidigare versioner ligger oförändrade i `templates/archive/`. Om skaparen inte är känd används en tydlig platshållare. Genererad kod levereras i sin helhet och föreslår ett versionsmärkt filnamn. Vid ändring av användarens skript ska dess senaste version och skapare bevaras i stället för mallens uppgifter.
+Kör den genererade förhandskontrollen i MONA före ett större uttag. Om skriptmappen är okänd vid körning kan du välja den i RStudio eller ange analysfilens fullständiga sökväg. Den läser urvalet i analysfilen och provar fysiska vyer och valda kolumner utan att hämta individrader. Huvudskriptet kör också kontrollen före uttaget. `%>%` används som standard. Be uttryckligen om `|>` om du vill använda den.
+
+För export kan du välja `utdata_mappnamn` bland skriptets inställningar. Standardnamnet är `utdata`. Skyddade antal, totaler och andelar behåller numerisk typ, med `NA` för dolda värden.
+
+Mallarna i `templates/*_v1.5.R` har tydliga avsnitt, `%>%` och stöd för skriptens beskrivning, skapare, version och datum. Tidigare versioner ligger oförändrade i `templates/archive/`. Om skaparen inte är känd används en tydlig platshållare. Genererad kod levereras i sin helhet och föreslår ett versionsmärkt filnamn. Vid ändring av användarens skript ska dess senaste version och skapare bevaras i stället för mallens uppgifter.
 
 UTF-8-konvertering används vid textbearbetning. Identifierare ändras inte. Textnormalisering som ändrar kodning eller slår samman olika originalvärden stoppar för granskning. Numeriska mått och tidsfält konverteras med `numeriskt()` innan beräkning; tomma värden blir NA, dokumenterade bortfallskoder kan anges och oväntade värden stoppar. Dubblettreglerna är samlade i `unik()`.
 
