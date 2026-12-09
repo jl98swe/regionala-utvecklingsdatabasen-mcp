@@ -1,11 +1,11 @@
 [
   {
     "name": ".md5",
-    "usage": null,
-    "source": "dot-md5.Rd",
-    "verification": "supplied_package_index_only",
-    "notes": "Endast paketindexet beskriver funktionen. Signatur och argument saknas i underlaget. Kontrollera installerad hjälp före användning.",
-    "description": "Funktion för att publicera en fil man är klar med. Den skapar automatiskt en backup i den output_root som skickas in. Används för att spara produktionsskript samtidigt som man får en backup, och slippa klicka.",
+    "usage": ".md5(path)",
+    "source": "Hjälpsidan för .md5 i mikrodataR 0.1.5",
+    "verification": "supplied_help_conflicts_not_installed_package",
+    "notes": "Usage visar .md5(path), men hjälpsidan förklarar inte path. Argumentlistan anger filename, input_root, output_root, recursive, backup_dir_name, dry_run och verbose. Exemplet anropar publicera_file(). Blanda inte ihop anropen. Kontrollera de faktiska funktionerna och deras signaturer i det installerade paketet innan någon av dem används i R-kod.",
+    "description": "Hjälpsidans beskrivning handlar om att publicera en färdig fil och skapa en säkerhetskopia. Eftersom hjälpsidan blandar två anrop är det oklart vad beskrivningen avser.",
     "arguments": {}
   },
   {
