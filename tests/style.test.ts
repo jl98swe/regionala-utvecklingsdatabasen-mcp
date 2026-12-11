@@ -25,3 +25,16 @@ test('all generated scripts have human intros, percent pipes and safe default co
  assert.match(projectSupport.small_counts.user_notice,/under 5.*\.\.\./);
  assert.ok('metadata_sha256' in codeTemplate('ltu_examen'));
 });
+
+test('MONA guidance documents coordinate axes, ambiguous ID duplicates and dbplyr-first SQL policy',()=>{
+ const txt=[...projectSupport.analysis_rules,...projectSupport.rules].join(' ');
+ assert.match(txt,/Ruta100swX är nordlig koordinat/);
+ assert.match(txt,/Ruta100swY östlig koordinat/);
+ assert.match(txt,/sydvästra hörn/);
+ assert.match(txt,/EPSG:3006/);
+ assert.match(txt,/återanvända personnummer/);
+ assert.match(txt,/orsaken är inte fastställd/);
+ assert.match(txt,/mikrodataR \+ dplyr\/dbplyr/);
+ assert.match(txt,/dbGetQuery/);
+ assert.match(txt,/dbplyr::sql/);
+});
