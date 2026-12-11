@@ -64,3 +64,47 @@ För antal bosatta med en egenskap används relevant befolkning vid vald
 tidpunkt som population. En registrerad händelse är inte ett generellt
 krav på att räknas som utrikes född. Första observerade händelse får inte
 utan dokumenterad täckning tolkas som första händelse i livet.
+
+## Geografiska koordinater i P1481
+
+För `gdb_ind` har MONA-kontroller och fungerande kartskript visat att `Ruta100swX`
+är **nordlig** koordinat och `Ruta100swY` **östlig** koordinat, trots vanlig
+GIS-konvention där X är östlig och Y nordlig. Koordinaterna används i SWEREF 99 TM
+(EPSG:3006). De betecknar **100-metersrutans sydvästra hörn**, inte centrum.
+En ruta går 100 meter österut från `Ruta100swY` och 100 meter norrut från
+`Ruta100swX`. När geometri byggs i `sf` anges därför östlig koordinat först:
+
+```r
+# Ett hörn från gdb_ind; originalnamnen behålls.
+# st_point tar (öst, nord), även om SCB-variabeln X anger nord.
+horn <- sf::st_point(c(Ruta100swY, Ruta100swX))
+# Rutans mittpunkt, om den behövs: c(Ruta100swY + 50, Ruta100swX + 50)
+```
+
+Detta är verifierad arbetsmetod i P1481 (MONA-kontroller 2026-12-11), inte en
+utfästelse om andra SCB-produkter. Kontrollera ogiltiga värden, matchning mot
+förväntad geografi och den valda analysens geografiska referenstidpunkt.
+Om `DeSO_2025` redan finns för önskade år i aktuell metadata ska den undersökas
+innan en mer komplicerad omräkning med rutor föreslås; hårdkoda inte årstäckning.
+
+## Dubbletter och personidentiteter
+
+Bestäm analysenhet och förväntad kopplingsrelation före `join`. Ett mindre antal
+upprepade `P1481_LopNr_PersonNr` har observerats i MONA. **Orsaken är inte
+verifierad.** Återanvändning av personnummer kan inte likställas med att ett
+pseudonymiserat löpnummer faktiskt representerar olika personer i P1481.
+Dokumentera dubbletternas antal och om värden är identiska, motstridiga inom
+samma år eller hör till olika tidpunkter. Ta inte slumpmässigt första raden;
+prioritera hela rader enligt en uttrycklig regel, eller avbryt vid osäkerhet.
+Kontrollera radantal, unika analysnycklar och oförändrad populationsstorlek
+före och efter koppling.
+
+## R-kod för MONA: undvik handskriven SQL som standard
+
+Använd `uppkoppling_db()` och `hamta_korrekt_vynamn()` tillsammans med `tbl()`.
+Låt `dplyr`/`dbplyr` översätta filtreringar, kopplingar och aggregeringar till
+SQL Server och använd `collect()` först efter att data har begränsats till ett
+rimligt uttag. Använd inte `DBI::dbGetQuery()` eller `dbplyr::sql()` för sådant
+som kan uttryckas i `dplyr`/`dbplyr`. Undantag kan vara motiverade av specifika
+SQL Server-funktioner och ska då förklaras, testas och begränsas till det
+nödvändiga. SQL Servers modulooperator `%` fungerar inte med `float`.
