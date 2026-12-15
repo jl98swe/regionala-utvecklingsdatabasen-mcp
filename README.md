@@ -81,7 +81,7 @@ npm ci
 npm run smoke -- https://regionala-utvecklingsdatabasen-mcp.jl98swe.workers.dev/mcp
 ```
 
-Detta startar den officiella MCP TypeScript SDK-klienten, initierar anslutningen, listar sju verktyg och anropar samtliga. `tests/transport.test.ts` kör också en faktisk SDK-klient med HTTP-transport mot Worker-handlern utan nätverk. CI kör separat samma klient över lokal HTTP mot Wrangler/workerd.
+Detta startar den officiella MCP TypeScript SDK-klienten, initierar anslutningen, listar nio verktyg och anropar samtliga. `tests/transport.test.ts` kör också en faktisk SDK-klient med HTTP-transport mot Worker-handlern utan nätverk. CI kör separat samma klient över lokal HTTP mot Wrangler/workerd.
 
 </details>
 
@@ -92,6 +92,8 @@ Detta startar den officiella MCP TypeScript SDK-klienten, initierar anslutningen
 
 ## Funktioner
 
+MCP-servern har **9 verktyg** i version **0.7.3**.
+
 | Verktyg | Användning |
 |---|---|
 | `sok_variabler` | Sök på namn, vy eller dokumenterade ämnessynonymer. Tål skiftläge, åäö och alternativa separatorer. |
@@ -101,8 +103,8 @@ Detta startar den officiella MCP TypeScript SDK-klienten, initierar anslutningen
 | `sok_nycklar` | Sök bland nyckelfilernas fil- och kolumnnamn. Visa vilka kolumner och grupperingar en nyckelfil innehåller. |
 | `hamta_nyckel` | Hämta en vald kodlista eller sök efter koder och klartext i den. |
 | `kontrollera_klartextkoppling` | Utgå från datans kolumnnamn och visa möjliga nyckelfiler, tillkommande kolumner och risker vid koppling. |
-
-Aktuell version är **0.5.0**
+| `sok_vardemangder` | Sök efter dokumenterade värdemängder för en vy, variabel eller registerversion i SCB:s Mikrometadata. |
+| `hamta_vardemangd` | Hämta koder och benämningar för en vald värdemängd samt tillgängliga definitioner och metoduppgifter. |
 
 Svar innehåller `structuredContent`, en textrepresentation och `metadata_sha256`. Servern använder stateless Streamable HTTP på **`/mcp`**, utan inloggning. `/health` visar laddad metadataversion. GET `/mcp` ger 405 eftersom servern inte erbjuder en separat SSE-ström; klienten ska använda Streamable HTTP POST.
 
