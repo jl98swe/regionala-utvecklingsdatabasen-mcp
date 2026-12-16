@@ -2,7 +2,7 @@ import {registerKnowledge,timeMethods} from './knowledge.js';
 import api from '../data/mikrodataR-api.json' with {type:'json'};
 export const mikrodataRVersion = '0.1.5';
 export const projectSupport = {
- version:'1.5',
+ version:'1.6',
  source_priority:['Beställningens aktuella metadata: exakta vyer, variabler och variabelns egna år/månader.','Tillhandahållen dokumentation för mikrodataR 0.1.5: funktioner och argument.','SCB Mikrometadata: definitioner och innehåll.','Befintliga MONA-skript: struktur, metod och tidigare beslut.','Tidigare chattar/minne: endast bakgrund.'],
  definitions_url:'https://mikrometadata.scb.se/',
  usage_scope:'Använd denna MCP före förslag på R-kod för MONA och Regionala utvecklingsdatabasen, även korta kontrollskript, felsökning, basprel/BAS preliminär månadsstatistik och frågor om hur månader skrivs ut. Användaren behöver inte nämna MCP. Begäran att inte spara något gäller filskrivning och export; metadata ska fortfarande kontrolleras.',
@@ -23,14 +23,14 @@ export const projectSupport = {
   ]
  },
  small_counts:{
-  default_method:'under_5',threshold:5,marker:'...',blocks_generation:false,
-  user_notice:'Som standard visas antal under 5 som ... och räknas inte med i redovisade totaler eller andelarnas nämnare. Totalen kan därför vara lägre än det faktiska antalet. Du kan be om en annan gräns eller metod.',
+  default_method:'under_5',threshold:5,marker:'NA',blocks_generation:false,
+  user_notice:'Som standard visas antal under 5 som numeriskt NA och räknas inte med i redovisade totaler eller andelarnas nämnare. Totalen kan därför vara lägre än det faktiska antalet. Du kan be om en annan gräns eller metod.',
   alternative:'slump_0_3: 1 blir 0 med sannolikhet 2/3 och 3 med 1/3; 2 blir 0 med 1/3 och 3 med 2/3. Övriga antal och NA behålls. Bädda in hela random_0_till_3-funktionen; förutsätt inte att användaren har den.',
   rules:[
   'För dokumenterade värdemängder: använd sok_vardemangder och hamta_vardemangd. Ange databasvy för beställningens granskade registerkopplingar; kontrollera source_groups och coverage. Olösta namn, gruppering och okända beställningsår får inte fyllas i genom gissning. Välj rätt register, variant och registerversion; anta inte att ett kolumnnamn har samma betydelse överallt. Verktygen visar källans definitioner, inte observerade värden i MONA. Saknad träff betyder ännu inte hämtad uppgift.',
    'Generera skript direkt med under_5 som standard. Kräv inte val av sekretessmetod eller separat godkännande för att skapa koden. Användaren kan uttryckligen be om en ändring.',
    'Regeln gäller aggregerade antal, inte alla numeriska värden, årtal, nycklar eller individdata i den interna bearbetningen. Med gränsen 5 döljs även nollor enligt regeln antal < 5; NA är fortsatt okänd uppgift.',
-   'Bygg redovisade totaler och andelar av samma kvarvarande antalsceller, inte av den ursprungliga totalen. Visa ... även för andelar som hör till dolda antal. Helt dolda grupper får dold total och andel, inte noll.',
+   'Bygg redovisade totaler och andelar av samma kvarvarande antalsceller, inte av den ursprungliga totalen. Räkna med na.rm = TRUE och använd numeriskt NA för dolda andelar. Helt dolda grupper får NA i total och andel. Om originalunderlaget är ofullständigt hålls total och andel okända.',
    'Skydda även kontrolltabeller och konsolutskrifter. Exportera inte råa antal, förberäknade andelar eller andra hjälpkolumner som kan återge de dolda talen. Behåll rådata enbart internt i MONA.',
    'För medelvärden och andra mått används gruppens underliggande antal för döljning. Ta inte bort rader före analysen; skydda först redovisningen. Överlappande grupper eller flera tabeller kan fortfarande möjliggöra härledning; hävda inte att denna standard ensam garanterar röjandeskydd.',
    'Slumpmetoden är ett uttryckligt alternativ, aldrig standard. Slumpa färdiga antalsceller en gång och återanvänd samma resultat för tabeller, totaler och andelar. Informera om att enskilda utfall och totaler kan avvika; väntevärdet för ettor och tvåor bevaras.'
@@ -39,17 +39,26 @@ export const projectSupport = {
  script_style:{
   pipe:'%>%',
   header_sections:['Beskrivning och syfte','Register som används','Tillvägagångssätt','Noteringar','Skript av','Version','Skapad','Senast uppdaterad'],
-  project_root:'//micro.intra/projekt/P1481$/P1481_Gem/',
-  personal_folder:'Anges separat relativt projektroten. region_norrbotten/joe/utdata är Joes utdata, aldrig en generell standard. Personliga mappar används normalt även för skript; anta inte att getwd() eller en relativ utdata-mapp är rätt.',
+  pipe_notice:'Jag använder %>% som standard. Om du vill ha |> behöver du be om det uttryckligen.',
+  output_directory_default:'utdata',
   rules:[
   'För dokumenterade värdemängder: använd sok_vardemangder och hamta_vardemangd. Ange databasvy för beställningens granskade registerkopplingar; kontrollera source_groups och coverage. Olösta namn, gruppering och okända beställningsår får inte fyllas i genom gissning. Välj rätt register, variant och registerversion; anta inte att ett kolumnnamn har samma betydelse överallt. Verktygen visar källans definitioner, inte observerade värden i MONA. Saknad träff betyder ännu inte hämtad uppgift.',
    'Följ mallens utförliga intro med konkret syfte, register, tillvägagångssätt och relevanta noteringar, sedan skapare, version och datum. Detta gäller även korta felsökningsskript. Om skapare är okänd: skriv Ej angiven – fyll i namn och leverera koden ändå; tillskriv inte användaren eller MCP:n författarskap.',
    'Inled med den mänskliga beskrivningen. Metadata-SHA hör hemma i verktygssvarets metadata_sha256, inte som en kryptisk första kodrad. Lägg inte in Ej körd i MONA i skriptets intro. Behåll verifieringsstatus saklig i verktygssvaret och beskriv bara relevanta begränsningar för användaren.',
-   'Använd %>% i all R-kod. Annan pipe, inklusive |>, kräver att användaren uttryckligen har angett det. Skriv ett pipe-steg per rad, normal indragning och blankrader före nya avsnitt.',
+   'Använd %>% som standard. Vid leverans av R-kod ska pipe_notice uttryckligen framgå i det användaren läser. Byt till |> endast på uttrycklig begäran. Skriv ett pipe-steg per rad.',
    'Markera avsnitt med # ---- Text ----. Bevara redan tydliga avsnittsrubriker i befintliga skript. Kommentera väsentliga metodval och fallgropar, inte varje självklar rad.',
-   'Ange projektroten och den personliga undermappen separat i inställningarna. Använd inte Joes personmapp för andra. Saknas personmapp ska ingen export köras förrän den fyllts i; själva skriptgenereringen fortsätter. När inget ska sparas behövs ingen mappfråga, katalogskapning eller exportkod.'
+   'Samla ändringsbara värden högst upp. Döp inställningen efter sin roll, till exempel lan <- "25" i stället för norrbotten <- "25", och använd samma inställning i filtret. Bevara länskoden som text. Använd NA_character_ för alla län. Filtrera på verifierad rtb.Lan när bostadslän definierar populationen. Behåll kompatibilitet med NULL i befintliga skript som använder det.',
+   'När export efterfrågas, ange utdata_mappnamn <- "utdata" bland inställningarna. Spara under skriptets mapp eller uttryckligt vald basmapp med file.path(). Fastställ körd fils plats eller använd en explicit sökväg. Ändra inte arbetsmapp globalt och gissa inte utifrån den aktiva editorfliken. Skapa undermappen först vid export. Vid Excel-export beskriv källa, period, urval, mått och småtal i bladet Info. Vid konsoluttag ska inga kataloger eller filer skapas.',
+   'Behåll filter, kolumnval, kompatibla kopplingar och aggregering i databasen så långt det går. Hämta stora data med collect() först när det behövs. Motivera lokala steg och hämta bara de variabler som steget behöver.'
   ]
  },
+ preflight:[
+  'Kontrollera valda vyer, variabler, nycklar och alla perioder mot beställningen före R-kod. Visa verifieringsstatus och okända perioder uttryckligen, även när en körning i MONA återstår.',
+  'Leverera ett versionssatt förhandskontrollskript före stora uttag. Använd samma urval och perioder som huvudskriptet. Prova anslutning, fysisk vy, erforderliga kolumner och relevanta SQL-frågor utan att hämta individrader. Håll huvudskriptets stopp före stora hämtningar även när det körs separat.',
+  'Vid behov lägg till riktade aggregerade kontroller av unikhet, matchning, radantal och bortfall. Redovisa skyddade resultat i ett block märkt ==== KONTROLLRESULTAT ==== och håll kontrollen skild från efterkontrollen av färdig utdata. En aggregerad SQL-fråga kan ändå behöva läsa många rader.',
+  'Vid IM002, kontrollera installerade drivrutiner med odbc::odbcListDrivers() och argumentet driver i uppkoppling_db(). Dokumentationen för mikrodataR 0.1.5 anger ODBC Driver 18 for SQL Server som standard. Välj ett installerat alternativ bara efter kontroll i den aktuella miljön.',
+  'Vid SQL Server-problem med dbplyr: kontrollera renderad SQL för BIT-flaggor i uttryck och använd verifierade heltalsflaggor (0/1) när det behövs. Ändra inte nycklarnas ursprungliga kodformat.'
+ ],
  register_knowledge:{version:registerKnowledge.version,sources:registerKnowledge.sources,available_notes:registerKnowledge.notes.map(n=>({id:n.id,title:n.title,views:n.views})),time_methods:timeMethods},
  analysis_rules:[
   'Generella regler gäller alla register: verifiera variabelnamn, definition, enhet, kodning och referenstid före jämförelser. Sök efter namnversioner över alla analysår; liknande stavning är bara en kandidat, aldrig bevis på jämförbarhet.',
@@ -94,6 +103,6 @@ export const projectSupport = {
  },
  mikrodataR:api,
  documentation_caveats:['Rd beskriver inte alla returformat eller månads-/NULL-beteenden. Anta inte dessa utan kontroll i MONA.','fjoin_klartext kräver tab. Kontrollera kodlistors betydelse inför koppling. Signaturer med platshållare beskriver paketets standardvärden. Utelämna argumentet för att använda standardvärdet.'],
- template_version:'1.3',mona_execution:'not_run'
+ template_version:'1.5',mona_execution:'not_run'
 };
-export const serverInstructions = projectSupport.analysis_rules.join(' ')+' '+projectSupport.small_counts.user_notice+' '+projectSupport.script_style.rules.join(' ')+' '+projectSupport.small_counts.rules.join(' ')+' '+projectSupport.usage_scope+' Använd projektstödet i hamta_kodmall(mall="projektstod") innan R-kod skapas eller ändras. '+projectSupport.rules.join(' ')+ ' Källprioritering: metadata, mikrodataR-dokumentation, https://mikrometadata.scb.se/, befintliga skript, tidigare chattar. Ange metadata_sha256 med kod. Alla användare delar samma metadata; användarens privata filer ändrar inte servern.';
+export const serverInstructions = projectSupport.preflight.join(' ')+' '+projectSupport.script_style.pipe_notice+' '+projectSupport.analysis_rules.join(' ')+' '+projectSupport.small_counts.user_notice+' '+projectSupport.script_style.rules.join(' ')+' '+projectSupport.small_counts.rules.join(' ')+' '+projectSupport.usage_scope+' Använd projektstödet i hamta_kodmall(mall="projektstod") innan R-kod skapas eller ändras. '+projectSupport.rules.join(' ')+ ' Källprioritering: metadata, mikrodataR-dokumentation, https://mikrometadata.scb.se/, befintliga skript, tidigare chattar. Ange metadata_sha256 med kod. Alla användare delar samma metadata; användarens privata filer ändrar inte servern.';

@@ -8,7 +8,7 @@ for (f in files) {
   cat("R syntax PASS:", f, "\n")
 }
 # Evaluate only the pure duplicate-control function, never database code.
-expr <- parse("templates/common_v1.3.R", encoding = "UTF-8")
+expr <- parse("templates/common_v1.5.R", encoding = "UTF-8")
 for (e in expr) if (is.call(e) && identical(e[[1]], as.name("<-")) && as.character(e[[2]]) %in% c("unik", "text_utf8", "text_trim", "text_normalisera", "numeriskt")) eval(e)
 stopifnot(exists("unik"))
 a <- tibble(id = c("01", "02"), value = c("x", "y"))
@@ -39,7 +39,7 @@ cat("Synthetic UTF-8, normalization, missing code and numeric order tests PASS\n
 source("tests/small-counts.R", encoding = "UTF-8")
 
 # Syntetiska exempel: årsvisa namnbyten, numerik och bevarade identifierare.
-expr <- parse("templates/common_v1.3.R", encoding = "UTF-8")
+expr <- parse("templates/common_v1.5.R", encoding = "UTF-8")
 for (e in expr) if (is.call(e) && identical(e[[1]], as.name("<-")) &&
     identical(e[[2]], as.name("harmonisera_uttag"))) eval(e)
 a <- data.frame(id = "001", TotalPoäng = "10", check.names = FALSE)
@@ -58,3 +58,61 @@ cat("Synthetic versioned-name, numeric conversion, missing value and identifier 
 h <- tibble(id = c("001", "001", "001"), period = c("201801", "202101", "202401"))
 stopifnot(nrow(unik(h, c("id", "period"))) == 3L)
 stopifnot(inherits(try(unik(h, "id"), silent = TRUE), "try-error"))
+
+# Förhandskontroll med syntetiska vyer. Ingen datahämtning får returnera rader.
+kontrollmiljo <- new.env()
+for (e in expr) {
+  if (is.call(e) && identical(e[[1]], as.name("<-")) &&
+      identical(e[[2]], as.name("kontrollera_uttag"))) eval(e, envir = kontrollmiljo)
+}
+kontrollmiljo$registertabell <- function(con, vy, period, variabler, registrera_steg) {
+  registrera_steg("Öppna fysisk vy")
+  if (period != 2020L) stop("SQLSTATE 42S02: Syntetiskt drivrutinsfel med värde som ska döljas")
+  registrera_steg("Kontrollera kolumner")
+  if (!all(variabler %in% c("id", "varde"))) stop("Variabler saknas i exempel: okand")
+  tibble(id = "001", varde = "test")
+}
+kontrollmiljo$prova_registerfraga <- function(tab) {
+  stopifnot(is.data.frame(tab))
+  invisible(NULL)
+}
+krav <- list(list(vy = "exempel", period = 2020L, variabler = "varde"))
+ok <- capture.output(kontrollmiljo$kontrollera_uttag(NULL, krav, rapportera = TRUE))
+stopifnot(identical(ok, c("==== KONTROLLRESULTAT ====", "exempel (2020): OK")))
+fel_krav <- c(krav, list(
+  list(vy = "exempel", period = 2019L, variabler = "varde"),
+  list(vy = "exempel", period = 2020L, variabler = "okand")
+))
+fel <- capture.output(status <- try(kontrollmiljo$kontrollera_uttag(NULL, fel_krav), silent = TRUE))
+stopifnot(inherits(status, "try-error"), length(fel) == 4L,
+          any(grepl("Öppna fysisk vy – SQLSTATE 42S02", fel, fixed = TRUE)),
+          any(grepl("Kontrollera kolumner – Variabler saknas", fel, fixed = TRUE)),
+          !any(grepl("Syntetiskt drivrutinsfel", fel, fixed = TRUE)))
+kontrollmiljo$prova_registerfraga <- function(tab) stop("Syntetiskt SQL-fel")
+sql_fel <- capture.output(status <- try(kontrollmiljo$kontrollera_uttag(
+  NULL, krav, visa_tekniska_fel = TRUE
+), silent = TRUE))
+stopifnot(inherits(status, "try-error"),
+          any(grepl("Prova SQL utan rader – Felklass simpleError", sql_fel, fixed = TRUE)),
+          any(grepl("Syntetiskt SQL-fel", sql_fel, fixed = TRUE)))
+cat("Synthetic preflight, missing view/column and zero-row collection tests PASS\n")
+
+# Det separata kontrollskriptet får aldrig köra analysfilens vanliga köranrop.
+kontrollfil <- normalizePath("dist/r/kontroll_kombinera_register_v1.5.R")
+testa_kontrollskript <- function() {
+  rot <- tempfile()
+  dir.create(rot)
+  on.exit(unlink(rot, recursive = TRUE), add = TRUE)
+  stopifnot(file.copy(kontrollfil, rot))
+  writeLines(c(
+    'uttag <- list(period = 2020L)',
+    'analys <- function(endast_forhandskontroll = FALSE, visa_tekniska_fel = FALSE) {',
+    '  stopifnot(endast_forhandskontroll, uttag$period == 2020L)',
+    '  cat("kontroll genomförd\\n")',
+    '}',
+    'resultat <- analys()',
+    'stop("huvuduttaget får aldrig starta")'
+  ), file.path(rot, "kombinera_register_v1.5.R"))
+  capture.output(source(file.path(rot, basename(kontrollfil)), local = new.env()))
+}
+stopifnot(identical(testa_kontrollskript(), "kontroll genomförd"))

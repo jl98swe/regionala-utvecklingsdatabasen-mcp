@@ -98,7 +98,7 @@ test('project support exposes supplied APIs, source priority and editing rules',
 test('complete code carries versions, documented API and character protections',()=>{
  for(const id of ['ltu_examen','invandring_etablering','kombinera_register']){
   const r=codeTemplate(id,[{databasvy:'rtb',variabler:['Kommun'],period:2020}],{bekrafta_metod:true});
-  assert.match(r.r_code!,/Filnamn: .*_v1[.]3[.]R/);
+  assert.match(r.r_code!,/Filnamn: .*_v1[.]5[.]R/);
   assert.match(r.r_code!,/Skript av:/);assert.match(r.r_code!,/Skapad:/);assert.match(r.r_code!,/Senast uppdaterad:/);
   assert.match(r.r_code!,/iconv\(x, from = "", to = "UTF-8", sub = "byte"\)/);
   assert.match(r.r_code!,/valt_ar = period, databasvy = vy/);
